@@ -1,0 +1,329 @@
+{
+  "dataset": "medicaid",
+  "program_id": "51301",
+  "program": "Medicaid",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "1d29c1b0e96e88d1dbd96711771ec9a5de88888469d05bd859461c80d747f715",
+  "row_count": 408,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_types": [
+    "average_annual_growth",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51301-2019-05-Medicaid.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars per enrollee",
+    "Millions of people",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "On average, before fiscal year 2014, federal Medicaid payments represented approximately 57 percent of total Medicaid payments. The Affordable Care Act, which expanded Medicaid coverage starting in 2014, provides enhanced federal matching rates those made eligible by the Act, leading to an average federal share for all Medicaid that averages about 62 percent.",
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 68
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These figures represent the number of beneficiaries, with full and partial benefits, who are enrolled on an average monthly basis. The total number of people enrolled in Medicaid at any point during the fiscal year is shown in the memorandum line.",
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 72
+      }
+    },
+    {
+      "marker": "c",
+      "text": "These figures are based on the annual cost of enrollees who receive any Medicaid benefit—including those who receive only partial Medicaid benefits, such as family planning services or assistance with Medicare cost sharing and premiums.",
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 75
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Administration",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Acute care / Fee for service",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Acute care / Managed care",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Acute care / Medicare premiums",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Long-term care",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Subtotal",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Disproportionate Share Hospitals",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Total",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Vaccines for Children",
+      "source_label": "Federal Medicaid Payments (Billions of dollars)a",
+      "footnote_row": 68,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Adults",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people)b",
+      "footnote_row": 72,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 47,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Aged",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people)b",
+      "footnote_row": 72,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 47,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Blind and Disabled",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people)b",
+      "footnote_row": 72,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 47,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Children",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people)b",
+      "footnote_row": 72,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 47,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Memorandum: / Total Enrolled Within a Fiscal Year",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people)b",
+      "footnote_row": 72,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 47,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Total",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people)b",
+      "footnote_row": 72,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 47,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Adults",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars)c",
+      "footnote_row": 75,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 59,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Aged",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars)c",
+      "footnote_row": 75,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 59,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Blind and Disabled",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars)c",
+      "footnote_row": 75,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 59,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Children",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars)c",
+      "footnote_row": 75,
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 59,
+        "column": 6
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not add up to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51301-2019-05-Medicaid.xlsx",
+        "sheet": "Table 1",
+        "row": 66
+      }
+    }
+  ]
+}

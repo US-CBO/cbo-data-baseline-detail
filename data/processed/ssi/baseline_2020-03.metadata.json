@@ -1,0 +1,123 @@
+{
+  "dataset": "ssi",
+  "program_id": "51313",
+  "program": "SSI",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "f61fba46d6931d06dc841c976ac6825626f4af52cebd1be7c6042e21de877622",
+  "row_count": 242,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "calendar_year",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51313-2020-03-ssi.xlsx"
+  ],
+  "source_sheets": [
+    "SSI"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars",
+    "Number of payments",
+    "Percent",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "The Social Security Administration (SSA) is required to pay Supplemental Security Income payments on the first day of the month. If the first day of the month occurs on a holiday or a weekend, SSA will instead make the payments on the preceding business day. As a result, in any given fiscal year there may be 11, 12, or 13 payments.",
+      "source": {
+        "file": "51313-2020-03-ssi.xlsx",
+        "sheet": "SSI",
+        "row": 57
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Number of Payments",
+      "source_label": "Number of Paymentsa",
+      "footnote_row": 57,
+      "source": {
+        "file": "51313-2020-03-ssi.xlsx",
+        "sheet": "SSI",
+        "row": 30,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51313-2020-03-ssi.xlsx",
+        "sheet": "SSI",
+        "row": 45
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51313-2020-03-ssi.xlsx",
+        "sheet": "SSI",
+        "row": 49
+      }
+    },
+    {
+      "text": "This table does not include administrative costs, which are discretionary and thus subject to appropriation. Supplemental benefits provided by states, whether administered by the states or by the Social Security Administration, also are excluded.",
+      "origin": "workbook",
+      "source": {
+        "file": "51313-2020-03-ssi.xlsx",
+        "sheet": "SSI",
+        "row": 51
+      }
+    },
+    {
+      "text": "To qualify for benefits, “aged” recipients must be 65 or older, have low income, and have few assets. \"Blind and disabled\" recipients qualify on the basis of blindness or another disability, low income, and few assets. Qualifying adults who are blind or disabled are 18 or older; children are 17 or younger.",
+      "origin": "workbook",
+      "source": {
+        "file": "51313-2020-03-ssi.xlsx",
+        "sheet": "SSI",
+        "row": 54
+      }
+    }
+  ]
+}

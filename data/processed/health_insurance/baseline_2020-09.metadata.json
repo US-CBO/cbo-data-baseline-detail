@@ -1,0 +1,4448 @@
+{
+  "dataset": "health_insurance",
+  "program_id": "51298",
+  "program": "Health Insurance",
+  "vintage": "2020-09",
+  "data_file": "baseline_2020-09.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "f40b4a9288ec9e19d2515774530578a62e5ac2cbda4a468aa0f5879c7702f042",
+  "row_count": 716,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "calendar_year",
+    "cumulative_fiscal_years",
+    "fiscal_year",
+    "period_average"
+  ],
+  "source_files": [
+    "51298-2020-09-healthinsurance.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1",
+    "Table 2",
+    "Table 3"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Millions of people",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Includes only noninstitutionalized enrollees with full Medicaid benefits. Estimates are adjusted to account for people enrolled in more than one state.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 37
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Many people can purchase subsidized health insurance coverage through marketplaces established under the ACA, which are operated by the federal government, state governments, or partnerships between the federal and state governments.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 38
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The Basic Health Program, created under the ACA, allows states to establish a coverage program primarily for people with income between 138 percent and 200 percent of the federal poverty guidelines. To subsidize that coverage, the federal government provides states with funding equal to 95 percent of the subsidies for which those people would otherwise have been eligible through a marketplace.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 39
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Includes noninstitutionalized Medicare enrollees under age 65. The federal government provides coverage through the Medicare program to people under 65 who receive benefits from the Social Security Disability Insurance program.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 40
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Includes people with other kinds of insurance, such as student health plans, coverage provided by the Indian Health Service, or coverage from foreign sources.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 41
+      }
+    },
+    {
+      "marker": "f",
+      "text": "CBO and JCT consider people uninsured if they are not covered by an insurance plan or enrolled in a government program that provides financial protection from major medical risks. See Congressional Budget Office, Health Insurance Coverage for People Under Age 65: Definitions and Estimates for 2015 to 2018 (April 2019), www.cbo.gov/publication/55094.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 42
+      }
+    },
+    {
+      "marker": "a",
+      "text": "The estimates shown, produced by JCT, reflect the tax value of the exclusion from federal income and payroll taxes for employer-based health insurance for people under age 65, as well as the penalty payments by employers. The tax value represents the change in tax revenue if the exclusion from federal income and payroll taxes were repealed and the total compensation paid by the employer (including employer's payroll taxes) remained constant by increasing wages. The estimates differ from those of the tax expenditure for the exclusion. The tax expenditure represents the change in tax revenue if the amount of excluded compensation was taxed and is larger than the tax value. Neither measure reflects employees' behavioral responses to the change.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 42
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Includes increases in outlays and reductions in revenues.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 43
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The estimates shown, which JCT produced, do not include effects stemming from the deduction for people over age 65.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 44
+      }
+    },
+    {
+      "marker": "d",
+      "text": "For Medicaid, the outlays reflect only medical services for noninstitutionalized enrollees under age 65 who have full Medicaid benefits.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 45
+      }
+    },
+    {
+      "marker": "e",
+      "text": "For Medicare, the outlays are for benefits net of offsetting receipts for noninstitutionalized Medicare beneficiaries under age 65. Estimates include Part D spending by the federal government for Medicare beneficiaries under 65.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 46
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Net receipts include effects on individual and corporate tax receipts. Health insurers are subject to the excise tax in calendar year 2020. The Further Consolidated Appropriations Act, 2020, eliminated the excise tax beginning in calendar year 2021",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 47
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Excludes the associated effects on revenues of changes in taxable compensation, which are included in the estimate of the tax exclusion for employment-based insurance. If those effects were included, net revenues from penalty payments by employers would total $15 billion over the 10-year period.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 48
+      }
+    },
+    {
+      "marker": "a",
+      "text": "The components do not sum to the total population because some people report multiple sources of coverage. CBO and JCT estimate that in every year of the projection period, between 12 million and 14 million people (or about 5 percent of insured people) have multiple sources of coverage, such as employment-based coverage and Medicaid. Estimates reflect average monthly enrollment over the course of a year and include spouses and dependents covered under family policies.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 52
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Includes only noninstitutionalized enrollees with full Medicaid benefits. Estimates are adjusted to account for people enrolled in more than one state.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 53
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The Basic Health Program, created under the ACA, allows states to establish a coverage program primarily for people with income between 138 percent and 200 percent of the federal poverty guidelines. To subsidize that coverage, the federal government provides states with funding equal to 95 percent of the subsidies for which those people would otherwise have been eligible through a marketplace.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 54
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Includes noninstitutionalized Medicare enrollees under age 65. The federal government provides coverage through the Medicare program to people under 65 who receive benefits from the Social Security Disability Insurance program.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 55
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Includes people with other kinds of insurance, such as student health plans, coverage provided by the Indian Health Service, and coverage from foreign sources.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 56
+      }
+    },
+    {
+      "marker": "f",
+      "text": "CBO and JCT consider people uninsured if they are not covered by an insurance plan or enrolled in a government program that provides financial protection from major medical risks. See Congressional Budget Office, Health Insurance Coverage for People Under Age 65: Definitions and Estimates for 2015 to 2018 (April 2019), p. 21, www.cbo.gov/publication/55094.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 57
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Positive numbers indicate an increase in the deficit, and negative numbers indicate a decrease in the deficit.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 58
+      }
+    },
+    {
+      "marker": "h",
+      "text": "The estimates shown, produced by JCT, reflect the tax value of the exclusion from federal income and payroll taxes for employer-based health insurance for people under age 65, as well as the penalty payments by employers. The tax value represents the change in tax revenue if the exclusion from federal income and payroll taxes were repealed and the total compensation paid by the employer (including employer's payroll taxes) remained constant by increasing wages. The estimates differ from those of the tax expenditure for the exclusion. The tax expenditure represents the change in tax revenue if the amount of excluded compensation was taxed and is larger than the tax value. Neither measure reflects employees' behavioral responses to the change.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 59
+      }
+    },
+    {
+      "marker": "i",
+      "text": "The estimates shown, which JCT produced, do not include effects stemming from the deduction for people over age 65.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 60
+      }
+    },
+    {
+      "marker": "j",
+      "text": "For Medicaid, the outlays reflect only medical services for noninstitutionalized enrollees under age 65 who have full Medicaid benefits.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 61
+      }
+    },
+    {
+      "marker": "k",
+      "text": "For Medicare, the outlays are for benefits net of offsetting receipts for noninstitutionalized beneficiaries under age 65. The September 2020 estimates include Part D spending by the federal government for Medicare beneficiaries under 65 (estimates prior to that time do not).",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 62
+      }
+    },
+    {
+      "marker": "l",
+      "text": "Excludes the associated effects on revenues of changes in taxable compensation, which are included in the estimate of the tax exclusion for employment-based insurance.",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 63
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP a",
+      "footnote_row": 37,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP a",
+      "footnote_row": 37,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP a",
+      "footnote_row": 37,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP a",
+      "footnote_row": 37,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP a",
+      "footnote_row": 37,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP a",
+      "footnote_row": 37,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Nongroup Coverage and the Basic Health Program / Nongroup coverage purchased through marketplaces / Subsidized",
+      "source_label": "Nongroup coverage purchased through marketplaces b",
+      "footnote_row": 38,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Nongroup Coverage and the Basic Health Program / Nongroup coverage purchased through marketplaces / Subtotal",
+      "source_label": "Nongroup coverage purchased through marketplaces b",
+      "footnote_row": 38,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Nongroup Coverage and the Basic Health Program / Nongroup coverage purchased through marketplaces / Unsubsidized",
+      "source_label": "Nongroup coverage purchased through marketplaces b",
+      "footnote_row": 38,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 39,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 40,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 23,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 41,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 24,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO and JCT's September 2020 Projections for Health Insurance Coverage, 2020 to 2030 / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 42,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage a,b",
+      "footnote_row": 42,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 6,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage a,b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 6,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance c",
+      "footnote_row": 44,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Small-employer tax credits b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP d",
+      "footnote_row": 45,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP d",
+      "footnote_row": 45,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP d",
+      "footnote_row": 45,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP d",
+      "footnote_row": 45,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP d",
+      "footnote_row": 45,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP d",
+      "footnote_row": 45,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Medicare",
+      "source_label": "Medicare e",
+      "footnote_row": 46,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Taxes and Penalties Related to Coverage / Net receipts from tax on health insurance providers",
+      "source_label": "Net receipts from tax on health insurance providers f",
+      "footnote_row": 47,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "CBO and JCT's September 2020 Projections for Net Federal Subsidies for Health Insurance Coverage, 2020 to 2030 / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties g",
+      "footnote_row": 48,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Employment-Based Coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Total",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicare",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Subsidized nongroup",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Total, nongroup coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Unsubsidized nongroup",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Other Coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Total Population",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Uninsured",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Employment-Based Coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicare",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Subsidized nongroup",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Total, nongroup coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Unsubsidized nongroup",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Other Coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Total Population",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Uninsured",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Employment-Based Coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicare",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Subsidized nongroup",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Total, nongroup coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Unsubsidized nongroup",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Other Coverage",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Total Population",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Uninsured",
+      "source_label": "Insurance Coverage for the Yeara (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Employment-Based Coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Total",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicare",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Subsidized nongroup",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Total, nongroup coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Unsubsidized nongroup",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Other Coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Total Population",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Uninsured",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Employment-Based Coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicare",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Subsidized nongroup",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Total, nongroup coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Unsubsidized nongroup",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Other Coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Total Population",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Uninsured",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Employment-Based Coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicare",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Subsidized nongroup",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Total, nongroup coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Unsubsidized nongroup",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Other Coverage",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Total Population",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Uninsured",
+      "source_label": "Average Insurance Coverage Over the Perioda (Millions of people)",
+      "footnote_row": 52,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 5,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicaid and CHIP / Total",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicaid and CHIP / Total",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Blind and disabled in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicaid and CHIP / Total",
+      "source_label": "Medicaid and CHIP b",
+      "footnote_row": 53,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 54,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 54,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 54,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 54,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 54,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Nongroup Coverage and the Basic Health Program / Coverage through the Basic Health Program",
+      "source_label": "Coverage through the Basic Health Program c",
+      "footnote_row": 54,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Medicare",
+      "source_label": "Medicare d",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Other Coverage",
+      "source_label": "Other Coverage e",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / Difference / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / March 2020 Projection / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Average Insurance Coverage Over the Period (Millions of people) / September 2020 Projection / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / Difference / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / March 2020 Projection / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Insurance Coverage for the Year (Millions of people) / September 2020 Projection / Uninsured",
+      "source_label": "Uninsured f",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Employment-Based Coverage / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Gross Subsidies",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Net collections and payments for risk adjustment and reinsurance",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Outlays for the Basic Health Program",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Premium tax credits",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Children",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicare",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Net Subsidies",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Gross Subsidies",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Net collections and payments for risk adjustment and reinsurance",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Outlays for the Basic Health Program",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Premium tax credits",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicare",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Net Subsidies",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Gross Subsidies",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Net collections and payments for risk adjustment and reinsurance",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Outlays for the Basic Health Program",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Premium tax credits",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicare",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Net Subsidies",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Effects on the Federal Deficit g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Employment-Based Coverage / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Gross Subsidies",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Net collections and payments for risk adjustment and reinsurance",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Outlays for the Basic Health Program",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Premium tax credits",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Marketplace-Related Coverage and the Basic Health Program / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Children",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicare",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Net Subsidies",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Gross Subsidies",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Net collections and payments for risk adjustment and reinsurance",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Outlays for the Basic Health Program",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Premium tax credits",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicare",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Net Subsidies",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Small-employer tax credits",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Gross Subsidies",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Net collections and payments for risk adjustment and reinsurance",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Outlays for the Basic Health Program",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Premium tax credits",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Marketplace-Related Coverage and the Basic Health Program / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicare",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Net Subsidies",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Effects on the Cumulative Federal Deficit Over the Period g (Billions of dollars)",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 23,
+        "column": 6
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage h",
+      "footnote_row": 59,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage h",
+      "footnote_row": 59,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage h",
+      "footnote_row": 59,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage h",
+      "footnote_row": 59,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage h",
+      "footnote_row": 59,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverage h",
+      "footnote_row": 59,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance i",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance i",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance i",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance i",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance i",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Income tax deduction for self-employment health insurance i",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Children",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Children",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Blind and Disabled",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Children",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicaid and CHIP / Subtotal",
+      "source_label": "Medicaid and CHIP j",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Medicare",
+      "source_label": "Medicare k",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Medicare",
+      "source_label": "Medicare k",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Medicare",
+      "source_label": "Medicare k",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Medicare",
+      "source_label": "Medicare k",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Medicare",
+      "source_label": "Medicare k",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Medicare",
+      "source_label": "Medicare k",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / Difference / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties l",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 44,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / March 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties l",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 44,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Effects on the Cumulative Federal Deficit Over the Period (Billions of dollars) / September 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties l",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 44,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / Difference / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties l",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 44,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / March 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties l",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 44,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Effects on the Federal Deficit (Billions of dollars) / September 2020 Projection / Taxes and Penalties Related to Coverage / Gross collections of employer penalties",
+      "source_label": "Gross collections of employer penalties l",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 44,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Sources: Congressional Budget Office; staff of the Joint Committee on Taxation. These projections reflect legsilation, administrative actions and regulatory changes through early July 2020, as well as premiums at that time. They are based on the economic forecast that CBO completed on June 26, 2020, and do not account for changes to the nation's economic outlook and fiscal situation arising since then from the current public health emergency. Numbers may not add up to totals because of rounding. The table shows coverage for the civilian noninstitutionalized population under age 65. The components do not sum to the total population because some people report multiple sources of coverage. CBO and JCT estimate that in every year of the projection period, between 12 million and 14 million people (or about 5 percent) have multiple sources of coverage, such as employment-based coverage and Medicaid. Estimates reflect average monthly enrollment over the course of a year and include spouses and dependents covered under family policies. ACA = Affordable Care Act; CHIP = Children’s Health Insurance Program; JCT = Joint Committee on Taxation.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 1",
+        "row": 31
+      }
+    },
+    {
+      "text": "Sources: Congressional Budget Office; staff of the Joint Committee on Taxation. These projections reflect legsilation, administrative actions and regulatory changes through early July 2020, as well as premiums at that time. They are based on the economic forecast that CBO completed on June 26, 2020, and do not account for changes to the nation's economic outlook and fiscal situation arising since then from the current public health emergency. Numbers may not add up to totals because of rounding. The table shows subsidies for the civilian noninstitutionalized population under age 65. Positive numbers indicate an increase in the deficit, and negative numbers indicate a decrease in the deficit. The table excludes outlays made by the federal government in its capacity as an employer. ACA = Affordable Care Act; CHIP = Children’s Health Insurance Program; JCT = Joint Committee on Taxation; GDP = Gross Domestic Product * = between zero and $500 million.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 2",
+        "row": 35
+      }
+    },
+    {
+      "text": "Sources: Congressional Budget Office; staff of the Joint Committee on Taxation. The March 2020 projections reflect legislation, administrative actions and regulatroy changes through early March 2020 as well as premiums at that time. They are based on the economic forecast that CBO completed on January 7, 2020. The September 2020 projections reflect such governmental effects through early July 2020 and the economic forecast completed on June 26, 2020. Numbers may not add up to totals because of rounding. Estimates of insurance coverage apply to calendar years, and estimates of the effect on the federal deficit apply to fiscal years. The table applies to the civilian noninstitutionalized population under age 65. ACA = Affordable Care Act; CHIP = Children’s Health Insurance Program; JCT = Joint Committee on Taxation; * = between −100,000 and 100,000; ** = between −$500 million and $500 million.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2020-09-healthinsurance.xlsx",
+        "sheet": "Table 3",
+        "row": 46
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "dataset": "highway_trust_fund",
+  "program_id": "51300",
+  "program": "Highway Trust Fund",
+  "vintage": "2024-02",
+  "data_file": "baseline_2024-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "3d0395a23ce4cff3e39d784747ac05fb59336a2065938b32350381578637f523",
+  "row_count": 144,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2023,
+    "end_year": 2034
+  },
+  "period_coverage": {
+    "start_year": 2023,
+    "end_year": 2034
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51300-2024-02-highwaytrustfund.xlsx"
+  ],
+  "source_sheets": [
+    "HTF_02-2024"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": false,
+  "aggregation_note": null,
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Under current law, the Highway Trust Fund cannot incur negative balances. However, following the rules governing baseline projections in the Balanced Budget and Emergency Deficit Control Act of 1985, CBO’s baseline for surface transportation spending reflects the assumption that obligations presented to the Highway Trust Fund will be paid in full. The memorandum to this table shows the cumulative shortfall of fund balances, assuming spending amounts consistent with CBO’s February 2024 baseline. Following the rules for baseline construction, those amounts are estimated by adjusting the obligation limitations enacted under the Further Continuing Appropriations and Other Extensions Act, 2024, by projected inflation.",
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 36
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Flexed balances are amounts transferred from the highway account to the transit account.",
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 40
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Some of the taxes that are credited to the Highway Trust Fund are scheduled to expire on September 30, 2028, including the taxes on tires and all but 4.3 cents of the federal tax on motor fuels. However, under the rules governing baseline projections, these estimates reflect the assumption that all of the expiring taxes credited to the fund will continue to be collected after fiscal year 2028.",
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 41
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "b",
+      "category_path": "Highway Trust Fund Accounts / BUDGET INFORMATION / Highway Account / Flexed Balances",
+      "source_label": "Flexed Balancesb",
+      "footnote_row": 40,
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Highway Trust Fund Accounts / BUDGET INFORMATION / Highway Account / Revenues and Interest",
+      "source_label": "Revenues and Interestc",
+      "footnote_row": 41,
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Highway Trust Fund Accounts / BUDGET INFORMATION / Transit Account / Flexed Balances",
+      "source_label": "Flexed Balancesb",
+      "footnote_row": 40,
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Highway Trust Fund Accounts / BUDGET INFORMATION / Transit Account / Revenues and Interest",
+      "source_label": "Revenues and Interestc",
+      "footnote_row": 41,
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 23,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Highway Trust Fund Accounts / BUDGET INFORMATION / Memorandum: / Cumulative Shortfall / Highway Account",
+      "source_label": "Cumulative Shortfalla",
+      "footnote_row": 36,
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Highway Trust Fund Accounts / BUDGET INFORMATION / Memorandum: / Cumulative Shortfall / Transit Account",
+      "source_label": "Cumulative Shortfalla",
+      "footnote_row": 36,
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 29,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51300-2024-02-highwaytrustfund.xlsx",
+        "sheet": "HTF_02-2024",
+        "row": 34
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "dataset": "snap",
+  "program_id": "51312",
+  "program": "SNAP",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "1c9295e639869df9a28d9696c87c4b47864006270d7896d8422f68db884a96c4",
+  "row_count": 241,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51312-2020-03-snap.xlsx"
+  ],
+  "source_sheets": [
+    "SNAP"
+  ],
+  "units": [
+    "Dollars per person",
+    "Millions of dollars",
+    "Millions of people",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Excludes employment and training.",
+      "source": {
+        "file": "51312-2020-03-snap.xlsx",
+        "sheet": "SNAP",
+        "row": 68
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Budget Authority Other Than Benefits and Nutrition Assistance for Puerto Rico and American Samoa / State Administration",
+      "source_label": "State Administrationa",
+      "footnote_row": 68,
+      "source": {
+        "file": "51312-2020-03-snap.xlsx",
+        "sheet": "SNAP",
+        "row": 42,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation's economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51312-2020-03-snap.xlsx",
+        "sheet": "SNAP",
+        "row": 62
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51312-2020-03-snap.xlsx",
+        "sheet": "SNAP",
+        "row": 66
+      }
+    }
+  ]
+}

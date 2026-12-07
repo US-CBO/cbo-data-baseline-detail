@@ -1,0 +1,307 @@
+workbooks:
+- workbook: 51293-2019-05-Child-Nutrition.xlsx
+  sheets:
+  - sheet: CNP May 2019
+    classification: data
+    include: true
+    output_dataset: child_nutrition_2019_05
+    verification_target: cbo-child-nutrition-2019-05
+    header_rows: 1-30
+    first_data_row: 31
+    year_column_strategy: column_index
+    year_columns:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    unit: Millions of Dollars, by Fiscal Year
+    unit_overrides:
+    - rows: 67
+      unit: Index ratio
+    - rows: 71
+      unit: Index ratio
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51293-2020-01-childnutrition.xlsx
+  sheets:
+  - sheet: CNP
+    classification: data
+    include: true
+    output_dataset: childnutrition_2020_01
+    verification_target: cbo-childnutrition-2020-01
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+- workbook: 51293-2020-03-childnutrition.xlsx
+  sheets:
+  - sheet: CNP
+    classification: data
+    include: true
+    output_dataset: childnutrition_2020_03
+    verification_target: cbo-childnutrition-2020-03
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+- workbook: 51293-2021-02-childnutrition.xlsx
+  sheets:
+  - sheet: Child Nutrition_2-2021
+    classification: data
+    include: true
+    output_dataset: childnutrition_2021_02
+    verification_target: cbo-childnutrition-2021-02
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+- workbook: 51293-2021-07-childnutrition.xlsx
+  sheets:
+  - sheet: Child Nutrition_07-2021
+    classification: data
+    include: true
+    output_dataset: childnutrition_2021_07
+    verification_target: cbo-childnutrition-2021-07
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+- workbook: 51293-2022-05-childnutrition_0.xlsx
+  sheets:
+  - sheet: Child Nutrition_05-2022
+    classification: data
+    include: true
+    output_dataset: childnutrition_0_2022_05
+    verification_target: cbo-childnutrition-0-2022-05
+    header_rows: 1-12
+    first_data_row: 13
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: By Fiscal Year, Millions of Dollars
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51293-2023-05-childnutrition.xlsx
+  sheets:
+  - sheet: Child Nutrition_05-2023
+    classification: data
+    include: true
+    output_dataset: childnutrition_2023_05
+    verification_target: cbo-childnutrition-2023-05
+    header_rows: 1-11
+    first_data_row: 12
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: By Fiscal Year, Millions of Dollars
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51293-2024-02-childnutrition_0.xlsx
+  sheets:
+  - sheet: Child Nutrition_02-2024
+    classification: data
+    include: true
+    output_dataset: childnutrition_0_2024_02
+    verification_target: cbo-childnutrition-0-2024-02
+    header_rows: 1-12
+    first_data_row: 13
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51293-2024-06-childnutrition.xlsx
+  sheets:
+  - sheet: Child Nutrition_06-2024
+    classification: data
+    include: true
+    output_dataset: childnutrition_2024_06
+    verification_target: cbo-childnutrition-2024-06
+    header_rows: 1-12
+    first_data_row: 13
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51293-2025-01-childnutrition.xlsx
+  sheets:
+  - sheet: Child Nutrition_01-2025 (2)
+    classification: data
+    include: true
+    output_dataset: childnutrition_2025_01
+    verification_target: cbo-childnutrition-2025-01
+    header_rows: 1-12
+    first_data_row: 13
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51293-2026-02-childnutrition.xlsx
+  sheets:
+  - sheet: Child Nutrition_02-2026
+    classification: data
+    include: true
+    output_dataset: childnutrition_2026_02
+    verification_target: cbo-child-nutrition-2026-02
+    header_rows: 1-12
+    first_data_row: 13
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - manually reviewed February 2026 layout

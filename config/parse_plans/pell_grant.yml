@@ -1,0 +1,575 @@
+workbooks:
+- workbook: 51304-2019-05-Pell-Grant.xlsx
+  sheets:
+  - sheet: Table 1
+    classification: data
+    include: true
+    output_dataset: pell_grant_2019_05
+    verification_target: cbo-pell-grant-2019-05
+    header_rows: 1-9
+    first_data_row: 10
+    year_column_strategy: column_index
+    year_columns:
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: Table 2
+    classification: data
+    include: true
+    output_dataset: pell_grant_2019_05
+    verification_target: cbo-pell-grant-2019-05
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+  - sheet: Table 3
+    classification: data
+    include: true
+    output_dataset: pell_grant_2019_05
+    verification_target: cbo-pell-grant-2019-05
+    header_rows: 1-8
+    first_data_row: 9
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51304-2020-01-pellgrant.xlsx
+  sheets:
+  - sheet: Cumulative Shortfall-Surplus
+    classification: data
+    include: true
+    output_dataset: pellgrant_2020_01
+    verification_target: cbo-pellgrant-2020-01
+    header_rows: 1-9
+    first_data_row: 10
+    year_column_strategy: column_index
+    year_columns:
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: Pell Grant Baseline
+    classification: data
+    include: true
+    output_dataset: pellgrant_2020_01
+    verification_target: cbo-pellgrant-2020-01
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+  - sheet: Pell Program Costs
+    classification: data
+    include: true
+    output_dataset: pellgrant_2020_01
+    verification_target: cbo-pellgrant-2020-01
+    header_rows: 1-8
+    first_data_row: 9
+    year_column_strategy: column_index
+    row_labels:
+    - rows: 36
+      label: Total Projected Recipients (Unrounded)
+    unit_overrides:
+    - rows: 36
+      unit: People
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of Dollars, by Fiscal Year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51304-2020-03-pellgrant_0.xlsx
+  sheets:
+  - sheet: Cumulative Shortfall-Surplus
+    classification: data
+    include: true
+    output_dataset: pellgrant_0_2020_03
+    verification_target: cbo-pellgrant-0-2020-03
+    header_rows: 1-9
+    first_data_row: 10
+    year_column_strategy: column_index
+    year_columns:
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    unit: Historical Pell Grant Funding and Program Costs (Millions of dollars)
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: Pell Grant Baseline
+    classification: data
+    include: true
+    output_dataset: pellgrant_0_2020_03
+    verification_target: cbo-pellgrant-0-2020-03
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Budget Authority Needed to Support a Maximum Award of $5,285 and Available Funding (Millions of dollars)
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+  - sheet: Pell Program Costs
+    classification: data
+    include: true
+    output_dataset: pellgrant_0_2020_03
+    verification_target: cbo-pellgrant-0-2020-03
+    header_rows: 1-8
+    first_data_row: 9
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Assumed Discretionary Maximum Award (Dollars)a
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+- workbook: 51304-2021-02-pellgrant.xlsx
+  sheets:
+  - sheet: Pell Grants_2-2021
+    classification: data
+    include: true
+    output_dataset: pellgrant_2021_02
+    verification_target: cbo-pellgrant-2021-02
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    unit: Budget authority in millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+- workbook: 51304-2021-07-pellgrant.xlsx
+  sheets:
+  - sheet: Pell Grants
+    classification: data
+    include: true
+    output_dataset: pellgrant_2021_07
+    verification_target: cbo-pellgrant-2021-07
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: column_index
+    year_columns:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    unit: Budget authority in millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - first data row could not be inferred — manual review needed
+  - sheet: KEEP
+    classification: unknown
+    include: false
+    output_dataset: null
+    verification_target: null
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: none
+    year_columns: []
+    unit: ''
+    notes:
+    - first data row could not be inferred — manual review needed
+- workbook: 51304-2022-05-pellgrant.xlsx
+  sheets:
+  - sheet: Pell_05-2022
+    classification: data
+    include: true
+    output_dataset: pellgrant_2022_05
+    verification_target: cbo-pellgrant-2022-05
+    header_rows: 1-14
+    first_data_row: 15
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: By fiscal year, budget authority in millions of dollars
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: KEEP
+    classification: unknown
+    include: false
+    output_dataset: null
+    verification_target: null
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: none
+    year_columns: []
+    unit: ''
+    notes:
+    - first data row could not be inferred — manual review needed
+- workbook: 51304-2023-05-pellgrant.xlsx
+  sheets:
+  - sheet: Pell_05-2023
+    classification: data
+    include: true
+    output_dataset: pellgrant_2023_05
+    verification_target: cbo-pellgrant-2023-05
+    header_rows: 1-14
+    first_data_row: 15
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: By fiscal year, budget authority in millions of dollars
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: KEEP
+    classification: unknown
+    include: false
+    output_dataset: null
+    verification_target: null
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: none
+    year_columns: []
+    unit: ''
+    notes:
+    - first data row could not be inferred — manual review needed
+- workbook: 51304-2024-06-pellgrant.xlsx
+  sheets:
+  - sheet: Pell_06-2024-rev
+    classification: data
+    include: true
+    output_dataset: pellgrant_2024_06
+    verification_target: cbo-pellgrant-2024-06
+    header_rows: 1-14
+    first_data_row: 15
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Budget authority in millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: KEEP
+    classification: unknown
+    include: false
+    output_dataset: null
+    verification_target: null
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: none
+    year_columns: []
+    unit: ''
+    notes:
+    - first data row could not be inferred — manual review needed
+- workbook: 51304-2025-01-pellgrant.xlsx
+  sheets:
+  - sheet: T1_Pell_01-2025
+    classification: data
+    include: true
+    output_dataset: pellgrant_2025_01
+    verification_target: cbo-pellgrant-2025-01
+    header_rows: 1-13
+    first_data_row: 14
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Budget authority in millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: T2_Pell_01-2025
+    classification: data
+    include: true
+    output_dataset: pellgrant_2025_01
+    verification_target: cbo-pellgrant-2025-01
+    header_rows: 1-13
+    first_data_row: 14
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - merged cells present — verify header parsing
+    - multiple logical tables detected — may need manual split
+  - sheet: KEEP
+    classification: unknown
+    include: false
+    output_dataset: null
+    verification_target: null
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: none
+    year_columns: []
+    unit: ''
+    notes:
+    - first data row could not be inferred — manual review needed
+- workbook: 51304-2026-02-pellgrant.xlsx
+  sheets:
+  - sheet: T1_Pell_02-2026
+    classification: data
+    include: true
+    output_dataset: pellgrant_2026_02
+    verification_target: cbo-pell-grant-2026-02-table-1
+    header_rows: 1-13
+    first_data_row: 14
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Budget authority in millions of dollars, by fiscal year
+    notes:
+    - manually reviewed February 2026 layout
+  - sheet: T2_Pell_01-2026
+    classification: data
+    include: true
+    output_dataset: pellgrant_2026_02
+    verification_target: cbo-pell-grant-2026-02-table-2
+    header_rows: 1-12
+    first_data_row: 13
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - source sheet is labeled January 2026 inside the February workbook
+  - sheet: T3_Pell_02-2026
+    classification: data
+    include: true
+    output_dataset: pellgrant_2026_02
+    verification_target: cbo-pell-grant-2026-02-table-3
+    header_rows: 1-14
+    first_data_row: 15
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    unit: Millions of dollars, by fiscal year
+    notes:
+    - includes annual and cumulative fiscal-year columns
+  - sheet: T4_Pell_02-2026
+    classification: data
+    include: true
+    output_dataset: pellgrant_2026_02
+    verification_target: cbo-pell-grant-2026-02-table-4
+    header_rows: 1-15
+    first_data_row: 16
+    year_column_strategy: column_index
+    year_columns:
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    unit: Millions of dollars, by fiscal year
+    missing_footnotes:
+    - row: 30
+      column: 1
+      marker: d
+    notes:
+    - manually reviewed February 2026 layout
+    - the source uses marker d on row 30 but defines only notes a-c
+  - sheet: KEEP
+    classification: notes
+    include: false
+    output_dataset: null
+    verification_target: null
+    header_rows: 1-1
+    first_data_row: null
+    year_column_strategy: none
+    year_columns: []
+    unit: ''
+    notes:
+    - workbook authoring sheet with no published data table

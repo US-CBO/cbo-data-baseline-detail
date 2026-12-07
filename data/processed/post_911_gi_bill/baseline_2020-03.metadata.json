@@ -1,0 +1,93 @@
+{
+  "dataset": "post_911_gi_bill",
+  "program_id": "53726",
+  "program": "Post-9/11 GI Bill",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "5aa322bbf55d686e7e0af1eb122234a52c88a5216688a5d25f56537d215c14d3",
+  "row_count": 55,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "53726-2020-03-post911gibill.xlsx"
+  ],
+  "source_sheets": [
+    "post911GI"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "The Department of Veterans Affairs (VA) makes certain payments under the Post-9/11 GI Bill (housing allowances and supplementary benefits) to beneficiaries on the first day of the month. If the first day of the month occurs on a weekend or holiday, VA will make the payments on the preceding business day. When this occurs in October (the beginning of the fiscal year), the payment is made at the end of September (in the preceding fiscal year). This results in shifting the October payments in fiscal years 2023, 2024, and 2029 backwards into fiscal years 2022, 2023, and 2028, respectively.",
+      "source": {
+        "file": "53726-2020-03-post911gibill.xlsx",
+        "sheet": "post911GI",
+        "row": 21
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Adjustment for Timing Shifts (Millions of dollars)",
+      "source_label": "Adjustment for Timing Shifts (Millions of dollars)a",
+      "footnote_row": 21,
+      "source": {
+        "file": "53726-2020-03-post911gibill.xlsx",
+        "sheet": "post911GI",
+        "row": 14,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "53726-2020-03-post911gibill.xlsx",
+        "sheet": "post911GI",
+        "row": 19
+      }
+    }
+  ]
+}

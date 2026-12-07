@@ -1,0 +1,1029 @@
+{
+  "dataset": "health_insurance",
+  "program_id": "51298",
+  "program": "Health Insurance",
+  "vintage": "2026-02",
+  "data_file": "baseline_2026-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "3b7d73987604ea969da2294d53292999095b727c6197b3b914512a2d75f541b9",
+  "row_count": 550,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2025,
+    "end_year": 2036
+  },
+  "period_coverage": {
+    "start_year": 2025,
+    "end_year": 2036
+  },
+  "period_types": [
+    "calendar_year",
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51298-2026-02-healthinsurance.xlsx"
+  ],
+  "source_sheets": [
+    "healthinsuranceT1_02-2026",
+    "healthinsuranceT2_02-2026"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Millions of people",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Estimates are preliminary and subject to revision.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 55
+      }
+    },
+    {
+      "marker": "b",
+      "text": "CBO considers people to be uninsured if they are not covered by an insurance plan or enrolled in a government program that provides financial protection from major medical expenses. Estimates include people enrolled only in Medicare Part A or Part B, people receiving only partial Medicaid benefits, and people enrolled in some short-term plans.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 56
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Includes enrollees in the military’s TRICARE program and health care provided by the Department of Veterans Affairs but does not include people with Medicare wraparound coverage provided through a former employer.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 58
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Medicaid enrollment includes only enrollees with full benefits. Estimates have been adjusted to account for people enrolled in more than one state.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 60
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Includes only people who are enrolled in both Medicare Part A and Part B.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 61
+      }
+    },
+    {
+      "marker": "f",
+      "text": "The marketplaces established under the ACA are operated by the federal government, state governments, or partnerships between the two. Estimates do not include enrollees in supplemental medigap plans.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 62
+      }
+    },
+    {
+      "marker": "g",
+      "text": "The Basic Health Program allows states to establish a coverage program primarily for people whose income is between 138 percent and 200 percent of the federal poverty level. The federal government provides states with funding equal to 95 percent of the amount in subsidies for which enrollees would otherwise have been eligible through a marketplace. Only the District of Columbia, Minnesota, and Oregon currently operate such programs. Estimates include enrollment in New York’s Essential Plan, which is funded through an ACA waiver and mirrors the Basic Health Program, with eligibility up to 250 percent of the federal poverty level. New York’s Essential Plan is anticipated to transition to the Basic Health Program in 2026.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 64
+      }
+    },
+    {
+      "marker": "h",
+      "text": "In 2026, the largest sources of coverage in this category are student health plans (3 million people), correctional facilities (2 million people) and state-sponsored health plans (2 million people). The Indian Health Service and foreign sources of coverage account for most of the remaining people in this category.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 68
+      }
+    },
+    {
+      "marker": "i",
+      "text": "Some people enroll in multiple sources of coverage. The estimate for that group is calculated as the sum of the individual coverage categories and the uninsured minus the total population. CBO did not assign enrollees to a primary source of coverage.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 70
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Estimates are preliminary and subject to revision.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 57
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These estimates, provided by JCT, reflect the tax value of the exclusion of employment-based health insurance from federal income and payroll taxes and penalty payments by employers. They do not include the tax value of the exclusion associated with Medicare wraparound coverage for former employees. The tax value is the change in tax revenues that would result if the exclusion from federal income and payroll taxes was repealed and the total compensation paid by the employer (including the employer’s payroll taxes) remained constant by increasing wages. The estimates differ from those of the tax expenditure for the exclusion. The tax expenditure is the change in tax revenues that would result if the amount of excluded compensation was taxed and was larger than the tax value.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 58
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Includes increases in outlays and reductions in revenues.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 62
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Excludes the associated effects on revenues of changes in taxable compensation, which are included in the estimates of the tax exclusion for employment-based insurance. If those effects were included, net revenues from penalty payments by employers would total $2 billion over the 10-year period.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 63
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Medicaid spending is for medical services for enrollees with full Medicaid benefits.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 65
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Spending for Medicare beneficiaries enrolled in Part A and Part B. Estimates include Part D benefits, which are calculated net of premiums and certain other payments to the government and have been adjusted to exclude the effects of shifts that occur in the timing of monthly payments when October 1 falls on a weekend.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 66
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Section 1332 of the ACA allows states to apply for federal waivers for some of the act’s rules governing insurance markets and to receive federal assistance in paying for programs that offer health insurance. To obtain a waiver, a state’s proposal must be budget neutral and must provide insurance coverage that is comparable to coverage required by the ACA.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 68
+      }
+    },
+    {
+      "marker": "h",
+      "text": "The risk adjustment program is intended to stabilize premiums in the nongroup and small-group markets. The federal government collects fees from insurers with enrollees who are relatively more healthy and makes roughly offsetting payments to insurers with enrollees who are relatively less healthy.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 74
+      }
+    },
+    {
+      "marker": "i",
+      "text": "Includes federal subsidies for supplemental or partial coverage that, on its own, would not provide financial protection against major medical expenses and thus would not meet CBO’s definition of health insurance. Estimates include the tax value of the exclusion associated with Medicare wraparound coverage provided to former employees; Medicare spending on enrollees who receive only Part A or Part B benefits; and Medicaid spending for enrollees who receive partial benefits, such as beneficiaries who also are eligible for Medicare and for whom Medicaid pays only Medicare premiums or cost sharing.",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 76
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Basic Health Program",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Employment-Based Coverage",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Adults otherwise eligible for Medicaid",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Blind and disabled people in Medicaid",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / CHIP",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / People age 65 or older in Medicaid",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Subtotal, Medicaid and CHIP",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicare",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Memorandum: / People With Multiple Sources of Coverage",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Memorandum: / Share of the Population That Is Uninsured (Percent)",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Memorandum: / Uninsured People With Medicare Part A or Part B Only",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased outside ACA marketplaces",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased through ACA marketplaces / Subsidized",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased through ACA marketplaces / Subtotal, Purchased Through ACA Marketplaces",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased through ACA marketplaces / Unsubsidized",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Subtotal, Nongroup Coverage",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Other Coverage",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Total Population",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Total Population / Insured",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Total Population / Uninsured",
+      "source_label": "2025a",
+      "footnote_row": 55,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 8,
+        "column": 7
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Total Population / Uninsured",
+      "source_label": "Uninsuredb",
+      "footnote_row": 56,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 15,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Employment-Based Coverage",
+      "source_label": "Employment-Based Coveragec",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Adults otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Blind and disabled people in Medicaid",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / People age 65 or older in Medicaid",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicaid and CHIP / Subtotal, Medicaid and CHIP",
+      "source_label": "Medicaid and CHIPd",
+      "footnote_row": 60,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Medicare",
+      "source_label": "Medicaree",
+      "footnote_row": 61,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased outside ACA marketplaces",
+      "source_label": "Nongroup Coveragef",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased through ACA marketplaces / Subsidized",
+      "source_label": "Nongroup Coveragef",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased through ACA marketplaces / Subtotal, Purchased Through ACA Marketplaces",
+      "source_label": "Nongroup Coveragef",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Purchased through ACA marketplaces / Unsubsidized",
+      "source_label": "Nongroup Coveragef",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Nongroup Coverage / Subtotal, Nongroup Coverage",
+      "source_label": "Nongroup Coveragef",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Basic Health Program",
+      "source_label": "Basic Health Programg",
+      "footnote_row": 64,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 38,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Other Coverage",
+      "source_label": "Other Coverageh",
+      "footnote_row": 68,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 40,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "CBO’s Projections of Health Insurance Coverage, by Source / PARTICIPATION INFORMATION / Memorandum: / People With Multiple Sources of Coverage",
+      "source_label": "People With Multiple Sources of Coveragei",
+      "footnote_row": 70,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 44,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Gross collections of penalty payments by employers",
+      "source_label": "Employment-Based Coveragea",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Income tax deduction for self-employment health insurance",
+      "source_label": "Employment-Based Coveragea",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Small business health insurance tax credit",
+      "source_label": "Employment-Based Coveragea",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Subtotal, Employment-Based Coverage",
+      "source_label": "Employment-Based Coveragea",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Employment-Based Coveragea",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverageb, c",
+      "footnote_row": 58,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 14,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Tax exclusion for employment-based coverage",
+      "source_label": "Tax exclusion for employment-based coverageb, c",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 14,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Small business health insurance tax credit",
+      "source_label": "Small business health insurance tax creditc",
+      "footnote_row": 62,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 16,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Employment-Based Coverage / Gross collections of penalty payments by employers",
+      "source_label": "Gross collections of penalty payments by employersd",
+      "footnote_row": 63,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 17,
+        "column": 2
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / Adults made eligible for Medicaid by the ACA",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / Adults otherwise eligible for Medicaid",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / Blind and disabled people in Medicaid",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / CHIP",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / Children in Medicaid",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / People age 65 or older in Medicaid",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicaid and CHIP / Subtotal, Medicaid and CHIP",
+      "source_label": "Medicaid and CHIPe",
+      "footnote_row": 65,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Medicare",
+      "source_label": "Medicaref",
+      "footnote_row": 66,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Premium Tax Credit and Related Spending / Outlays for the premium tax credit",
+      "source_label": "Outlays for the premium tax credita",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 32,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Premium Tax Credit and Related Spending / Revenue reductions from the premium tax credit",
+      "source_label": "Revenue reductions from the premium tax credita",
+      "footnote_row": 57,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 33,
+        "column": 2
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Premium Tax Credit and Related Spending / Outlays for ACA section 1332 waivers and the Basic Health Program",
+      "source_label": "Basic Health Programg",
+      "footnote_row": 68,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 35,
+        "column": 3
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Premium Tax Credit and Related Spending / Collections for risk adjustment",
+      "source_label": "Collections for risk adjustmenth",
+      "footnote_row": 74,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 36,
+        "column": 2
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Premium Tax Credit and Related Spending / Payments for risk adjustment",
+      "source_label": "Payments for risk adjustmenth",
+      "footnote_row": 74,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 37,
+        "column": 2
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "CBO and JCT's Projections of Net Federal Subsidies for Health Insurance / BUDGET INFORMATION / Other Federal Subsidies Associated With Supplemental or Partial Benefits",
+      "source_label": "Supplemental or Partial Benefitsi",
+      "footnote_row": 76,
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 41,
+        "column": 2
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Source: Congressional Budget Office. Components may not sum to totals because of rounding; ACA = Affordable Care Act; CHIP = Children’s Health Insurance Program.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 49
+      }
+    },
+    {
+      "text": "Coverage estimates are for the Social Security area population (the relevant population for the calculation of Social Security payroll taxes and benefits). Estimates are for the average month of a year and include spouses and dependents as applicable. Estimates exclude people with supplemental or partial coverage that, on its own, would not provide financial protection against major medical expenses and thus would not meet CBO’s definition of health insurance.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT1_02-2026",
+        "row": 52
+      }
+    },
+    {
+      "text": "Sources: Congressional Budget Office; staff of the Joint Committee on Taxation. Components may not sum to totals because of rounding. ACA = Affordable Care Act; CHIP = Children’s Health Insurance Program; JCT = staff of the Joint Committee on Taxation; n.a = not available; * = between zero and $500 million; ** = between -$500 million and zero.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 50
+      }
+    },
+    {
+      "text": "Estimates of federal subsidies are for the Social Security area population (the relevant population for the calculation of Social Security payroll taxes and benefits). Discretionary outlays (such as spending on veterans’ health programs) and outlays made by the federal government in its capacity as an employer (such as spending on the Federal Employees Health Benefits program and the military’s TRICARE health program) are excluded.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 54
+      }
+    },
+    {
+      "text": "The Basic Health Program allows states to establish a coverage program primarily for people whose income is between 138 percent and 200 percent of the federal poverty level. The federal government provides states with funding equal to 95 percent of the amount in subsidies for which enrollees would otherwise have been eligible through a marketplace. Only the District of Columbia, Minnesota, and Oregon currently operate such programs. Estimates include enrollment in New York’s Essential Plan, which is funded through a section 1332 waiver and mirrors the Basic Health Program, with eligibility up to 250 percent of the federal poverty level. New York’s Essential Plan is anticipated to transition to the Basic Health Program in 2026.",
+      "origin": "workbook",
+      "source": {
+        "file": "51298-2026-02-healthinsurance.xlsx",
+        "sheet": "healthinsuranceT2_02-2026",
+        "row": 70
+      }
+    }
+  ]
+}

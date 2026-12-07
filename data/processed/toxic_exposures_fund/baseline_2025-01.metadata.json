@@ -1,0 +1,159 @@
+{
+  "dataset": "toxic_exposures_fund",
+  "program_id": "60044",
+  "program": "Toxic Exposures Fund",
+  "vintage": "2025-01",
+  "data_file": "baseline_2025-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "062bba4b66d1606f24f7f95ab4a986d2114999ea86b53fe435d8174328859878",
+  "row_count": 89,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2025,
+    "end_year": 2035
+  },
+  "period_coverage": {
+    "start_year": 2025,
+    "end_year": 2035
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "60044-2025-01-tef.xlsx"
+  ],
+  "source_sheets": [
+    "TEF-01-2025"
+  ],
+  "units": [
+    "Millions of dollars",
+    "Percent of total funding"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "The Fiscal Responsibility Act of 2023 appropriated amounts for the TEF for fiscal year 2025. CBO’s baseline estimates for fiscal years 2026 through 2035 start with that amount and increase over time to reflect growth in per capita costs above the 2021 amount as well as continued growth in the number of eligible beneficiaries.",
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 66
+      }
+    },
+    {
+      "marker": "b",
+      "text": "In addition to the TEF, the following appropriation accounts also are available to pay for covered activities: Medical Services, Medical Community Care, Medical Support and Compliance, Veterans Electronic Health Care Record, Medical and Prosthetic Research, General Operating Expenses for the Veterans Benefits Administration, General Administration, Board of Veterans Appeals, and Information Technology Systems.",
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 68
+      }
+    },
+    {
+      "marker": "c",
+      "text": "If authorization legislation affects VA’s costs for covered activities, CBO will allocate the estimated costs between the TEF and one or more of the nine discretionary appropriation accounts that can also be used to pay for covered activities. The allocation will be made on the basis of the percentage of all funding for those activities that is projected, in CBO’s baseline, to come from the TEF.",
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 71
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Toxic Exposures Fund / BUDGET INFORMATION / Funding for Covered Activities in the Toxic Exposures Fund / Estimated Budget Authority",
+      "source_label": "Funding for Covered Activities in the Toxic Exposures Funda",
+      "footnote_row": 66,
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Toxic Exposures Fund / BUDGET INFORMATION / Funding for Covered Activities in the Toxic Exposures Fund / Estmated Outlays",
+      "source_label": "Funding for Covered Activities in the Toxic Exposures Funda",
+      "footnote_row": 66,
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Toxic Exposures Fund / BUDGET INFORMATION / Funding for Covered Activities in Other Accounts / Estimated Budget Authority",
+      "source_label": "Funding for Covered Activities in Other Accountsb",
+      "footnote_row": 68,
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Toxic Exposures Fund / BUDGET INFORMATION / Funding for Covered Activities in Other Accounts / Estmated Outlays",
+      "source_label": "Funding for Covered Activities in Other Accountsb",
+      "footnote_row": 68,
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Budget Authority for Covered Activities From the Toxic Exposures Fund (Percent of Total Funding)",
+      "source_label": "Budget Authority for Covered Activities From the Toxic Exposures Fund (Percent of Total Funding)c",
+      "footnote_row": 71,
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 57,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "The Toxic Exposures Fund (TEF), which is managed by the Department of Veterans Affairs (VA), supports the following covered activities: health care, processing of disability claims, medical research, modernizing information technology systems, and other services. The fund is classified as direct spending under the Honoring our PACT Act of 2022.",
+      "origin": "workbook",
+      "source": {
+        "file": "60044-2025-01-tef.xlsx",
+        "sheet": "TEF-01-2025",
+        "row": 63
+      }
+    }
+  ]
+}

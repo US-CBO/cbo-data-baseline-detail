@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CBO Baseline Detail Common Field Definitions",
+  "description": "Reusable definitions for processed CBO baseline-detail row fields.",
+  "$defs": {
+    "program": {
+      "description": "Canonical CBO program name keyed by the stable source identifier.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "category": {
+      "description": "Leaf line-item label from the source worksheet.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "fiscal_year": {
+      "description": "Federal fiscal year; null for every other period type.",
+      "minimum": 1900,
+      "maximum": 2100,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "year": {
+      "description": "Single year the observation belongs to, whatever its period basis; null for multiyear and unmapped periods.",
+      "minimum": 1900,
+      "maximum": 2100,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "value": {
+      "description": "Parsed numeric value from the source cell; null when the source reports the observation with a marker instead of a number.",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "value_marker": {
+      "description": "Literal symbol the source prints in place of a number, such as *, n.a., or a footnote letter; empty when value is present or the source cell is blank.",
+      "type": "string"
+    },
+    "value_note": {
+      "description": "Worksheet legend or footnote text that defines value_marker; empty when there is no marker or the source defines no note.",
+      "type": "string"
+    },
+    "value_status": {
+      "description": "How the source reports the observation: reported (value is a number), source_marker (the source prints value_marker instead of a number), or not_reported (a budget-window cell the source leaves blank or marks n.a.).",
+      "enum": [
+        "reported",
+        "source_marker",
+        "not_reported"
+      ],
+      "type": "string"
+    },
+    "unit": {
+      "description": "Unit of measure for value, resolved from source labels and parse metadata.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_file": {
+      "description": "Original CBO workbook filename in data/raw.",
+      "pattern": "\\.xlsx$",
+      "type": "string"
+    },
+    "source_sheet": {
+      "description": "Worksheet name within the source workbook.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "is_total": {
+      "description": "Whether the source category is an aggregate total or subtotal.",
+      "type": "boolean"
+    },
+    "program_id": {
+      "description": "Stable numeric CBO identifier parsed from the source filename.",
+      "pattern": "^\\d{5}$",
+      "type": "string"
+    },
+    "category_path": {
+      "description": "Full hierarchy-aware breadcrumb ending in category.",
+      "minLength": 1,
+      "type": "string"
+    },
+    "period_type": {
+      "description": "Period semantics for the observation.",
+      "enum": [
+        "fiscal_year",
+        "calendar_year",
+        "award_year",
+        "school_year",
+        "marketing_year",
+        "cumulative_fiscal_years",
+        "average_annual_growth",
+        "period_average",
+        "unmapped"
+      ],
+      "type": "string"
+    },
+    "period_start_year": {
+      "description": "First year represented by the source period.",
+      "minimum": 1900,
+      "maximum": 2100,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "period_end_year": {
+      "description": "Last year represented by the source period.",
+      "minimum": 1900,
+      "maximum": 2100,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "period_label": {
+      "description": "Normalized source period label, such as 2026 or 2026-2030.",
+      "type": "string"
+    },
+    "source_row": {
+      "description": "One-based worksheet row containing the numeric source value.",
+      "minimum": 1,
+      "type": "integer"
+    },
+    "source_column": {
+      "description": "One-based worksheet column containing the numeric source value.",
+      "minimum": 1,
+      "type": "integer"
+    },
+    "table_title": {
+      "description": "Top-level USDA source table heading containing the observation.",
+      "type": "string"
+    },
+    "section": {
+      "description": "First intermediate USDA heading; empty when none exists.",
+      "type": "string"
+    },
+    "subsection": {
+      "description": "Remaining intermediate USDA headings joined with ' / '.",
+      "type": "string"
+    }
+  }
+}

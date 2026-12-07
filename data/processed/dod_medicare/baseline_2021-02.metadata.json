@@ -1,0 +1,136 @@
+{
+  "dataset": "dod_medicare",
+  "program_id": "54946",
+  "program": "DoD Medicare",
+  "vintage": "2021-02",
+  "data_file": "baseline_2021-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "790c7f2449c01ae26427ac6800e9f73a1c7ef0731e7bd601da35b4c232077d67",
+  "row_count": 143,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2021,
+    "end_year": 2031
+  },
+  "period_coverage": {
+    "start_year": 2021,
+    "end_year": 2031
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "54946-2021-02-dodmedicare.xlsx"
+  ],
+  "source_sheets": [
+    "DoD-MERHCF_2-2021"
+  ],
+  "units": [
+    "Dollars per beneficiary",
+    "Millions of dollars",
+    "Thousands of people"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "TRICARE for Life beneficiaries include all military retirees, survivors, and their dependents who are eligible for benefits from the MERCHF unless they are enrolled in USFHP. For those enrolled in Medicare Part B, benefits include the TFL Medicare wrap-around benefit, pharmacy benefits, and any care provided to those beneficiaries at military treatment facilities. TRICARE for Life beneficiaries shown in this table also include those non-USFHP beneficiaries who are ineligible to use TFL because they are not enrolled in Medicare Part B but are still eligible for some benefits from the MERHCF, such as direct care at military treatment facilities. CBO estimates that about 90 percent of beneficiaries who are eligible for TFL use the benefit.",
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 61
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The beneficiary projections for USFHP include CBO’s projection of Medicare-eligible beneficiaries enrolled in that program and exclude beneficiaries enrolled in USFHP who are not Medicare eligible. Costs for those beneficiaries are not paid from the MERHCF. The enrollment of Medicare-eligible beneficiaries in USFHP is declining over time because the National Defense Authorization Act for Fiscal Year 2012 (Public Law 112-81) limits future enrollment of Medicare-eligible beneficiaries to those enrolled as of the start of fiscal year 2013.",
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 65
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The costs per capita to the MERHCF for USFHP beneficiaries are greater than for TFL beneficiaries because USFHP is responsible for the full cost of care for its enrollees, whereas TFL pays only the portion of allowable charges that are not paid for by Medicare or another form of health insurance.",
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 68
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "DoD Medicare-Eligible Retiree Health Care Fund / PARTICIPATION AND BENEFIT INFORMATION / Average Annual Beneficiaries (Thousands of people) / TRICARE for Life",
+      "source_label": "TRICARE for Lifea",
+      "footnote_row": 61,
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 39,
+        "column": 3
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "DoD Medicare-Eligible Retiree Health Care Fund / PARTICIPATION AND BENEFIT INFORMATION / Average Annual Beneficiaries (Thousands of people) / USFHP",
+      "source_label": "USFHPb",
+      "footnote_row": 65,
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 40,
+        "column": 3
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "DoD Medicare-Eligible Retiree Health Care Fund / PARTICIPATION AND BENEFIT INFORMATION / Cost Per Beneficiary (Dollars) / USFHP",
+      "source_label": "USFHPc",
+      "footnote_row": 68,
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 52,
+        "column": 3
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; MERHCF = Department of Defense Medicare-Eligble Retiree Health Care Fund; TFL = TRICARE for Life; USFHP = Uniformed Services Family Health Plan; n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "54946-2021-02-dodmedicare.xlsx",
+        "sheet": "DoD-MERHCF_2-2021",
+        "row": 55
+      }
+    }
+  ]
+}

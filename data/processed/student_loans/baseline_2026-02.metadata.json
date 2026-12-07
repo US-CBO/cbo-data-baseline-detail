@@ -1,0 +1,987 @@
+{
+  "dataset": "student_loans",
+  "program_id": "51310",
+  "program": "Student Loans",
+  "vintage": "2026-02",
+  "data_file": "baseline_2026-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "4579f07e53c859a892d9e3c9139383ca93a117586888b916c47b67edde481ab5",
+  "row_count": 795,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_coverage": {
+    "start_year": 2025,
+    "end_year": 2037
+  },
+  "period_types": [
+    "award_year",
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51310-2026-02-studentloan.xlsx"
+  ],
+  "source_sheets": [
+    "T1-FCRA costs",
+    "T2-current fiscal year",
+    "T3-NewLoanVolume",
+    "T4-Subsidy Rates_FCRA",
+    "T5-IntRates",
+    "T6-Fair Value Costs",
+    "T7-Subsidy Rates_FairVal"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Percent",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Projections of discretionary spending for administering student aid are calculated by inflating the budget authority provided in the most recent appropriation act rather than being made on the basis of the estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 45
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Projections of mandatory spending for administering student aid are based on the estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 47
+      }
+    },
+    {
+      "marker": "a",
+      "text": "A credit reestimate is a revision in the estimated cost of an outstanding group of loans (called a cohort) arising from changes in assumptions about future cash flows associated with those loans. Credit reestimates are made annually and are based on new economic assumptions (concerning interest rates, for example) and new technical assumptions (for default rates, for example). The totals in this table are based on the amounts that the Office of Management and Budget (OMB) expects to record in fiscal year 2026. According to the Department of Education’s budget justification documents for fiscal year 2027, the 2026 direct loan reestimates are attributable mainly to fully integrating the Repayment Assistance Plan, routinely updating underlying economic assumptions, and using federal tax information to update borrower incomes and generate estimated repayments in income-driven repayment plans. See Office of Management and Budget, “Detailed Budget Estimates by Agency: Department of Education,” Budget of the U.S. Government, Fiscal Year 2027: Budget Appendix (April 2026), https://tinyurl.com/4nr7bsny. See also Department of Education, “Student Loans Overview,” Fiscal Year 2027 Budget Proposal (April 2026), https://tinyurl.com/576s3tbx.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 38
+      }
+    },
+    {
+      "marker": "b",
+      "text": "A modification is a change in the estimated cost of an outstanding cohort of loans that arises from legislation or federal administrative actions that result in a difference in the future cash flows for those loans. The totals in this table are based on the amounts that OMB expects to record or has already recorded in fiscal year 2026. OMB’s totals in the President’s budget request for fiscal year 2027 did not include modification costs for outstanding direct student loans related to the Department of Education’s delay of collections, which OMB estimated to total around $3.5 billion. Because those modification costs were recorded in January 2026, CBO includes them in the total modification costs for direct student loans.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 45
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Totals exclude consolidation loans stemming from loans issued before 2026.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 35
+      }
+    },
+    {
+      "marker": "b",
+      "text": "“Net Annual Loan Volume” does not equal the product of the net number of loans and average loan amounts because of rounding. It also does not equal the sum of loan volume for each loan type because of rounding.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 36
+      }
+    },
+    {
+      "marker": "c",
+      "text": "“Net Number of Loans” does not represent the number of unique borrowers because borrowers may take out multiple loans and different types of loans in a single year.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 38
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Grad PLUS loans will be phased out beginning July 1, 2026.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 39
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Grad PLUS loans will be phased out beginning July 1, 2026.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 53
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Moving loan volume between the two types of repayment plans would not necessarily result in the change in subsidy rates shown. Borrowers with certain characteristics and debt amounts are more likely to enroll in income-driven repayment plans than in fixed-term repayment plans.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 55
+      }
+    },
+    {
+      "marker": "c",
+      "text": "In general, borrowers with Parent PLUS loans are ineligible for income-driven repayment plans.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 57
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Grad PLUS loans will be phased out beginning July 1, 2026.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T5-IntRates",
+        "row": 29
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Projections of discretionary spending for administering student aid are calculated by inflating the budget authority provided in the most recent appropriation act rather than being made on the basis of the estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 42
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Projections of mandatory spending for administering student aid are based on the estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 44
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Grad PLUS loans will be phased out beginning July 1, 2026.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 44
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Moving loan volume between the two types of repayment plans would not necessarily result in the change in subsidy rates shown. Borrowers with certain characteristics and debt amounts are more likely to enroll in income-driven repayment plans than in fixed-term repayment plans.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 45
+      }
+    },
+    {
+      "marker": "c",
+      "text": "In general, borrowers with Parent PLUS loans are ineligible for income-driven repayment plans.",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 47
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Discretionary Account / Budget Authority",
+      "source_label": "Discretionary Accounta",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Discretionary Account / Outlays",
+      "source_label": "Discretionary Accounta",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 26,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Mandatory Account / Budget Authority",
+      "source_label": "Mandatory Accountb",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Mandatory Account / Outlays",
+      "source_label": "Mandatory Accountb",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Costs, as Estimated by the Office of Management and Budget—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates",
+      "source_label": "Credit Reestimatesa",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Costs, as Estimated by the Office of Management and Budget—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Direct Student Loans / Modifications",
+      "source_label": "Modificationsb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Costs, as Estimated by the Office of Management and Budget—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates",
+      "source_label": "Credit Reestimatesa",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Costs, as Estimated by the Office of Management and Budget—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Guaranteed Student Loans / Modifications",
+      "source_label": "Modificationsb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Costs, as Estimated by the Office of Management and Budget—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Total / Credit Reestimates",
+      "source_label": "Credit Reestimatesa",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 27,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Costs, as Estimated by the Office of Management and Budget—Federal Credit Reform Act Estimating Procedures / BUDGET INFORMATION / Total / Modifications",
+      "source_label": "Modificationsb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / All New Loans / Average Loan Amount (Dollars)",
+      "source_label": "All New Loansa",
+      "footnote_row": 35,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / All New Loans / Net Annual Loan Volume (Millions of dollars)",
+      "source_label": "All New Loansa",
+      "footnote_row": 35,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / All New Loans / Net Number of Loans (Thousands)",
+      "source_label": "All New Loansa",
+      "footnote_row": 35,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / All New Loans / Net Annual Loan Volume (Millions of dollars)",
+      "source_label": "Net Annual Loan Volume (Millions of dollars)b",
+      "footnote_row": 36,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / All New Loans / Net Number of Loans (Thousands)",
+      "source_label": "Net Number of Loans (Thousands)c",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / Net Annual Loan Volume, By Loan Type (Millions of dollars) / Grad PLUS",
+      "source_label": "Grad PLUSd",
+      "footnote_row": 39,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 23,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Direct Loan Program: Projected Volume of New Loans / PROGRAM INFORMATION / Average Loan Amount, By Loan Type (Dollars) / Grad PLUS",
+      "source_label": "Grad PLUSd",
+      "footnote_row": 39,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Loan Type / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Grad PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Graduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Parent PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Subsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Undergraduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Grad PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Graduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Subsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Undergraduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Memorandum: / Estimated percent of loan volume that will be repaid by students enrolled in an income-driven repayment plan in 2027, by loan type: / Grad PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Memorandum: / Estimated percent of loan volume that will be repaid by students enrolled in an income-driven repayment plan in 2027, by loan type: / Graduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Memorandum: / Estimated percent of loan volume that will be repaid by students enrolled in an income-driven repayment plan in 2027, by loan type: / Subsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Memorandum: / Estimated percent of loan volume that will be repaid by students enrolled in an income-driven repayment plan in 2027, by loan type: / Undergraduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 55,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Parent PLUS",
+      "source_label": "Parent PLUSc",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 27,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 28,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 34,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Federal Credit Reform Act Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Memorandum: / Estimated percent of loan volume that will be repaid by students enrolled in an income-driven repayment plan in 2027, by loan type: / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 42,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Interest Rates / PROGRAM INFORMATION / Parent PLUS and Grad PLUS / 10-year Treasury + 4.60% (Capped at 10.50%)",
+      "source_label": "Parent PLUS and Grad PLUSa",
+      "footnote_row": 29,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T5-IntRates",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Fair-Value Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Discretionary Account / Budget Authority",
+      "source_label": "Discretionary Accounta",
+      "footnote_row": 42,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Fair-Value Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Discretionary Account / Outlays",
+      "source_label": "Discretionary Accounta",
+      "footnote_row": 42,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Fair-Value Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Mandatory Account / Budget Authority",
+      "source_label": "Mandatory Accountb",
+      "footnote_row": 44,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals—Fair-Value Estimating Procedures / BUDGET INFORMATION / Student Aid Administration / Mandatory Account / Outlays",
+      "source_label": "Mandatory Accountb",
+      "footnote_row": 44,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Loan Type / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 44,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Grad PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Graduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Parent PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Subsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Undergraduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Grad PLUS",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Graduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Subsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Undergraduate Unsubsidized",
+      "source_label": "By Repayment Plan Typeb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Parent PLUS",
+      "source_label": "Parent PLUSc",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 27,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Fixed-Term Repayment Plans / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 44,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 28,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Direct Loan Program: Projected Subsidy Rates—Fair-Value Estimating Procedures / PROGRAM INFORMATION / By Repayment Plan Type / Income-Driven Repayment Plans / Grad PLUS",
+      "source_label": "Grad PLUSa",
+      "footnote_row": 44,
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 34,
+        "column": 2
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Note: In prior years, Table 1 included CBO’s estimates for the current fiscal year. Because CBO’s February 2026 baseline was published before data on credit reestimates and modifications were available from the Office and Management and Budget, those costs are now shown in Table 2. Table 2 shows 2026 outlays for the major components of the student loan programs: direct loan subsidy costs, reestimates of outstanding direct and guaranteed loans, and modifications to the terms of outstanding direct loans. All amounts in Table 2 are estimated by the Office of Management and Budget.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T1-FCRA costs",
+        "row": 40
+      }
+    },
+    {
+      "text": "Source: Office of Management and Budget.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 32
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 34
+      }
+    },
+    {
+      "text": "The estimates in this table include only information from the President’s budget request for fiscal year 2027 and spending already recorded by the Department of the Treasury for fiscal year 2026.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T2-current fiscal year",
+        "row": 36
+      }
+    },
+    {
+      "text": "Note: In prior years, Table 3 included CBO’s estimates for the current fiscal year.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T3-NewLoanVolume",
+        "row": 33
+      }
+    },
+    {
+      "text": "n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 45
+      }
+    },
+    {
+      "text": "The subsidy rate is the net present value cost of loans disbursed in a given year, divided by the amount of loans disbursed. For example, the 2027 federal cost associated with the $79,710 million in new loan volume would be $3,666 million, or 4.6 percent of that volume [$79,710 * 0.046 = $3,666]. CBO estimates that the federal government will, on average, record an outlay of about 5 cents for each new dollar it lends in 2027.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 48
+      }
+    },
+    {
+      "text": "Subsidy rates do not include administrative costs associated with disbursing and servicing loans. Those costs are included in the budget on a cash basis (see Table 1).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T4-Subsidy Rates_FCRA",
+        "row": 51
+      }
+    },
+    {
+      "text": "Borrower interest rates are fixed for the life of the loan. Rates for new loans are adjusted each year based on the final auction in May for 10-year Treasury notes and apply to loans issued from July 1 through the following June 30. On May 30, 2025, the Department of Education announced the interest rates for direct loans disbursed between July 1, 2025, and June 30, 2026. See Federal Student Aid, “Interest Rates for Direct Loans First Disbursed Between July 1, 2025 and June 30, 2026,” DL-25-03 (May 30, 2025) https://tinyurl.com/2r3fyrf7.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T5-IntRates",
+        "row": 23
+      }
+    },
+    {
+      "text": "The borrower interest rates used for estimating the cost of the direct student loan program are different from the rates shown. The rates used for cost estimating are projected using a Monte Carlo method to capture the effect of a cap on interest rates under current law.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T5-IntRates",
+        "row": 26
+      }
+    },
+    {
+      "text": "Note: In prior years, Table 6 included CBO’s estimates for the current fiscal year.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T6-Fair Value Costs",
+        "row": 40
+      }
+    },
+    {
+      "text": "n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 37
+      }
+    },
+    {
+      "text": "The subsidy rate is the net present value cost of loans disbursed in a given year, divided by the amount of loans disbursed. For example, the 2027 federal cost associated with the $79,710 million in new loan volume would be $13,710 million, or 17.2 percent of that volume [$79,710 * 0.172 = $13,710]. Under fair-value estimating procedures, CBO estimates that the federal government would, on average, record an outlay of about 17 cents for each new dollar it lends in 2027.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 39
+      }
+    },
+    {
+      "text": "Subsidy rates do not include administrative costs associated with disbursing and servicing loans. Those costs are included in the budget on a cash basis (see Table 1).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2026-02-studentloan.xlsx",
+        "sheet": "T7-Subsidy Rates_FairVal",
+        "row": 42
+      }
+    }
+  ]
+}

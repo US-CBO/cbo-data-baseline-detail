@@ -1,0 +1,770 @@
+{
+  "dataset": "student_loans",
+  "program_id": "51310",
+  "program": "Student Loans",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "ac10f65f14a011364a0d76920d4aef5724721e951ffd5dd9f4596f287d5f4f13",
+  "row_count": 1014,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2018,
+    "end_year": 2030
+  },
+  "period_types": [
+    "award_year",
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51310-2019-05-Student-Loan.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1",
+    "Table 2",
+    "Table 3",
+    "Table 4",
+    "Table 5 ",
+    "Table 6"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Percent",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Estimated spending for fiscal year 2019 includes additional adjustments based on current spending patterns projected by the Office of Management and Budget.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 48
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Costs for credit reestimates and modifications are changes to the estimated costs of outstanding loans originated in years before 2019. Those totals are based on the amounts that the Office of Management and Budget expects to record in fiscal year 2019.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 50
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Projections of discretionary spending for administering student aid are calculated by inflating the budget authority provided in the most recent appropriation act rather than on the basis of an estimate of the future costs of administering the program.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 52
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Projections of mandatory spending for administering student aid are based on estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 54
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Totals exclude consolidation loans stemming from loans issued before 2019.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 56
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The subsidy rate is the net present value of the future federal cash flows divided by the loan dollars disbursed to borrowers each year. For example, the 2020 federal cost associated with the $101,745 million in new loan volume would be -$4,202 million or -4.13 percent of the new loan volume [$101,745 * -.0413 = -$4,202]. In other words, the federal government will save, on average, about 4 cents for each new dollar lent in 2020.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 57
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Subsidy rates do not include federal administrative costs associated with disbursing and servicing loans. Those administrative costs are included in the budget on a cash basis (see Table 3).",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 58
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Subsidy rates were calculated using CBO's January 2019 interest rate forecast.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 59
+      }
+    },
+    {
+      "marker": "a",
+      "text": "In the budget, funds for default prevention are included in the Student Loan Reserve Fund Account and funds for administering pre-1992 loans are included in the Liquidating Account. Both are included in this table's total for administration.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 47
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Some of the funds for discretionary administrative costs are used for other student aid programs, such as the Pell grant program.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 49
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Costs for credit reestimates and modifications are changes to the estimated costs of outstanding loans originated in years before 2019. Those totals are based on the amounts that the Office of Management and Budget expects to record in fiscal year 2019.",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 5 ",
+        "row": 43
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Table 1. / Direct Student Loans / Program Account / Budget Authority",
+      "source_label": "Program Accounta",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 9,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 1. / Direct Student Loans / Program Account / Outlays",
+      "source_label": "Program Accounta",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 9,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 1. / Direct Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 50,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 1. / Direct Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 50,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 1. / Guaranteed Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 50,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 24,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 1. / Guaranteed Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 50,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 24,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 1. / Student Aid Administration / Student Aid Administration (Discretionary) / Budget Authority",
+      "source_label": "Student Aid Administration (Discretionary)c",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 32,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 1. / Student Aid Administration / Student Aid Administration (Discretionary) / Outlays",
+      "source_label": "Student Aid Administration (Discretionary)c",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 32,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 1. / Student Aid Administration / Student Aid Administration (Mandatory) / Budget Authority",
+      "source_label": "Student Aid Administration (Mandatory)d",
+      "footnote_row": 54,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 35,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 1. / Student Aid Administration / Student Aid Administration (Mandatory) / Outlays",
+      "source_label": "Student Aid Administration (Mandatory)d",
+      "footnote_row": 54,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 35,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 2. / Total All New Loans / Average Loan Amount (Dollars)",
+      "source_label": "Total All New Loansa",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 2. / Total All New Loans / Net Annual Loan Volume (Millions of dollars)",
+      "source_label": "Total All New Loansa",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 2. / Total All New Loans / Net Number of Loans (Thousands)",
+      "source_label": "Total All New Loansa",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 2. / Total All New Loans / Subsidy Rate (Percent)",
+      "source_label": "Total All New Loansa",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 2. / Total All New Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 13,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 2. / Total All New Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 58,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 13,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 2. / Total All New Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 13,
+        "column": 2
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 2. / Subsidized Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 21,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 2. / Subsidized Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 58,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 21,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 2. / Subsidized Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 21,
+        "column": 2
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 2. / Unsubsidized Student Loans: Undergraduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 29,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 2. / Unsubsidized Student Loans: Undergraduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 58,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 29,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 2. / Unsubsidized Student Loans: Undergraduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 29,
+        "column": 2
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 2. / Unsubsidized Student Loans: Graduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 37,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 2. / Unsubsidized Student Loans: Graduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 58,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 37,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 2. / Unsubsidized Student Loans: Graduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 37,
+        "column": 2
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 2. / GradPLUS Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 45,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 2. / GradPLUS Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 58,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 45,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 2. / GradPLUS Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 45,
+        "column": 2
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 2. / Parent Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 53,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Table 2. / Parent Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 58,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 53,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Table 2. / Parent Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b, c, d",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 53,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 3. / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Default Prevention Fee Paid to Guaranty Agencies / Budget Authority",
+      "source_label": "to Guaranty Agencies a",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 15,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 3. / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Default Prevention Fee Paid to Guaranty Agencies / Outlays",
+      "source_label": "to Guaranty Agencies a",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 15,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 3. / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Loan Collection Costs on Pre-1992 loans / Budget Authority",
+      "source_label": "on Pre-1992 loans a",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 18,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 3. / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Loan Collection Costs on Pre-1992 loans / Outlays",
+      "source_label": "on Pre-1992 loans a",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 18,
+        "column": 2
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 3. / Discretionary Administrative Costs / Budget Authority",
+      "source_label": "Discretionary Administrative Costsb",
+      "footnote_row": 49,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 34,
+        "column": 5
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Table 3. / Discretionary Administrative Costs / Outlays",
+      "source_label": "Discretionary Administrative Costsb",
+      "footnote_row": 49,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 34,
+        "column": 5
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 3. / Total Administrative Costs / Budget Authority",
+      "source_label": "Total Administrative Costsa",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 40,
+        "column": 5
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 3. / Total Administrative Costs / Outlays",
+      "source_label": "Total Administrative Costsa",
+      "footnote_row": 47,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 40,
+        "column": 5
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 5. / Direct Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 5 ",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 5. / Direct Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 5 ",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 5. / Guaranteed Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 5 ",
+        "row": 23,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Table 5. / Guaranteed Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 5 ",
+        "row": 23,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 1",
+        "row": 46
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 2",
+        "row": 55
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 3",
+        "row": 45
+      }
+    },
+    {
+      "text": "Borrower interest rates are fixed for the life of the loan. The borrower interest rate is adjusted based on the last auction in May for 10-year Treasury notes. That rate is in effect for all newly issued loans from July 1 through the following June 30.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 4",
+        "row": 20
+      }
+    },
+    {
+      "text": "The borrower interest rates used for estimating the cost of the student loan program are different from the rates shown above. The rates used for cost estimating are projected using a Monte Carlo method to capture the effect of a cap on interest rates under current law.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 4",
+        "row": 22
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 5 ",
+        "row": 41
+      }
+    },
+    {
+      "text": "The subsidy rate is the net present value of the future federal cash flows divided by the loan dollars disbursed to borrowers each year. For example, the 2020 federal cost associated with the $101,745 million in new loan volume would be $18,131 million or 17.82 percent of the new loan volume [$101,745 * .1782 = $18,131]. In other words, the federal government will spend, on average, about 18 cents for each new dollar lent in 2020.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 6",
+        "row": 14
+      }
+    },
+    {
+      "text": "Subsidy rates do not include federal administrative costs associated with disbursing and servicing loans. Those administrative costs are included in the budget on a cash basis (see Table 5).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2019-05-Student-Loan.xlsx",
+        "sheet": "Table 6",
+        "row": 16
+      }
+    }
+  ]
+}

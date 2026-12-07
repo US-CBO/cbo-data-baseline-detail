@@ -1,0 +1,134 @@
+{
+  "dataset": "child_support_enforcement",
+  "program_id": "51295",
+  "program": "Child Support Enforcement",
+  "vintage": "2026-02",
+  "data_file": "baseline_2026-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "a7414ad301f30c6e6fb1ed52eeabf8e8be28d579215a53023f374eb420026cc0",
+  "row_count": 91,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51295-2026-02-csec.xlsx"
+  ],
+  "source_sheets": [
+    "CSEC_02-2026"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Amounts include federal payments to states, U.S. territories, and Indian tribes.",
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 28
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The Further Consolidated Appropriations Act, 2024, extended sequestration for mandatory spending through fiscal year 2032.",
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 29
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Collections are recorded in the federal budget as negative outlays.",
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 30
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Child Support Enforcement and Child Support Collections / BUDGET INFORMATION / Estimated Outlays for Components of the Child Support Enforcement Program / Child Support Administration",
+      "source_label": "Child Support Administrationa",
+      "footnote_row": 28,
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Child Support Enforcement and Child Support Collections / BUDGET INFORMATION / Estimated Outlays for Components of the Child Support Enforcement Program / Sequestration",
+      "source_label": "Sequestrationb",
+      "footnote_row": 29,
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Child Support Enforcement and Child Support Collections / BUDGET INFORMATION / Child Support Collections / TANF Collections Retained by the Federal Government",
+      "source_label": "Child Support Collectionsc",
+      "footnote_row": 30,
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 22,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "TANF = Temporary Assistance for Needy Families.",
+      "origin": "workbook",
+      "source": {
+        "file": "51295-2026-02-csec.xlsx",
+        "sheet": "CSEC_02-2026",
+        "row": 26
+      }
+    }
+  ]
+}

@@ -1,0 +1,816 @@
+{
+  "dataset": "student_loans",
+  "program_id": "51310",
+  "program": "Student Loans",
+  "vintage": "2024-06",
+  "data_file": "baseline_2024-06.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "1decc9304259200401f4d7ea2ca9e7a08622f607dee66a0681b238c9a138038f",
+  "row_count": 933,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2024,
+    "end_year": 2034
+  },
+  "period_coverage": {
+    "start_year": 2024,
+    "end_year": 2035
+  },
+  "period_types": [
+    "award_year",
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51310-2024-06-studentloan.xlsx"
+  ],
+  "source_sheets": [
+    "studentloanT1_6-24",
+    "studentloanT2_6-24",
+    "studentloanT3_6-24",
+    "studentloanT4_6-24",
+    "studentloanT5_6-24",
+    "studentloanT6_6-24",
+    "studentloanT7_6-24"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Percent",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Estimated spending for fiscal year 2024 includes additional adjustments based on current spending patterns projected by OMB.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 56
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Costs for credit reestimates and modifications are changes to the estimated costs of outstanding loans originated before 2024. Those totals are based on the amounts that OMB has announced it will record in fiscal year 2024 and 50 percent of the cost for outstanding loans in the Department of Education’s April 2024 notice of proposed rulemaking (see Table 2 for details).",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 57
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Projections of discretionary spending for administering student aid are calculated by inflating the budget authority provided in the most recent appropriation act rather than being made on the basis of the estimated future costs of administering the program.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 59
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Projections of mandatory spending for administering student aid are based on estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 61
+      }
+    },
+    {
+      "marker": "a",
+      "text": "A credit reestimate is a revision in the estimated cost of an outstanding group of loans (called a cohort) arising from changes in assumptions about the future cash flows associated with those loans. Credit reestimates are made annually and are based on new economic assumptions (concerning interest rates, for example) and new technical assumptions (for default rates, for example). The totals in this table are based on the amounts that OMB expects to record in fiscal year 2024. According to OMB’s budget documents, the 2024 reestimates are attributable primarily to changes to the model for income-driven repayments and to updated assumptions about loans that would be discharged outside that model. See Office of Management and Budget, “Detailed Budget Estimates by Agency: Department of Education,” President’s Budget for Fiscal Year 2025: Budget Appendix (March 2024), https://tinyurl.com/mve7nyxb. See also Department of Education, “Student Loans Overview,” President’s FY 2025 Budget Request for the U.S. Department of Education (March 2024), https://tinyurl.com/zzrcfn7b.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 31
+      }
+    },
+    {
+      "marker": "b",
+      "text": "A modification is a change in the estimated cost of an outstanding cohort of loans that arises from legislation or from federal administrative actions that result in a difference in the future cash flows for those loans. The totals in this table are based on the amounts that CBO expects OMB to record in fiscal year 2024. OMB’s totals in the President’s budget request for fiscal year 2025 did not include modification costs for outstanding direct student loans related to the Department of Education’s proposed loan cancellation plan. CBO incorporated 50 percent of the cost for those loans as estimated by the Department of Education in an April 2024 proposed rulemaking. See “Student Debt Relief for the William D. Ford Federal Direct Loan Program (Direct Loans), the Federal Family Education Loan (FFEL) Program, the Federal Perkins Loan (Perkins) Program, and the Health Education Assistance Loan (HEAL) Program,” Proposed Rule, 89 Fed. Reg. 27564 (April 17, 2024), https://tinyurl.com/7jbzvdw5.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 38
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Totals exclude consolidation loans stemming from loans issued before 2024.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 35
+      }
+    },
+    {
+      "marker": "b",
+      "text": "“Net Number of Loans” is not equivalent to the number of borrowers because borrowers can take out more than one loan, and more than one type of loan, in a single year.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 36
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Shifting loan volume from one type of repayment plan to another would not necessarily result in the change in subsidy rates shown. Some borrowers, who have certain characteristics or certain amounts of debt, are more likely to enroll in IDR plans than in fixed-repayment plans. In addition, because the Department of Education plans to transfer delinquent loans in fixed-repayment plans to the new Saving on a Valuable Education IDR plan, the subsidy rates shown for fixed-repayment loans are based on an assumption of very low default rates.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 53
+      }
+    },
+    {
+      "marker": "b",
+      "text": "CBO does not separately report IDR subsidy rates for Parent PLUS loans because few borrowers with those loans enroll in IDR plans. In general, borrowers with Parent PLUS loans are eligible only for the income-contingent repayment plan, which is the least generous IDR plan available to borrowers.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 56
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Costs for credit reestimates and modifications are changes to the estimated costs of outstanding loans originated before 2024. Those totals are based on the amounts that the Office of Management and Budget has announced it will record in fiscal year 2024 and 50 percent of the cost for outstanding loans in the Department of Education’s April 2024 notice of proposed rulemaking (see Table 2 for details).",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT6_6-24",
+        "row": 46
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Shifting loan volume from one type of repayment plan to another would not necessarily result in the change in subsidy rates shown. Some borrowers, who have certain characteristics or certain amounts of debt, are more likely to enroll in IDR plans than in fixed-repayment plans. In addition, because the Department of Education plans to transfer delinquent loans in fixed-repayment plans to the new Saving on a Valuable Education IDR plan, the subsidy rates shown for fixed-repayment loans are based on an assumption of very low default rates.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 43
+      }
+    },
+    {
+      "marker": "b",
+      "text": "CBO does not separately report IDR subsidy rates for Parent PLUS loans because few borrowers with those loans enroll in IDR plans. In general, borrowers with Parent PLUS loans are eligible only for the income-contingent repayment plan, which is the least generous IDR plan available to borrowers.",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 45
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Program Account / Budget Authority",
+      "source_label": "Program Accounta",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Program Account / Outlays",
+      "source_label": "Program Accounta",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Discretionary / Budget Authority",
+      "source_label": "Discretionaryc",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 38,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Discretionary / Outlays",
+      "source_label": "Discretionaryc",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 38,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Mandatory / Budget Authority",
+      "source_label": "Mandatoryd",
+      "footnote_row": 61,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Mandatory / Outlays",
+      "source_label": "Mandatoryd",
+      "footnote_row": 61,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Credit Reestimate and Modification Costs, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates",
+      "source_label": "Credit Reestimatesa",
+      "footnote_row": 31,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Credit Reestimate and Modification Costs, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Modifications as proposed and estimated by OMB",
+      "source_label": "Modifications as proposed and estimated by OMBb",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Credit Reestimate and Modification Costs, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates",
+      "source_label": "Credit Reestimatesa",
+      "footnote_row": 31,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Credit Reestimate and Modification Costs, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Modifications as proposed and estimated by OMB",
+      "source_label": "Modifications as proposed and estimated by OMBb",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Credit Reestimate and Modification Costs, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Total / Credit Reestimates",
+      "source_label": "Credit Reestimatesa",
+      "footnote_row": 31,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 24,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Credit Reestimate and Modification Costs, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Total / Modifications as proposed and estimated by OMB",
+      "source_label": "Modifications as proposed and estimated by OMBb",
+      "footnote_row": 38,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program Volume / PROGRAM INFORMATION / All New Loans / Average Loan Amount (Dollars)",
+      "source_label": "All New Loansa",
+      "footnote_row": 35,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program Volume / PROGRAM INFORMATION / All New Loans / Net Annual Loan Volume (Millions of dollars)",
+      "source_label": "All New Loansa",
+      "footnote_row": 35,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program Volume / PROGRAM INFORMATION / All New Loans / Net Number of Loans (Thousands)",
+      "source_label": "All New Loansa",
+      "footnote_row": 35,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program Volume / PROGRAM INFORMATION / All New Loans / Net Number of Loans (Thousands)",
+      "source_label": "Net Number of Loans (Thousands)b",
+      "footnote_row": 36,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Fixed Term / GradPLUS",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Fixed Term / Parent PLUS",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Fixed Term / Subsidized",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Fixed Term / Unsubsidized Graduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Fixed Term / Unsubsidized Undergraduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Income Driven / GradPLUS",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Income Driven / Subsidized",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Income Driven / Unsubsidized Graduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Income Driven / Unsubsidized Undergraduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 53,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Subsidy Rates for Student Loans, Federal Credit Reform Act Estimates / Repayment Plans / Fixed Term / Parent PLUS",
+      "source_label": "Parent PLUSb",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 28,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT6_6-24",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT6_6-24",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT6_6-24",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT6_6-24",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Fixed Term / GradPLUS",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Fixed Term / Parent PLUS",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Fixed Term / Subsidized",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Fixed Term / Unsubsidized Graduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Fixed Term / Unsubsidized Undergraduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Income Driven / GradPLUS",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Income Driven / Subsidized",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Income Driven / Unsubsidized Graduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Income Driven / Unsubsidized Undergraduate",
+      "source_label": "Repayment Plansa",
+      "footnote_row": 43,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Subsidy Rates for Student Loans, Fair-Value Estimates / Repayment Plans / Fixed Term / Parent PLUS",
+      "source_label": "Parent PLUSb",
+      "footnote_row": 45,
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 27,
+        "column": 2
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "OMB = Office of Management and Budget.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT1_6-24",
+        "row": 54
+      }
+    },
+    {
+      "text": "OMB = Office of Management and Budget.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT2_6-24",
+        "row": 29
+      }
+    },
+    {
+      "text": "n.a. = not applicable",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT3_6-24",
+        "row": 33
+      }
+    },
+    {
+      "text": "IDR = income-driven repayment.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 45
+      }
+    },
+    {
+      "text": "The subsidy rate is the net present value of the future federal cash flows divided by the amounts in loans disbursed to borrowers each year. For example, the federal cost in 2025 associated with $89,912 million in new loan volume would be $16,364 million or 18.2 percent of that volume [$89,912 * 0.182 = $16,364]. CBO estimates that the federal government will spend, on average, about 18 cents for each new dollar it lends in 2025.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 48
+      }
+    },
+    {
+      "text": "Subsidy rates do not include federal administrative costs associated with disbursing and servicing loans; those costs are included in the budget on a cash basis (see Table 1).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT4_6-24",
+        "row": 51
+      }
+    },
+    {
+      "text": "Borrower interest rates are fixed for the life of the loan and adjusted based on the final auction in May for 10-year Treasury notes. That rate is in effect for all newly issued loans from July 1 through the following June 30. In May 2024, the Department of Education announced the interest rates for direct loans to be disbursed between July 1, 2024, and June 30, 2025.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT5_6-24",
+        "row": 22
+      }
+    },
+    {
+      "text": "See Federal Student Aid Office, “(DL-24-03) Interest Rates for Direct Loans First Disbursed Between July 1, 2024 and June 30, 2025” (May 14, 2024), https://tinyurl.com/yc3fycw3. The borrower interest rates used for estimating the cost of the student loan program are different from the rates shown above. The rates used for cost estimating are projected using a Monte Carlo method to capture the effect of a cap on interest rates under current law.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT5_6-24",
+        "row": 24
+      }
+    },
+    {
+      "text": "IDR = income-driven repayment.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 36
+      }
+    },
+    {
+      "text": "The subsidy rate is the net present value of the future federal cash flows divided by the amounts in loans disbursed to borrowers each year. For example, the federal cost in 2025 associated with the $89,912 million in new loan volume would be $22,118 million or 24.6 percent of that volume [$89,912 * 0.246 = $22,118]. CBO estimates that the federal government will spend, on average, about 25 cents for each new dollar it lends in 2025.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 38
+      }
+    },
+    {
+      "text": "Subsidy rates do not include federal administrative costs associated with disbursing and servicing loans; those costs are included in the budget on a cash basis (see Table 1).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2024-06-studentloan.xlsx",
+        "sheet": "studentloanT7_6-24",
+        "row": 41
+      }
+    }
+  ]
+}

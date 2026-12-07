@@ -1,0 +1,257 @@
+{
+  "dataset": "mortgages",
+  "program_id": "51297",
+  "program": "Mortgages",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "76cc2c6f938016e75011b1d89581f7b1d3ab885d0d62ab7eb4968ac8a11b0281",
+  "row_count": 165,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51297-2020-03-mortgages.xlsx"
+  ],
+  "source_sheets": [
+    "Mortgage Programs "
+  ],
+  "units": [
+    "Millions of dollars",
+    "Percent"
+  ],
+  "contains_totals": false,
+  "aggregation_note": null,
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "For 2021 through 2030, the baseline includes the projected subsidy costs of new mortgage loans and guarantees made by Fannie Mae and Freddie Mac in each year estimated on a fair-value basis. For more information about CBO's budgetary treatment of Fannie Mae and Freddie Mac, see Congressional Budget Office, CBO's Budgetary Treatment of Fannie Mae and Freddie Mac (January 2010), www.cbo.gov/publication/41887.",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 42
+      }
+    },
+    {
+      "marker": "b",
+      "text": "For fiscal year 2020, the baseline includes an estimate of mandatory cash payments from Fannie Mae and Freddie Mac to the Treasury.",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 44
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Excludes Home Equity Conversion Mortgages; MMI subsidy receipts are recorded in the budget as offsetting collections to discretionary appropriations. The subsidy rate for the MMI program is calculated using FCRA methods.",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 46
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Includes guaranteed loans and direct loans made by VA on homes sold by the department; excludes loans acquired from other lenders and guarantees on securities of direct loans originated by VA. Costs associated with this program are recorded in the budget as mandatory expenditures. The subsidy rate for the VA program is calculated using FCRA methods.",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 48
+      }
+    },
+    {
+      "marker": "e",
+      "text": "GNMA securitizes over 90 percent of FHA's MMI loan guarantees and 98 percent of VA's loan guarantees, resulting in additional offsetting collections. The subsidy rate for GNMA, which is calculated using FCRA methods, is estimated to be -0.29 percent in 2020 and -0.31 percent annually over the 2021-2030 period.",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 50
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Fannie Mae and Freddie Mac / Annual Subsidy Costs",
+      "source_label": "Annual Subsidy Costs a",
+      "footnote_row": 42,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Fannie Mae and Freddie Mac / Cash Receipts",
+      "source_label": "Cash Receipts b",
+      "footnote_row": 44,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Housing Administration Mutual Mortgage Insurance Program / Annual Subsidy Receipts",
+      "source_label": "Federal Housing Administration Mutual Mortgage Insurance Programc",
+      "footnote_row": 46,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 19,
+        "column": 3
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Housing Administration Mutual Mortgage Insurance Program / Share of Originations (Percent)",
+      "source_label": "Federal Housing Administration Mutual Mortgage Insurance Programc",
+      "footnote_row": 46,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 19,
+        "column": 3
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Housing Administration Mutual Mortgage Insurance Program / Subsidy Rate (Percent)",
+      "source_label": "Federal Housing Administration Mutual Mortgage Insurance Programc",
+      "footnote_row": 46,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 19,
+        "column": 3
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Housing Administration Mutual Mortgage Insurance Program / Value of Annual Loans",
+      "source_label": "Federal Housing Administration Mutual Mortgage Insurance Programc",
+      "footnote_row": 46,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 19,
+        "column": 3
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Department of Veterans Affairs Home Loan Program / Annual Subsidy Costs",
+      "source_label": "Department of Veterans Affairs Home Loan Programd",
+      "footnote_row": 48,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 26,
+        "column": 3
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Department of Veterans Affairs Home Loan Program / Share of Originations (Percent)",
+      "source_label": "Department of Veterans Affairs Home Loan Programd",
+      "footnote_row": 48,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 26,
+        "column": 3
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Department of Veterans Affairs Home Loan Program / Subsidy Rate (Percent)",
+      "source_label": "Department of Veterans Affairs Home Loan Programd",
+      "footnote_row": 48,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 26,
+        "column": 3
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Department of Veterans Affairs Home Loan Program / Value of Annual Loans",
+      "source_label": "Department of Veterans Affairs Home Loan Programd",
+      "footnote_row": 48,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 26,
+        "column": 3
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Government National Mortgage Association Mortgage-Backed Securities Program / Annual Subsidy Receipts",
+      "source_label": "Government National Mortgage Association Mortgage-Backed Securities Programe",
+      "footnote_row": 50,
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 33,
+        "column": 3
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 38
+      }
+    },
+    {
+      "text": "FCRA = Federal Credit Reform Act; FHA = Federal Housing Administration; GNMA = Government National Mortgage Association; MMI = Mutual Mortgage Insurance Program; VA = Department of Veterans Affairs; n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51297-2020-03-mortgages.xlsx",
+        "sheet": "Mortgage Programs ",
+        "row": 40
+      }
+    }
+  ]
+}

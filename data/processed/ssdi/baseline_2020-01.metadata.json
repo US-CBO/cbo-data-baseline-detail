@@ -1,0 +1,82 @@
+{
+  "dataset": "ssdi",
+  "program_id": "51307",
+  "program": "SSDI",
+  "vintage": "2020-01",
+  "data_file": "baseline_2020-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "086687dae7162da54266a22d5d60eeb0319e31e7ab395e6cadbead24a97db21f",
+  "row_count": 324,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2019,
+    "end_year": 2030
+  },
+  "period_types": [
+    "calendar_year",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51307-2020-01-ssdi.xlsx"
+  ],
+  "source_sheets": [
+    "SSDI"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars",
+    "Month of year",
+    "Percent",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [],
+  "footnote_bindings": [],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51307-2020-01-ssdi.xlsx",
+        "sheet": "SSDI",
+        "row": 57
+      }
+    },
+    {
+      "text": "COLA = cost-of-living adjustment; PIA = primary insurance amount.",
+      "origin": "workbook",
+      "source": {
+        "file": "51307-2020-01-ssdi.xlsx",
+        "sheet": "SSDI",
+        "row": 59
+      }
+    }
+  ]
+}

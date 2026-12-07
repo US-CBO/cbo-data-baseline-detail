@@ -1,0 +1,858 @@
+{
+  "dataset": "usda_farm_programs",
+  "program_id": "51317",
+  "program": "USDA Farm Programs",
+  "vintage": "2023-02",
+  "data_file": "baseline_2023-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "72e79a390e013a2d3ba1138b27c329e94dad0d2bf5e055e6646cdedb9d214322",
+  "row_count": 11503,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "table_title",
+    "section",
+    "subsection",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2022,
+    "end_year": 2033
+  },
+  "period_coverage": {
+    "start_year": 2021,
+    "end_year": 2033
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year",
+    "marketing_year"
+  ],
+  "source_files": [
+    "51317-2023-02-usda.xlsx"
+  ],
+  "source_sheets": [
+    "Appendix Function 300 02-2023",
+    "USDA Mand 02-2023"
+  ],
+  "units": [
+    "Acres",
+    "Billions of pounds",
+    "Bushels per acre",
+    "Dollars per bushel",
+    "Dollars per hundredweight",
+    "Dollars per pound",
+    "Millions of 480 lb bales",
+    "Millions of acres",
+    "Millions of bushels",
+    "Millions of dollars",
+    "Millions of head",
+    "Millions of hundredweight",
+    "Millions of pounds",
+    "Percent",
+    "Percent of base acres",
+    "Pounds per acre",
+    "Pounds per cow",
+    "Ratio",
+    "Thousands of 480 lb bales",
+    "Thousands of acres",
+    "Thousands of hundredweight"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "This is the account for Commodity Credit Corporation price support programs in budget function 350 (agriculture). It includes those activities listed on the following page. It does not include conservation programs. CRP and several conservation programs were added to CCC in 1996, but remain under budget function 300 (natural resources and environment).",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 120
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These amounts reflect projected direct spending for conservation programs shown by OMB under the CCC account total.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 123
+      }
+    },
+    {
+      "marker": "c",
+      "text": "This total is consistent with categories included in USDA’s CCC total for budget functions 350 and 300; includes some minor loan program accounts. The FY 2022 total does not reflect $7.4 billion in transfers from the CCC to other agencies.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 124
+      }
+    },
+    {
+      "marker": "d",
+      "text": "These amounts reflect projected direct spending for conservation programs shown by OMB under the NRCS account, reflecting program spending reauthorized by the 2018 farm bill.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 126
+      }
+    },
+    {
+      "marker": "e",
+      "text": "This total is the sum of CCC plus NRCS conservation direct spending.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 127
+      }
+    },
+    {
+      "marker": "a",
+      "text": "This denotes use by USDA of spending authority provided in the CCC Charter Act. Spending on export and other noncommodity programs is listed on page 5.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 180
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Outlays are recorded in the recipient accounts.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 182
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Disaster assistance—cash payments only",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 184
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Export Outlays",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 205
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Other Noncommodity Outlays",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 220
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Interest Outlays",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 230
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Total payments by commodity do not include Individual Agriculture Risk Coverage payments. Those payments are based on all covered crops grown on the farm and, hence, cannot be readily assigned to individual crops.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 404
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Includes net adjustments from new provisions in the 2018 farm bill.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1108
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Additional spending for existing conservation programs was authorized in reconciliation legislation (Public Law 117-169) enacted in August 2022. That information is shown in the appendix table, USDA’s Conservation Programs in Budget Function 300.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1196
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Includes spending on the Emergency Forestry Conservation Reserve Program, programs repealed by the 2014 farm bill, Grassroots Source Water Protection, Feral Swine Eradication, Conservation User Fees, and transfer of amounts to the Farm Production and Conservation Business Center.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1198
+      }
+    },
+    {
+      "marker": "c",
+      "text": "2022 actual outlays for individual programs are net of sequestration.",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1200
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / Commodity Credit Corporation Price Support and Related Programs",
+      "source_label": "Support and Related Programsa",
+      "footnote_row": 120,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 109,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / CCC Conservation Programs",
+      "source_label": "CCC Conservation Programsb",
+      "footnote_row": 123,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 111,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / CCC Total",
+      "source_label": "CCC Totalc",
+      "footnote_row": 124,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 113,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / NRCS Conservation Programs",
+      "source_label": "NRCS Conservation Programsd",
+      "footnote_row": 126,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 115,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / Conservation Program Total",
+      "source_label": "Conservation Program Totale",
+      "footnote_row": 127,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 117,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 144-163 / CCC Charter Act Authority",
+      "source_label": "CCC Charter Act Authoritya",
+      "footnote_row": 180,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 152,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 144-163 / School Lunch—FNS Transfer",
+      "source_label": "School Lunch—FNS Transferb",
+      "footnote_row": 182,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 153,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 144-163 / Avian Flu—APHIS Transfer",
+      "source_label": "Avian Flu—APHIS Transferb",
+      "footnote_row": 182,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 154,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 144-163 / School Lunch—AMS Transfer",
+      "source_label": "School Lunch—AMS Transferb",
+      "footnote_row": 182,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 155,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 144-163 / Higher Blends Infrastructure Incentives",
+      "source_label": "Higher Blends Infrastructure Incentivesb",
+      "footnote_row": 182,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 157,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 144-163 / Climate Smart Commodities Transfer",
+      "source_label": "Climate Smart Commodities Transferb",
+      "footnote_row": 182,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 158,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 165-171 / Disaster Payments (Crops and livestock)",
+      "source_label": "Disaster Payments (Crops and livestock)c",
+      "footnote_row": 184,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 165,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 165-171 / Export",
+      "source_label": "Exportd",
+      "footnote_row": 205,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 166,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 165-171 / Other Noncommodity",
+      "source_label": "Other Noncommoditye",
+      "footnote_row": 220,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 167,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 165-171 / Net Interest",
+      "source_label": "Net Interestf",
+      "footnote_row": 230,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 168,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Barley",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Corn",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Dry Peas",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Honey",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Large Chickpeas",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Lentils",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Mohair",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Oats",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Other Oilseeds",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Peanuts",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Rice",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Small Chickpeas",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Sorghum",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Soybeans",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Total Feed Grains",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Total Payments Listed",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Upland Cotton",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Wheat",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Wool",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 349,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Other Payments (Not included above) / Agriculture Risk Coverage—IC",
+      "source_label": "Agriculture Risk Coverage—ICa",
+      "footnote_row": 404,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 390,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "FEDERAL CROP INSURANCE CORPORATION / Other",
+      "source_label": "Othera",
+      "footnote_row": 1108,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1091,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2014 / Budget Authority",
+      "source_label": "Conservation Stewardship Program—2014a",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1158,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2014 / Outlays",
+      "source_label": "Conservation Stewardship Program—2014a",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1158,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2018 / Budget Authority",
+      "source_label": "Conservation Stewardship Program—2018a",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1161,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2018 / Outlays",
+      "source_label": "Conservation Stewardship Program—2018a",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1161,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Environmental Quality Incentives Program / Budget Authority",
+      "source_label": "Environmental Quality Incentives Programa",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1164,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Environmental Quality Incentives Program / Outlays",
+      "source_label": "Environmental Quality Incentives Programa",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1164,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Agricultural Conservation Easement Program / Budget Authority",
+      "source_label": "Agricultural Conservation Easement Programa",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1167,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Agricultural Conservation Easement Program / Outlays",
+      "source_label": "Agricultural Conservation Easement Programa",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1167,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Regional Conservation Partnership Program / Budget Authority",
+      "source_label": "Regional Conservation Partnership Programa",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1170,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Regional Conservation Partnership Program / Outlays",
+      "source_label": "Regional Conservation Partnership Programa",
+      "footnote_row": 1196,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1170,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Other Programs / Budget Authority",
+      "source_label": "Other Programsb",
+      "footnote_row": 1198,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1185,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Other Programs / Outlays",
+      "source_label": "Other Programsb",
+      "footnote_row": 1198,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1185,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Announced Sequestration / Budget Authority",
+      "source_label": "Announced Sequestrationc",
+      "footnote_row": 1200,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1188,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Announced Sequestration / Outlays",
+      "source_label": "Announced Sequestrationc",
+      "footnote_row": 1200,
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 1188,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; USDA = Department of Agriculture.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "Appendix Function 300 02-2023",
+        "row": 73
+      }
+    },
+    {
+      "text": "The federal government funds programs in budget function 300 (natural resources and environment) to encourage agricultural producers to take fragile land out of production or to make improvements that promote land conservation by preventing erosion or improving productivity, for example. Spending on those agricultural conservation programs has traditionally been authorized or reauthorized every five years in the farm bill, an omnibus multiyear law that governs an array of agricultural and food programs. Many of those programs are funded through the Commodity Credit Corporation (CCC), including the agricultural conservation programs. For these four conservation programs, Public Law 117-169 (referred to as reconciliation legislation) reauthorized spending through 2031 using funds from the CCC, and it also provided separate appropriations to be spent through 2031. In keeping with the rules for baseline construction, the reauthorized portion is assumed to continue through 2033.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "Appendix Function 300 02-2023",
+        "row": 75
+      }
+    },
+    {
+      "text": "Source: Congressional Budget Office.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2023-02-usda.xlsx",
+        "sheet": "USDA Mand 02-2023",
+        "row": 2118
+      }
+    }
+  ]
+}

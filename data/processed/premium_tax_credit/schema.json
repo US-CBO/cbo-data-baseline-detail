@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Premium Tax Credit Baseline Detail",
+  "description": "Stable row contract for all Premium Tax Credit baseline-detail vintages. Release-specific provenance and source notes are stored in .metadata.json sidecars.",
+  "allOf": [
+    {
+      "$ref": "../../../schemas/baseline_detail.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "program": {
+          "const": "Premium Tax Credit"
+        },
+        "program_id": {
+          "const": "60523"
+        }
+      }
+    }
+  ],
+  "x-cbo": {
+    "dataset": "premium_tax_credit",
+    "program_id": "60523",
+    "source_url": "https://www.cbo.gov/data/baseline-projections-selected-programs",
+    "schema_family": "baseline_detail",
+    "schema_version": "2.0.0"
+  }
+}

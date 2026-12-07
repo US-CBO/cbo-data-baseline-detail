@@ -1,0 +1,385 @@
+{
+  "dataset": "pell_grant",
+  "program_id": "51304",
+  "program": "Pell Grant",
+  "vintage": "2023-05",
+  "data_file": "baseline_2023-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "aff470b1216333bd8dca7c29655c0860e579208e493ff219eee5ac83f35d5df6",
+  "row_count": 337,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2013,
+    "end_year": 2033
+  },
+  "period_coverage": {
+    "start_year": 2013,
+    "end_year": 2033
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51304-2023-05-pellgrant.xlsx"
+  ],
+  "source_sheets": [
+    "Pell_05-2023"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Thousands of people"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Includes rescissions. For fiscal year 2023, the Congress appropriated $22.5 billion and rescinded $360 million.",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 78
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Most of the additional budget authority provided to support the discretionary program is classified as mandatory. Beginning in 2011, the total amount of additional funding can be found in section 401(b)7(A)(iv) of the Higher Education Act of 1965. That budget authority is used to augment the funding provided in annual appropriations for the discretionary Pell grant program.",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 79
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The cumulative shortfall or surplus in budget authority is calculated under the Pell scoring rule, as specified in section 406 of the 2006 budget resolution (H. Con. Res. 95).",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 80
+      }
+    },
+    {
+      "marker": "d",
+      "text": "The Pell grant program is primarily a discretionary program, with an annual appropriation supporting a maximum award set in the annual appropriation act. In the most recently enacted appropriation act, the maximum award was set at $6,335. Estimated discretionary program costs assume a $6,335 award through 2033.",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 81
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Mandatory budget authority available to supplement funding for the discretionary portion of the Pell grant program, as provided in section 401(b)7(A)(iv) of the Higher Education Act of 1965.",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 82
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Estimated budget authority needed to support a maximum award of $6,335 under the Pell scoring rule, as specified in section 406 of the 2006 budget resolution (H. Con. Res. 95).",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 83
+      }
+    },
+    {
+      "marker": "g",
+      "text": "The FAFSA Simplification Act sets the mandatory add-on award amount at $1,060 for each year.",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 84
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / By fiscal year, budget authority in millions of dollars / Regular Discretionary Appropriation",
+      "source_label": "Regular Discretionary Appropriationa",
+      "footnote_row": 78,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Appropriations Act of 2011",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Budget Control Act of 2011",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2012",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2017",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2019",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2021",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2022",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2023",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / FUTURE Act, 2019",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Further Consolidated Appropriations Act, 2020",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Amount and Source of Funding Increase or Reduction (-) / Labor, HHS, Education Appropriations Act, 2019",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 79,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Previous Year Shortfall (-) or Surplus",
+      "source_label": "Previous Year Shortfall (-) or Surplusc",
+      "footnote_row": 80,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 31,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Pell Grant Program / BUDGET INFORMATION / Historical Pell Grant Funding and Program Costs, 2013 to 2023 / Cumulative Surplus",
+      "source_label": "Cumulative Surplusc",
+      "footnote_row": 80,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 35,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Pell Grant Program / Estimated Program Cost for $6,335 Maximum Award",
+      "source_label": "Estimated Program Cost for $6,335 Maximum Awardd",
+      "footnote_row": 81,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 45,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Pell Grant Program / Estimated Cumulative Surplus, 2007 to 2023",
+      "source_label": "Estimated Cumulative Surplus, 2007 to 2023c",
+      "footnote_row": 80,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 46,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Pell Grant Program / Mandatory-for-Discretionary Budget Authority",
+      "source_label": "Mandatory-for-Discretionary Budget Authoritye",
+      "footnote_row": 82,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 47,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Pell Grant Program / Total Additional Budget Authority Needed",
+      "source_label": "Total Additional Budget Authority Neededf",
+      "footnote_row": 83,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 48,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Pell Grant Program / PROGRAM COSTS / Discretionary Pell Grant Program Costs / Assumed Discretionary Maximum Award (Dollars)",
+      "source_label": "Assumed Discretionary Maximum Award (Dollars)d",
+      "footnote_row": 81,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 57,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Pell Grant Program / PROGRAM COSTS / Mandatory Add-On Award (Dollars)",
+      "source_label": "Mandatory Add-On Award (Dollars)g",
+      "footnote_row": 84,
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 62,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; DoD = Department of Defense; HHS = Health and Human Services; n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 76
+      }
+    },
+    {
+      "text": "* On May 18, 2023, CBO updated amounts for “Estimated Program Costs” and “Estimated Surplus Entering Fiscal Year 2024.”",
+      "origin": "workbook",
+      "source": {
+        "file": "51304-2023-05-pellgrant.xlsx",
+        "sheet": "Pell_05-2023",
+        "row": 86
+      }
+    }
+  ]
+}

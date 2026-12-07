@@ -1,0 +1,380 @@
+{
+  "dataset": "medicare",
+  "program_id": "51302",
+  "program": "Medicare",
+  "vintage": "2023-05",
+  "data_file": "baseline_2023-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "00f5f330950d4c081faf13bb4e4513154be9da203cfde4eb69459536f84ab676",
+  "row_count": 616,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2022,
+    "end_year": 2033
+  },
+  "period_coverage": {
+    "start_year": 2022,
+    "end_year": 2033
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51302-2023-05-medicare.xlsx"
+  ],
+  "source_sheets": [
+    "Medicare_05-2023"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Millions of people",
+    "Number per year",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Mandatory outlays include the effects of sequestration on spending for Medicare benefits under the Balanced Budget and Emergency Deficit Control Act of 1985, as amended.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 87
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Offsetting receipts include premiums, rebates paid to the federal government by drug manufacturers whose products have prices that exceed an inflation-adjusted benchmark price, payments from states to Medicare Part D on behalf of enrollees who are eligible both for Medicare and for Medicaid, and amounts paid to providers and later recovered.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 88
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Mandatory outlays include those for quality improvement organizations, certain activities against fraud and abuse, and certain administrative activities funded in authorization acts.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 90
+      }
+    },
+    {
+      "marker": "d",
+      "text": "On February 1, 2023, CMS announced changes for calendar year 2024 that would result in slower growth in payments to MA plans than projected in CBO’s February 2023 baseline. On March 31, 2023, CMS announced that some of those changes would phase in over three years, along with other changes. Because of when its baseline was finalized, CBO’s updated projections reflect the changes announced on February 1, 2023, but not those announced on March 31, 2023.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 91
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Consists of payments to prescription drug plans and employer group waiver plans and for the retiree drug subsidy and the low-income subsidy.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 94
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Includes ambulance services, ambulatory surgical centers, community mental health centers, durable medical equipment, federally qualified health centers, hospice services, hospital outpatient services that are not paid for using the outpatient PPS, independent and physician in-office laboratory services, outpatient dialysis, outpatient therapy services, certain Part B prescription drugs, rural health clinic services, and the payment of Part B premiums for qualifying individuals.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 95
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Part B premium receipts include income-related premiums.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 98
+      }
+    },
+    {
+      "marker": "h",
+      "text": "Part D premium receipts include income-related premiums but not premiums that enrollees pay directly to their plans or premiums covered by the low-income subsidy. Under current law, the Secretary of the Department of Health and Human Services has the authority to delay until December 31, 2025, the invoicing of rebate amounts for Part D drug inflation rebates. As a result, CBO projects larger collections of those rebates in 2025.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 99
+      }
+    },
+    {
+      "marker": "i",
+      "text": "Recoveries are amounts that are paid to providers and later recovered; they are included in the total for mandatory Medicare spending. CBO counts the initial payment of such amounts as outlays for benefits and subsequent recoveries as offsetting receipts to conform to reporting in Monthly Treasury Statements. In the past, Medicare’s trustees have reported benefits net of recoveries; those reports have not treated the recoveries as offsetting receipts.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 100
+      }
+    },
+    {
+      "marker": "j",
+      "text": "The Accelerated and Advance Payment Program paid providers in advance of future claims. Those payments increased outlays in 2020. Recoupment of those payments is reflected as a recovery in 2021, 2022, and 2023.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 103
+      }
+    },
+    {
+      "marker": "k",
+      "text": "Capitation payments to group health plans and prescription drug plans for the month of October are shifted into the preceding fiscal year when October 1 falls on a weekend.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 105
+      }
+    },
+    {
+      "marker": "l",
+      "text": "The inflation-based updates to payment rates for certain services and providers are adjusted by the 10-year moving average of multifactor productivity, including inpatient acute hospitals, skilled nursing facilities, long-term care hospitals, inpatient rehabilitation hospitals, home health agencies, psychiatric hospitals, hospice care, dialysis, outpatient hospitals, ambulance services, ambulatory surgical center services, and certain durable medical equipment. The adjustment for multifactor productivity is included in the PPS update factor shown above, as well as other legislated changes to the payment update.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 106
+      }
+    },
+    {
+      "marker": "m",
+      "text": "Includes people enrolled in stand-alone prescription drug plans, MA plans with prescription drug coverage, employer group waiver plans, and the retiree drug subsidy.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 109
+      }
+    },
+    {
+      "marker": "n",
+      "text": "Includes MA plans, cost contracts, and demonstration contracts covering Medicare Parts A and B. Does not include Health Care Prepayment Plans, which cover Part B services only.",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 110
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Medicare / BUDGET INFORMATION / Medicare Totals / Mandatory Outlays",
+      "source_label": "Mandatory Outlaysa",
+      "footnote_row": 87,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Medicare / BUDGET INFORMATION / Medicare Totals / Total Offsetting Receipts",
+      "source_label": "Total Offsetting Receiptsb",
+      "footnote_row": 88,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Mandatory Administration",
+      "source_label": "Mandatory Administrationc",
+      "footnote_row": 90,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Benefits / Group Plans (Includes Medicare Advantage)",
+      "source_label": "Group Plans (Includes Medicare Advantage)d",
+      "footnote_row": 91,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 37,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Benefits / Part D",
+      "source_label": "Part De",
+      "footnote_row": 94,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 38,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Benefits / Other Services",
+      "source_label": "Other Servicesf",
+      "footnote_row": 95,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 40,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Offsetting Receipts / Part B Premiums and Inflation Rebate Collections",
+      "source_label": "Part B Premiums and Inflation Rebate Collectionsg",
+      "footnote_row": 98,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 45,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Offsetting Receipts / Part D Premiums and Inflation Rebate Collections",
+      "source_label": "Part D Premiums and Inflation Rebate Collectionsh",
+      "footnote_row": 99,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 46,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Offsetting Receipts / Payments Recovered from Providers",
+      "source_label": "Payments Recovered from Providersi,j",
+      "footnote_row": 100,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Medicare / BUDGET INFORMATION / Components of Mandatory Outlays / Components of Offsetting Receipts / Payments Recovered from Providers",
+      "source_label": "Payments Recovered from Providersi,j",
+      "footnote_row": 103,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "k",
+      "category_path": "Medicare / Memorandum: / Capitation Payments (Number per year)",
+      "source_label": "Capitation Payments (Number per year)k",
+      "footnote_row": 105,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 57,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Medicare / Payment Updates and Changes in Price Indexes (Percent) / 10-Year Moving Average of Multifactor Productivity",
+      "source_label": "10-Year Moving Average of Multifactor Productivityl",
+      "footnote_row": 106,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 62,
+        "column": 1
+      }
+    },
+    {
+      "marker": "m",
+      "category_path": "Medicare / Average Monthly Enrollment in a Fiscal Year (Millions of people) / Memorandum: / Part D Low-Income Subsidy",
+      "source_label": "Part Dm",
+      "footnote_row": 109,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 67,
+        "column": 1
+      }
+    },
+    {
+      "marker": "m",
+      "category_path": "Medicare / Average Monthly Enrollment in a Fiscal Year (Millions of people) / Part D",
+      "source_label": "Part Dm",
+      "footnote_row": 109,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 67,
+        "column": 1
+      }
+    },
+    {
+      "marker": "n",
+      "category_path": "Medicare / Average Monthly Enrollment in a Fiscal Year (Millions of people) / Memorandum: / Group Plan Enrollment",
+      "source_label": "Group Plan Enrollmentn",
+      "footnote_row": 110,
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 71,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; CMS = Centers for Medicare & Medicaid Services; MA = Medicare Advantage; PPS = Prospective Payment System; n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51302-2023-05-medicare.xlsx",
+        "sheet": "Medicare_05-2023",
+        "row": 82
+      }
+    }
+  ]
+}

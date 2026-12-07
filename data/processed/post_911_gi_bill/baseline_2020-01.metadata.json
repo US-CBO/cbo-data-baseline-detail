@@ -1,0 +1,83 @@
+{
+  "dataset": "post_911_gi_bill",
+  "program_id": "53726",
+  "program": "Post-9/11 GI Bill",
+  "vintage": "2020-01",
+  "data_file": "baseline_2020-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "bd06742c3b34acc9f267697afffe81cffe69609d0a411570f05aed2f24aa0a9e",
+  "row_count": 55,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "53726-2020-01-post911gibill.xlsx"
+  ],
+  "source_sheets": [
+    "Post-911 GI Bill"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "The Department of Veterans Affairs (VA) makes certain payments under the Post-9/11 GI Bill (housing allowances and supplementary benefits) to beneficiaries on the first day of the month. If the first day of the month occurs on a weekend or holiday, VA will make the payments on the preceding business day. When this occurs in October (the beginning of the fiscal year), the payment is made at the end of September (in the preceding fiscal year). This results in shifting the October payments in fiscal years 2023, 2024, and 2029 backwards into fiscal years 2022, 2023, and 2028, respectively.",
+      "source": {
+        "file": "53726-2020-01-post911gibill.xlsx",
+        "sheet": "Post-911 GI Bill",
+        "row": 19
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Adjustment for Timing Shifts (Millions of dollars)",
+      "source_label": "Adjustment for Timing Shifts (Millions of dollars)a",
+      "footnote_row": 19,
+      "source": {
+        "file": "53726-2020-01-post911gibill.xlsx",
+        "sheet": "Post-911 GI Bill",
+        "row": 14,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": []
+}

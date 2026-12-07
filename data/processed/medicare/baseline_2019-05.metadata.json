@@ -1,0 +1,572 @@
+{
+  "dataset": "medicare",
+  "program_id": "51302",
+  "program": "Medicare",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "265ddf88225fcc3888ea7c6192d436452fbdda223493aea052919cc0eb3a744f",
+  "row_count": 660,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_types": [
+    "calendar_year",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51302-2019-05-Medicare.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Millions of people",
+    "Number of capitation payments",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Mandatory outlays include the effects of sequestration under the Balanced Budget and Emergency Deficit Control Act of 1985, as amended, on spending for Medicare benefits.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 107
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Offsetting receipts include premiums, amounts paid to providers and later recovered, and phased-down state contribution (clawback) payments from the states to Part D.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 109
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Mandatory outlays for quality improvement organizations, certain activities against fraud and abuse, and certain administrative activities funded in authorization acts.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 111
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Includes payments to prescription drug plans and employer group waiver plans, and for the retiree drug subsidy and the low-income subsidy.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 113
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Includes ambulance services, ambulatory surgical centers, community mental health centers, durable medical equipment, federally qualified health centers, hospice services, hospital outpatient services that are not paid for using the outpatient prospective payment system, independent and physician in-office laboratory services, outpatient dialysis, outpatient therapy services, Part B prescription drugs, rural health clinic services, and the payment of Part B premiums for Qualifying Individuals.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 115
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Recoveries are amounts that are paid to providers and later recovered and are included in the total for mandatory Medicare spending. CBO counts the initial payment of such amounts as outlays for benefits and the subsequent recovery as offsetting receipts to conform to the reporting in the Monthly Treasury Statement. In the past, the Medicare trustees have reported benefits net of recoveries, so they have not treated the recoveries as offsetting receipts.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 119
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Capitation payments to group health plans and prescription drug plans for the month of October are accelerated into the preceding fiscal year when October 1 falls on a weekend. The adjustment for timing shifts reflects 12 capitation payments per year.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 123
+      }
+    },
+    {
+      "marker": "h",
+      "text": "The inflation-based updates to payment rates for certain services and providers are adjusted by the 10-year moving average of multifactor productivity, including inpatient acute hospitals, skilled nursing facilities, long-term care hospitals, inpatient rehabilitation hospitals, home health agencies, psychiatric hospitals, hospice care, physician services, dialysis, outpatient hospitals, ambulance services, ambulatory surgical center services, laboratory services, and certain durable medical equipment. The adjustment for multifactor productivity is included in the PPS update factor shown above.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 125
+      }
+    },
+    {
+      "marker": "i",
+      "text": "Includes individuals enrolled in stand-alone prescription drug plans, Medicare Advantage plans with prescription drug coverage, employer group waiver plans, and the retiree drug subsidy.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 130
+      }
+    },
+    {
+      "marker": "j",
+      "text": "Includes Medicare Advantage, cost contracts, and demonstration contracts covering Medicare Parts A and B. Does not include Health Care Prepayment Plans, which cover Part B services only.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 132
+      }
+    },
+    {
+      "marker": "k",
+      "text": "The Hospital Insurance Trust Fund is projected to become exhausted in 2026. Accordingly, certain components of trust fund operations for the year of exhaustion and subsequent years are not meaningful under current law and are not shown in this table. The Centers for Medicare & Medicaid Services (CMS) may not make payments in excess of the available balances in a trust fund. However, following rules in the Deficit Control Act of 1985 (section 257(b)), CBO’s baseline incorporates the assumption that CMS would pay HI benefits in full even after the balance of the trust fund is exhausted. CBO projects that outlays will exceed receipts by $67 billion in 2026, $77 billion in 2027, $121 billion in 2028, and $96 billion in 2029.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 134
+      }
+    },
+    {
+      "marker": "l",
+      "text": "Surpluses and deficits reflect income minus outlays for each year. Deficits are indicated by negative numbers.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 140
+      }
+    },
+    {
+      "marker": "m",
+      "text": "Part B premium receipts include the income-related premium but not the premium surcharge that is transferred to the general fund of the Treasury.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 141
+      }
+    },
+    {
+      "marker": "n",
+      "text": "Part D premium receipts include the income-related premium but not premiums that enrollees pay directly to their plans or premiums covered by the low-income subsidy.",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 143
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Medicare Totals (Billions of dollars) / Mandatory Outlays",
+      "source_label": "Mandatory Outlays (a)",
+      "footnote_row": 107,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 7,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Medicare Totals (Billions of dollars) / Total Offsetting Receipts",
+      "source_label": "Total Offsetting Receipts (b)",
+      "footnote_row": 109,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Components of Mandatory Outlays (Billions of dollars) / Mandatory Administration",
+      "source_label": "Mandatory Administration (c)",
+      "footnote_row": 111,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Components of Benefits Payments (Billions of dollars) / Part D Prescription Drugs",
+      "source_label": "Part D Prescription Drugs (d)",
+      "footnote_row": 113,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 33,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Components of Benefits Payments (Billions of dollars) / Other Services",
+      "source_label": "Other Services (e)",
+      "footnote_row": 115,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 35,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Components of Benefits Payments (Billions of dollars) / Amounts Paid to Providers and Recovered",
+      "source_label": "Amounts Paid to Providers and Recovered (f)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 37,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Components of Benefits Payments (Billions of dollars) / Memorandum: / Number of Capitation Payments",
+      "source_label": "Number of Capitation Payments (g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Components of Benefits Payments (Billions of dollars) / Memorandum: / Medicare Benefits, Net of Recoveries, Adjusted to Remove Effect of Timing Shifts",
+      "source_label": "Medicare Benefits, Net of Recoveries, Adjusted to Remove Effect of Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 42,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Components of Benefits Payments (Billions of dollars) / Memorandum: / Medicare Benefits, Net of Recoveries, Adjusted to Remove Effect of Timing Shifts",
+      "source_label": "Medicare Benefits, Net of Recoveries, Adjusted to Remove Effect of Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 42,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Part A benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Part A benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Part B benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Part B benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Part D benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Part D benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Total Medicare benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Benefits, Adjusted for Recoveries and Timing Shifts / Total Medicare benefits",
+      "source_label": "Benefits, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 48,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts / Part A benefits",
+      "source_label": "Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 55,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts / Part A benefits",
+      "source_label": "Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 55,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts / Part B benefits",
+      "source_label": "Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 55,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts / Part B benefits",
+      "source_label": "Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 55,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Annual Growth Rates (Percent) / Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts / Part D benefits",
+      "source_label": "Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 55,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Annual Growth Rates (Percent) / Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts / Part D benefits",
+      "source_label": "Average Benefit Spending per Beneficiary, Adjusted for Recoveries and Timing Shifts (f,g)",
+      "footnote_row": 123,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 55,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Payment Updates and Changes in Price Indexes (Percent) / 10-Year Moving Average of Multifactor Productivity",
+      "source_label": "10-Year Moving Average of Multifactor Productivity (h)",
+      "footnote_row": 125,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 69,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Enrollment (Average monthly enrollment during fiscal year, millions of people) / Memorandum: / Part D low-income subsidy",
+      "source_label": "Part D (i)",
+      "footnote_row": 130,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 77,
+        "column": 1
+      }
+    },
+    {
+      "marker": "i",
+      "category_path": "Enrollment (Average monthly enrollment during fiscal year, millions of people) / Part D",
+      "source_label": "Part D (i)",
+      "footnote_row": 130,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 77,
+        "column": 1
+      }
+    },
+    {
+      "marker": "j",
+      "category_path": "Enrollment (Average monthly enrollment during fiscal year, millions of people) / Memorandum: / Group plan enrollment",
+      "source_label": "Group plan enrollment (j)",
+      "footnote_row": 132,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 82,
+        "column": 1
+      }
+    },
+    {
+      "marker": "l",
+      "category_path": "Status of Hospital Insurance (HI or Part A) Trust Fund (Billions of dollars) / Hi Trust Fund Surplus or Deficit",
+      "source_label": "Hi Trust Fund Surplus or Deficit (l)",
+      "footnote_row": 140,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 91,
+        "column": 1
+      }
+    },
+    {
+      "marker": "m",
+      "category_path": "Offsetting Receipts (Billions of dollars) / Part B Premiums",
+      "source_label": "Part B Premiums (m)",
+      "footnote_row": 141,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 98,
+        "column": 1
+      }
+    },
+    {
+      "marker": "n",
+      "category_path": "Offsetting Receipts (Billions of dollars) / Part D Premiums",
+      "source_label": "Part D Premiums (n)",
+      "footnote_row": 143,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 99,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Offsetting Receipts (Billions of dollars) / Amounts Paid to Providers and Recovered",
+      "source_label": "Amounts Paid to Providers and Recovered (f)",
+      "footnote_row": 119,
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 101,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51302-2019-05-Medicare.xlsx",
+        "sheet": "Table 1",
+        "row": 105
+      }
+    }
+  ]
+}

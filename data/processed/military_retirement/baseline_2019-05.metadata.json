@@ -1,0 +1,153 @@
+{
+  "dataset": "military_retirement",
+  "program_id": "51303",
+  "program": "Military Retirement",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "9f91b3379fc4b4358cf22b2884af17c76023f9d83bc0530d5bba7117d970f2ec",
+  "row_count": 99,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51303-2019-05-Military-Retirement.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Section 632 of the Ike Skelton National Defense Authorization Act for Fiscal Year 2011 (Public Law 111-383) requires the Department of Defense (DoD) to make retirement payments on the first day of each month. If the first day of the month occurs on a holiday or a weekend, DoD will instead make the payments on the preceding business day. That will result in one additional paycheck in fiscal years 2022 and 2028 and one fewer paycheck in fiscal years 2024 and 2029. Section 632 does not affect the timing of survivor benefit payments.",
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 40
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Retirees / Adjustment for Payday Shift",
+      "source_label": "(Millions of dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Retirees / Total Outlays for Retirees",
+      "source_label": "(Millions of dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Survivors / Average Annual Benefit (Dollars)",
+      "source_label": "(Millions of dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Survivors / Number (Thousands)",
+      "source_label": "(Millions of dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Survivors / Total Outlays for Survivors",
+      "source_label": "(Millions of dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Outlays",
+      "source_label": "(Millions of dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 18,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51303-2019-05-Military-Retirement.xlsx",
+        "sheet": "Table 1",
+        "row": 38
+      }
+    }
+  ]
+}

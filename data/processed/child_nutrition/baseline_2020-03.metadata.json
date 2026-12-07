@@ -1,0 +1,82 @@
+{
+  "dataset": "child_nutrition",
+  "program_id": "51293",
+  "program": "Child Nutrition",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "800dbd771cb3710819b0cad225595d516238dd4342f1fddea9556c9bc9b1a1a0",
+  "row_count": 121,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51293-2020-03-childnutrition.xlsx"
+  ],
+  "source_sheets": [
+    "CNP"
+  ],
+  "units": [
+    "Millions of dollars",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Other spending includes the Special Milk Program, the Food Service Management Institute, Team Nutrition, coordinated review, computer support and processing, child nutrition grants for the Northern Marianas and American Samoa, and other activities. It also includes discretionary projects funded in annual appropriation acts.",
+      "source": {
+        "file": "51293-2020-03-childnutrition.xlsx",
+        "sheet": "CNP",
+        "row": 32
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Budget Authority Components / Other spending",
+      "source_label": "Other spendinga",
+      "footnote_row": 32,
+      "source": {
+        "file": "51293-2020-03-childnutrition.xlsx",
+        "sheet": "CNP",
+        "row": 24,
+        "column": 3
+      }
+    }
+  ],
+  "table_notes": []
+}

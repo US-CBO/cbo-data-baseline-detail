@@ -1,0 +1,134 @@
+{
+  "dataset": "fdic",
+  "program_id": "60394",
+  "program": "FDIC",
+  "vintage": "2024-06",
+  "data_file": "baseline_2024-06.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "69520f231ebdc70e6600efae5beb5d671b8248721703d53141110d0a5de7e9de",
+  "row_count": 75,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2023,
+    "end_year": 2034
+  },
+  "period_coverage": {
+    "start_year": 2023,
+    "end_year": 2034
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "60394-2024-06-fdic.xlsx"
+  ],
+  "source_sheets": [
+    "FDIC_06-2024"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "As part of the ongoing resolution of bank failures in the spring of 2023, in 2023 and 2024 the FDIC sold five notes to the FFB totaling $93.3 billion. In its corporate capacity, the FDIC guarantees the timely payment of the principal and interest due on those notes. Disbursements from the FFB for FDIC-guaranteed obligations are treated as a means of financing for the FDIC and are recorded as outlays in the FDIC account that would otherwise be liable for payments to the FFB in the event of a default on a loan made or purchased by the FFB. The FDIC estimates that no default claim will occur under the guarantee. CBO’s baseline reflects the repayment of the principal amounts of the FFB financing transactions as offsetting collections (that is, as negative outlays) in the DIF when the notes mature in 2028 or 2033. For more information, see Office of Management and Budget, Appendix: Budget of the U.S. Government, Fiscal Year 2025 (March 2024), “Federal Financing Bank,” p. 988, and “Federal Deposit Insurance Corporation,” p. 1222, www.whitehouse.gov/omb/budget/appendix.",
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 25
+      }
+    },
+    {
+      "marker": "b",
+      "text": "In November 2023, the FDIC published a final rule to implement a special assessment to recover the losses to the DIF that resulted from covering uninsured depositors after the closures of Silicon Valley Bank and Signature Bank. The Federal Deposit Insurance Act requires that any losses attributable to the use of the systemic risk exception must be recovered by a special assessment. The FDIC estimates that $20.4 billion of the total estimated cost of the failures is attributable to the protection of uninsured depositors and will be collected over eight quarterly assessment periods. See Federal Deposit Insurance Corporation, “Special Assessment Pursuant to Systemic Risk Determination,” Final Rule, 88 Fed. Reg. 83329 (November 29, 2023), https://tinyurl.com/39xhtw6t.",
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 31
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Deposit Insurance Fund Outlays includes assessments, recoveries, losses, and operating expenses.",
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 35
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "FDIC Deposit Insurance Fund / BUDGET INFORMATION / Components of the Program / Federal Financing Bank Transactions",
+      "source_label": "Federal Financing Bank Transactionsa",
+      "footnote_row": 25,
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "FDIC Deposit Insurance Fund / BUDGET INFORMATION / Components of the Program / Systemic Risk Special Assesment",
+      "source_label": "Systemic Risk Special Assesmentb",
+      "footnote_row": 31,
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "FDIC Deposit Insurance Fund / BUDGET INFORMATION / Components of the Program / Depsoit Insurance Fund Outlays",
+      "source_label": "Depsoit Insurance Fund Outlaysc",
+      "footnote_row": 35,
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 18,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "DIF = Deposit Insurance Fund; FDIC = Federal Deposit Insurance Corporation; FFB = Federal Financing Bank.",
+      "origin": "workbook",
+      "source": {
+        "file": "60394-2024-06-fdic.xlsx",
+        "sheet": "FDIC_06-2024",
+        "row": 23
+      }
+    }
+  ]
+}

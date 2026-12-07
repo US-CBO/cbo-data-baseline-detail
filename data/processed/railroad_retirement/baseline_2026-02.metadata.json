@@ -1,0 +1,167 @@
+{
+  "dataset": "railroad_retirement",
+  "program_id": "51306",
+  "program": "Railroad Retirement",
+  "vintage": "2026-02",
+  "data_file": "baseline_2026-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "7438f9c0aebe97d6f419d9ee4a72c3b9d875b0da8f3f43dd35aef81730650f55",
+  "row_count": 78,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51306-2026-02-railroadretirement.xlsx"
+  ],
+  "source_sheets": [
+    "RailroadRetirement_02-2026"
+  ],
+  "units": [
+    "Millions of dollars",
+    "Number of beneficiaries"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Tier I benefits are based on time in covered railroad service and employment covered by Social Security. Benefits are adjusted each year by the full Social Security cost-of-living adjustment (COLA).",
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 24
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Tier II benefits are for covered railroad service only. Benefits are adjusted each year by 32.5 percent of the annual Social Security COLA.",
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 26
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Supplemental benefits are for certain retirees who were hired before October 1981 and are not subject to COLAs.",
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 27
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Vested dual benefits are for certain retirees who were vested both in railroad retirement and in Social Security when railroad retirement benefits were restructured in 1974 and are not subject to COLAs. Outlays for those benefits are classified as discretionary spending.",
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 28
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Railroad retirement annuitants may receive multiple components of benefits. This row shows the number of beneficiaries who receive at least one component, but with each beneficiary counted only once.",
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 30
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Railroad Retirement / BUDGET INFORMATION / Tier I",
+      "source_label": "Tier Ia",
+      "footnote_row": 24,
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Railroad Retirement / BUDGET INFORMATION / Tier II",
+      "source_label": "Tier IIb",
+      "footnote_row": 26,
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Railroad Retirement / BUDGET INFORMATION / Supplemental Benefits",
+      "source_label": "Supplemental Benefitsc",
+      "footnote_row": 27,
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Railroad Retirement / BUDGET INFORMATION / Vested Dual Benefits",
+      "source_label": "Vested Dual Benefitsd",
+      "footnote_row": 28,
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Railroad Retirement / BENEFICIARY INFORMATION / Number of Beneficiaries",
+      "source_label": "Number of Beneficiariese",
+      "footnote_row": 30,
+      "source": {
+        "file": "51306-2026-02-railroadretirement.xlsx",
+        "sheet": "RailroadRetirement_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": []
+}

@@ -1,0 +1,68 @@
+{
+  "dataset": "tanf",
+  "program_id": "51314",
+  "program": "TANF",
+  "vintage": "2020-01",
+  "data_file": "baseline_2020-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "d75f4407ca49959a62b0583a493980412ce15444de8fc254305eec90184e4173",
+  "row_count": 99,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51314-2020-01-tanf.xlsx"
+  ],
+  "source_sheets": [
+    "TANF"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [],
+  "footnote_bindings": [],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding. TANF = Temporary Assistance for Needy Families. Consistent with section 257 of the Balanced Budget and Emergency Deficit Control Act, CBO assumes that TANF outlays continue in the baseline.",
+      "origin": "workbook",
+      "source": {
+        "file": "51314-2020-01-tanf.xlsx",
+        "sheet": "TANF",
+        "row": 18
+      }
+    }
+  ]
+}

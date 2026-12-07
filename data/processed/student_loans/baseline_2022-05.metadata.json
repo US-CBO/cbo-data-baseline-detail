@@ -1,0 +1,656 @@
+{
+  "dataset": "student_loans",
+  "program_id": "51310",
+  "program": "Student Loans",
+  "vintage": "2022-05",
+  "data_file": "baseline_2022-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "77908a348f8ddfa90b03b582bca4961995f195ee5bc50dca5ed5c2236572c7e0",
+  "row_count": 1091,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2032
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2033
+  },
+  "period_types": [
+    "award_year",
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51310-2022-05-studentloan.xlsx"
+  ],
+  "source_sheets": [
+    "T1-FCRA_05-2022 ",
+    "T2-Reest_05-2022",
+    "T3-Pandemic Relief_05-2022",
+    "T4-NewLoans-FCRA_05-2022",
+    "T5-Admin_05-2022",
+    "T6-IntRates_05-2022",
+    "T7-Subsidies_05-2022",
+    "T8-FV_05-2022"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars",
+    "Millions of dollars",
+    "Percent",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Estimated spending for fiscal year 2022 includes additional adjustments based on current spending patterns projected by OMB.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 56
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Costs for credit reestimates and modifications are changes to the estimated costs of outstanding loans originated before 2022. Those totals are based on the amounts that OMB has announced it will record in fiscal year 2022. See Table 2 for more details.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 57
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Projections of discretionary spending for administering student aid are calculated by inflating the budget authority provided in the most recent appropriation act rather than being made on the basis of the estimated future costs of administering the program.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 59
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Projections of mandatory spending for administering student aid are based on estimated future costs of administering federal loan programs.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 61
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Totals exclude consolidation loans stemming from loans issued before 2022.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 51
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The subsidy rate is the net present value of future federal cash flows divided by the amount in loans disbursed to borrowers each year. For example, the 2023 federal cost associated with the $84,883 million in new loan volume would be -$1,435 million or -1.69 percent of the new loan volume [$84,883 * -0.0169 = -$1,435]. The government will save, on average, about 2 cents for each new dollar lent in 2023. Subsidy rates exclude federal administrative costs associated with disbursing and servicing loans. Those costs are included in the budget on a cash basis (see Table 5). Subsidy rates were calculated using CBO’s May 2022 interest rate forecast.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 52
+      }
+    },
+    {
+      "marker": "a",
+      "text": "In the budget, funds for default prevention are included in the Student Loan Reserve Fund Account and funds for administering pre-1992 loans are included in the Liquidating Account. Both are included in this table’s total for administration.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 48
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Some of the funds for discretionary administrative costs are used for other student aid programs, such as the Pell grant program.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 50
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Costs for credit reestimates and modifications are changes to the estimated costs of outstanding loans originated before 2022. Those totals are based on the amounts that the Office of Management and Budget has announced it will record in fiscal year 2022.",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T8-FV_05-2022",
+        "row": 46
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Program Account / Budget Authority",
+      "source_label": "Program Accounta",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Program Account / Outlays",
+      "source_label": "Program Accounta",
+      "footnote_row": 56,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsb",
+      "footnote_row": 57,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Discretionary / Budget Authority",
+      "source_label": "Discretionaryc",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 38,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Discretionary / Outlays",
+      "source_label": "Discretionaryc",
+      "footnote_row": 59,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 38,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Mandatory / Budget Authority",
+      "source_label": "Mandatoryd",
+      "footnote_row": 61,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Student Loan Program: Budget Account Totals, Federal Credit Reform Act Estimates / BUDGET INFORMATION / Student Aid Administration / Mandatory / Outlays",
+      "source_label": "Mandatoryd",
+      "footnote_row": 61,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / All New Loans / Average Loan Amount (Dollars)",
+      "source_label": "All New Loansa",
+      "footnote_row": 51,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / All New Loans / Net Annual Loan Volume (Millions of dollars)",
+      "source_label": "All New Loansa",
+      "footnote_row": 51,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / All New Loans / Net Number of Loans (Thousands)",
+      "source_label": "All New Loansa",
+      "footnote_row": 51,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / All New Loans / Subsidy Rate (Percent)",
+      "source_label": "All New Loansa",
+      "footnote_row": 51,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / All New Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / Subsidized Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / Unsubsidized Student Loans: Undergraduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / Unsubsidized Student Loans: Graduate / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 34,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / GradPLUS Student Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 40,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Total Direct Student Loan Program (New Loans Only), Federal Credit Reform Act Estimates / PROGRAM INFORMATION / Parent Loans / Subsidy Rate (Percent)",
+      "source_label": "Subsidy Rate (Percent)b",
+      "footnote_row": 52,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 46,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Administrative Account / Default Prevention Fee Paid to Guaranty Agencies / Budget Authority",
+      "source_label": "Default Prevention Fee Paid to Guaranty Agenciesa",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Administrative Account / Default Prevention Fee Paid to Guaranty Agencies / Outlays",
+      "source_label": "Default Prevention Fee Paid to Guaranty Agenciesa",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 19,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Loan Collection Costs on Pre-1992 Loans / Budget Authority",
+      "source_label": "Loan Collection Costs on Pre-1992 Loansa",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Loan Collection Costs on Pre-1992 Loans / Outlays",
+      "source_label": "Loan Collection Costs on Pre-1992 Loansa",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Direct Loans / Discretionary Administrative Costs / Budget Authority",
+      "source_label": "Discretionary Administrative Costsb",
+      "footnote_row": 50,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 37,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Direct Loans / Discretionary Administrative Costs / Outlays",
+      "source_label": "Discretionary Administrative Costsb",
+      "footnote_row": 50,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 37,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Direct Loans / Total Administrative Costs / Budget Authority",
+      "source_label": "Total Administrative Costsa",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Aid Administration Costs / BUDGET INFORMATION / Mandatory Administrative Costs / Outstanding Guaranteed Loans / Direct Loans / Total Administrative Costs / Outlays",
+      "source_label": "Total Administrative Costsa",
+      "footnote_row": 48,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimating Procedures / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T8-FV_05-2022",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimating Procedures / BUDGET INFORMATION / Direct Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T8-FV_05-2022",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimating Procedures / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Budget Authority",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T8-FV_05-2022",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Student Loan Programs: Budget Account Totals, Fair-Value Estimating Procedures / BUDGET INFORMATION / Guaranteed Student Loans / Credit Reestimates and Modifications / Outlays",
+      "source_label": "Credit Reestimates and Modificationsa",
+      "footnote_row": 46,
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T8-FV_05-2022",
+        "row": 28,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; OMB = Office of Management and Budget.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T1-FCRA_05-2022 ",
+        "row": 54
+      }
+    },
+    {
+      "text": "OMB = Office of Management and Budget.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T2-Reest_05-2022",
+        "row": 32
+      }
+    },
+    {
+      "text": "A credit reestimate is a change in the estimated cost of an outstanding group of loans (called a cohort) arising from changes in assumptions about those loans’ future cash flows. Credit reestimates are made annually and are based on changes in economic assumptions (concerning interest rates, for example) and in technical assumptions (for default rates, for example). The totals in this table are based on the amounts that OMB expects to record in fiscal year 2022. According to OMB’s budget documents, the credit reestimates for 2022 are attributable primarily to updated assumptions underlying the income-driven repayment model and partially offset by discount rate changes in recent loan cohorts.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T2-Reest_05-2022",
+        "row": 34
+      }
+    },
+    {
+      "text": "A modification is a change to the estimated cost of an outstanding cohort of loans arising from legislation or from administrative actions by a federal agency that change the future cash flows estimated for those loans. The totals in this table are based on the amounts that OMB announced that it would record in fiscal year 2022 (Office of Management and Budget, Budget of the U.S. Government, Fiscal Year 2023, March 2022, www.govinfo.gov/app/details/BUDGET-2023-BUD). According to OMB’s budget documents, the modification reflects both the costs related to the extension from January 31, 2022, to May 1, 2022, of emergency relief measures implemented in response to the coronavirus pandemic and the savings from shifting default collection activities to business process operations. Those totals do not include the extension of emergency relief through August 31, 2022 (announced on April 6, 2022), changes to income-driven repayment plans (announced on April 19, 2022), or changes to the Public Service Loan Forgiveness program rules (announced on October 6, 2021). Costs for pandemic-related measures before January 31, 2022, were recorded in fiscal year 2021.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T2-Reest_05-2022",
+        "row": 38
+      }
+    },
+    {
+      "text": "ECASLA = Ensuring Continued Access to Student Loans Act loans; FFEL = Federal Family Education Loans (also known as guaranteed loans).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T3-Pandemic Relief_05-2022",
+        "row": 23
+      }
+    },
+    {
+      "text": "This table shows the estimated modification of costs as recorded by the Department of Education from the Coronavirus Aid, Relief, and Economic Security Act and from administrative actions taken by the Department of Education. The totals do not include the extension of emergency relief measures from May 1, 2022, to August 31, 2022 (announced on April 6, 2022), because the Office of Management and Budget has not announced the costs it intends to record for those modifications.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T3-Pandemic Relief_05-2022",
+        "row": 25
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T4-NewLoans-FCRA_05-2022",
+        "row": 49
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T5-Admin_05-2022",
+        "row": 46
+      }
+    },
+    {
+      "text": "Borrower interest rates are fixed for the life of the loan and adjusted based on the final auction in May for 10-year Treasury notes. That rate is in effect for all newly issued loans from July 1 through the following June 30.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T6-IntRates_05-2022",
+        "row": 22
+      }
+    },
+    {
+      "text": "The borrower interest rates used for estimating the cost of the student loan program are different from the rates shown above. The rates used for cost estimating are projected using a Monte Carlo method to capture the effect of a cap on interest rates under current law.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T6-IntRates_05-2022",
+        "row": 24
+      }
+    },
+    {
+      "text": "The subsidy rate is the net present value of the future federal cash flows divided by the amounts in loans disbursed to borrowers each year. For example, the 2023 federal cost associated with the $84,883 million in new loan volume would be $7,741 million or 9.12 percent of the new loan volume [$84,883 * 0.0912 = $7,741]. The federal government will spend, on average, about 9 cents for each new dollar lent in 2023.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T7-Subsidies_05-2022",
+        "row": 20
+      }
+    },
+    {
+      "text": "Subsidy rates do not include federal administrative costs associated with disbursing and servicing loans. Those administrative costs are included in the budget on a cash basis (see Table 5).",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T7-Subsidies_05-2022",
+        "row": 23
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51310-2022-05-studentloan.xlsx",
+        "sheet": "T8-FV_05-2022",
+        "row": 44
+      }
+    }
+  ]
+}

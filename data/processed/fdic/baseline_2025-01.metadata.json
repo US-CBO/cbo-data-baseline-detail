@@ -1,0 +1,122 @@
+{
+  "dataset": "fdic",
+  "program_id": "60394",
+  "program": "FDIC",
+  "vintage": "2025-01",
+  "data_file": "baseline_2025-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "674a2554fb2f43d12a44e0a360353db6c17480107c1b71e2cb891133a3f2b826",
+  "row_count": 64,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2023,
+    "end_year": 2035
+  },
+  "period_coverage": {
+    "start_year": 2023,
+    "end_year": 2035
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "60394-2025-01-fdic.xlsx"
+  ],
+  "source_sheets": [
+    "FDIC_01-2025"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "As part of the ongoing resolution of bank failures in the spring of 2023, in 2023 and 2024 the FDIC sold five notes to the FFB totaling $93.3 billion. In its corporate capacity, the FDIC guarantees the timely payment of the principal and interest due on those notes. Disbursements from the FFB for FDIC-guaranteed obligations are treated as a means of financing for the FDIC and are recorded as outlays in the FDIC account that would otherwise be liable for payments to the FFB in the event of a default on a loan made or purchased by the FFB. The FDIC estimates that no default claim will occur under the guarantee. CBO’s baseline reflects the repayment of the principal amounts of the FFB financing transactions as offsetting collections (that is, as negative outlays) in the DIF when the notes mature; some in 2028 and the rest in 2033.",
+      "source": {
+        "file": "60394-2025-01-fdic.xlsx",
+        "sheet": "FDIC_01-2025",
+        "row": 24
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Deposit Insurance Fund Outlays includes assessments, recoveries, losses, and operating expenses. In November 2023, the FDIC published a final rule to implement a special assessment to recover the losses to the DIF that resulted from covering uninsured depositors after the closures of Silicon Valley Bank and Signature Bank. The Federal Deposit Insurance Act requires that any losses attributable to the use of the systemic risk exception must be recovered by a special assessment. As of September 30, 2024, the FDIC estimates that $18.9 billion of the total estimated cost of the failures is attributable to the protection of uninsured depositors and will be collected over 10 quarterly assessment periods.",
+      "source": {
+        "file": "60394-2025-01-fdic.xlsx",
+        "sheet": "FDIC_01-2025",
+        "row": 29
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "FDIC Deposit Insurance Fund / BUDGET INFORMATION / Components of the Program / Federal Financing Bank Transactions",
+      "source_label": "Federal Financing Bank Transactionsa",
+      "footnote_row": 24,
+      "source": {
+        "file": "60394-2025-01-fdic.xlsx",
+        "sheet": "FDIC_01-2025",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "FDIC Deposit Insurance Fund / BUDGET INFORMATION / Components of the Program / Deposit Insurance Fund Outlays",
+      "source_label": "Deposit Insurance Fund Outlaysb",
+      "footnote_row": 29,
+      "source": {
+        "file": "60394-2025-01-fdic.xlsx",
+        "sheet": "FDIC_01-2025",
+        "row": 17,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "DIF = Deposit Insurance Fund; FDIC = Federal Deposit Insurance Corporation; FFB = Federal Financing Bank.",
+      "origin": "workbook",
+      "source": {
+        "file": "60394-2025-01-fdic.xlsx",
+        "sheet": "FDIC_01-2025",
+        "row": 22
+      }
+    },
+    {
+      "text": "See Federal Deposit Insurance Corporation, “Special Assessment Pursuant to Systemic Risk Determination,” Final Rule, 88 Fed. Reg. 83329 (November 29, 2023). https://tinyurl.com/39xhtw6t",
+      "origin": "workbook",
+      "source": {
+        "file": "60394-2025-01-fdic.xlsx",
+        "sheet": "FDIC_01-2025",
+        "row": 33
+      }
+    }
+  ]
+}

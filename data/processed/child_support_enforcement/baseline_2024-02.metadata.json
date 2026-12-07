@@ -1,0 +1,113 @@
+{
+  "dataset": "child_support_enforcement",
+  "program_id": "51295",
+  "program": "Child Support Enforcement",
+  "vintage": "2024-02",
+  "data_file": "baseline_2024-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "d4bd09de72b4c7b9e6164e854d0235ee6940216b8fc87dbe017f5fa7df254aff",
+  "row_count": 65,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2024,
+    "end_year": 2034
+  },
+  "period_coverage": {
+    "start_year": 2024,
+    "end_year": 2034
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51295-2024-02-csec.xlsx"
+  ],
+  "source_sheets": [
+    "CSEC_02-2024"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": false,
+  "aggregation_note": null,
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "The Infrastructure Investment and Jobs Act extended sequestration for mandatory spending through fiscal year 2031.",
+      "source": {
+        "file": "51295-2024-02-csec.xlsx",
+        "sheet": "CSEC_02-2024",
+        "row": 27
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Collections are recordered as negative outlays.",
+      "source": {
+        "file": "51295-2024-02-csec.xlsx",
+        "sheet": "CSEC_02-2024",
+        "row": 28
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Child Support Enforcement and Child Support Collections / BUDGET INFORMATION / Estimated Outlays for Components of the Child Support Enforcement Program / Sequestration",
+      "source_label": "Sequestrationa",
+      "footnote_row": 27,
+      "source": {
+        "file": "51295-2024-02-csec.xlsx",
+        "sheet": "CSEC_02-2024",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Child Support Enforcement and Child Support Collections / BUDGET INFORMATION / Child Support Collections / TANF Collections Retained by the Federal Government",
+      "source_label": "Child Support Collectionsb",
+      "footnote_row": 28,
+      "source": {
+        "file": "51295-2024-02-csec.xlsx",
+        "sheet": "CSEC_02-2024",
+        "row": 20,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "TANF = Temporary Assistance for Needy Families. The projections account for the estimated effects of a June 2023 Internal Revenue Service Security and Privacy Alert Memo (to all heads of child support agencies and safeguard agencies’ primary points of contact) that would require child support agencies to develop plans to limit contractor access to federal tax information.",
+      "origin": "workbook",
+      "source": {
+        "file": "51295-2024-02-csec.xlsx",
+        "sheet": "CSEC_02-2024",
+        "row": 24
+      }
+    }
+  ]
+}

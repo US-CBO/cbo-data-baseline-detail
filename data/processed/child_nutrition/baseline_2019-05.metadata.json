@@ -1,0 +1,82 @@
+{
+  "dataset": "child_nutrition",
+  "program_id": "51293",
+  "program": "Child Nutrition",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "453b87fc81df75e46bc5a9c7db2f7ec2578f04c0e9d1a66ee3c6be3e3d149848",
+  "row_count": 121,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51293-2019-05-Child-Nutrition.xlsx"
+  ],
+  "source_sheets": [
+    "CNP May 2019"
+  ],
+  "units": [
+    "Index ratio",
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Other spending includes the Special Milk Program, the Food Service Management Institute, Team Nutrition, coordinated review, computer support and processing, child nutrition grants for the Northern Marianas and American Samoa, and other activities. It also includes discretionary projects funded in annual appropriation acts.",
+      "source": {
+        "file": "51293-2019-05-Child-Nutrition.xlsx",
+        "sheet": "CNP May 2019",
+        "row": 60
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Budget Authority Components / Other spending",
+      "source_label": "Other spendinga",
+      "footnote_row": 60,
+      "source": {
+        "file": "51293-2019-05-Child-Nutrition.xlsx",
+        "sheet": "CNP May 2019",
+        "row": 23,
+        "column": 3
+      }
+    }
+  ],
+  "table_notes": []
+}

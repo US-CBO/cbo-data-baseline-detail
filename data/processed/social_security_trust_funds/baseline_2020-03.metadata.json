@@ -1,0 +1,130 @@
+{
+  "dataset": "social_security_trust_funds",
+  "program_id": "51309",
+  "program": "Social Security Trust Funds",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "b5d79675cfeb811b436b52f1dee71db8e6190174375df39da2dbe3cc8a5fecc2",
+  "row_count": 204,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2019,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51309-2020-03-trustfund.xlsx"
+  ],
+  "source_sheets": [
+    "Social Security Trust Funds"
+  ],
+  "units": [
+    "Billions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Transfers from the general fund to the Social Security trust funds. Such transfers appear in the budget both as positive outlays (the general fund portion) and as negative outlays, or as offsetting receipts (the trust fund portion).",
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 52
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Income to Trust Funds / Other Income / Federal payroll tax, employer share",
+      "source_label": "Federal payroll tax, employer sharea",
+      "footnote_row": 52,
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Income to Trust Funds / Other Income / Interest",
+      "source_label": "Interesta",
+      "footnote_row": 52,
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 13,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 43
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 46
+      }
+    },
+    {
+      "text": "Positive cash flows represent surpluses, and negative cash flows represent deficits.",
+      "origin": "workbook",
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 48
+      }
+    },
+    {
+      "text": "DI = Disability Insurance; OASI = Old-Age and Survivors Insurance.",
+      "origin": "workbook",
+      "source": {
+        "file": "51309-2020-03-trustfund.xlsx",
+        "sheet": "Social Security Trust Funds",
+        "row": 50
+      }
+    }
+  ]
+}

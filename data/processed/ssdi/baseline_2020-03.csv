@@ -1,0 +1,325 @@
+program,category,fiscal_year,year,value,value_marker,value_note,value_status,unit,source_file,source_sheet,is_total,program_id,category_path,period_type,period_start_year,period_end_year,period_label,source_row,source_column
+SSDI,Men,,2019,4231.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2019,2019,2019,9,2
+SSDI,Men,,2020,4140.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2020,2020,2020,9,3
+SSDI,Men,,2021,4120.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2021,2021,2021,9,4
+SSDI,Men,,2022,4120.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2022,2022,2022,9,5
+SSDI,Men,,2023,4136.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2023,2023,2023,9,6
+SSDI,Men,,2024,4174.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2024,2024,2024,9,7
+SSDI,Men,,2025,4232.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2025,2025,2025,9,8
+SSDI,Men,,2026,4291.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2026,2026,2026,9,9
+SSDI,Men,,2027,4296.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2027,2027,2027,9,10
+SSDI,Men,,2028,4308.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2028,2028,2028,9,11
+SSDI,Men,,2029,4324.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2029,2029,2029,9,12
+SSDI,Men,,2030,4348.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Men,calendar_year,2030,2030,2030,9,13
+SSDI,Women,,2019,4147.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2019,2019,2019,10,2
+SSDI,Women,,2020,4093.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2020,2020,2020,10,3
+SSDI,Women,,2021,4099.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2021,2021,2021,10,4
+SSDI,Women,,2022,4119.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2022,2022,2022,10,5
+SSDI,Women,,2023,4150.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2023,2023,2023,10,6
+SSDI,Women,,2024,4199.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2024,2024,2024,10,7
+SSDI,Women,,2025,4265.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2025,2025,2025,10,8
+SSDI,Women,,2026,4333.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2026,2026,2026,10,9
+SSDI,Women,,2027,4343.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2027,2027,2027,10,10
+SSDI,Women,,2028,4360.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2028,2028,2028,10,11
+SSDI,Women,,2029,4380.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2029,2029,2029,10,12
+SSDI,Women,,2030,4405.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / Women,calendar_year,2030,2030,2030,10,13
+SSDI,All Disabled Workers,,2019,8378.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2019,2019,2019,12,2
+SSDI,All Disabled Workers,,2020,8232.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2020,2020,2020,12,3
+SSDI,All Disabled Workers,,2021,8219.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2021,2021,2021,12,4
+SSDI,All Disabled Workers,,2022,8238.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2022,2022,2022,12,5
+SSDI,All Disabled Workers,,2023,8286.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2023,2023,2023,12,6
+SSDI,All Disabled Workers,,2024,8373.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2024,2024,2024,12,7
+SSDI,All Disabled Workers,,2025,8498.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2025,2025,2025,12,8
+SSDI,All Disabled Workers,,2026,8624.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2026,2026,2026,12,9
+SSDI,All Disabled Workers,,2027,8639.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2027,2027,2027,12,10
+SSDI,All Disabled Workers,,2028,8668.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2028,2028,2028,12,11
+SSDI,All Disabled Workers,,2029,8704.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2029,2029,2029,12,12
+SSDI,All Disabled Workers,,2030,8752.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Disabled Workers / All Disabled Workers,calendar_year,2030,2030,2030,12,13
+SSDI,Spouses,,2019,113.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2019,2019,2019,13,2
+SSDI,Spouses,,2020,108.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2020,2020,2020,13,3
+SSDI,Spouses,,2021,105.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2021,2021,2021,13,4
+SSDI,Spouses,,2022,103.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2022,2022,2022,13,5
+SSDI,Spouses,,2023,101.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2023,2023,2023,13,6
+SSDI,Spouses,,2024,100.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2024,2024,2024,13,7
+SSDI,Spouses,,2025,99.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2025,2025,2025,13,8
+SSDI,Spouses,,2026,98.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2026,2026,2026,13,9
+SSDI,Spouses,,2027,95.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2027,2027,2027,13,10
+SSDI,Spouses,,2028,93.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2028,2028,2028,13,11
+SSDI,Spouses,,2029,92.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2029,2029,2029,13,12
+SSDI,Spouses,,2030,90.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Spouses,calendar_year,2030,2030,2030,13,13
+SSDI,Children,,2019,1434.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2019,2019,2019,14,2
+SSDI,Children,,2020,1358.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2020,2020,2020,14,3
+SSDI,Children,,2021,1308.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2021,2021,2021,14,4
+SSDI,Children,,2022,1279.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2022,2022,2022,14,5
+SSDI,Children,,2023,1267.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2023,2023,2023,14,6
+SSDI,Children,,2024,1265.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2024,2024,2024,14,7
+SSDI,Children,,2025,1276.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2025,2025,2025,14,8
+SSDI,Children,,2026,1292.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2026,2026,2026,14,9
+SSDI,Children,,2027,1306.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2027,2027,2027,14,10
+SSDI,Children,,2028,1322.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2028,2028,2028,14,11
+SSDI,Children,,2029,1337.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2029,2029,2029,14,12
+SSDI,Children,,2030,1349.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Beneficiaries on December 31 (Thousands) / Children,calendar_year,2030,2030,2030,14,13
+SSDI,Total,,2019,9925.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2019,2019,2019,16,2
+SSDI,Total,,2020,9698.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2020,2020,2020,16,3
+SSDI,Total,,2021,9632.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2021,2021,2021,16,4
+SSDI,Total,,2022,9620.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2022,2022,2022,16,5
+SSDI,Total,,2023,9654.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2023,2023,2023,16,6
+SSDI,Total,,2024,9738.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2024,2024,2024,16,7
+SSDI,Total,,2025,9873.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2025,2025,2025,16,8
+SSDI,Total,,2026,10014.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2026,2026,2026,16,9
+SSDI,Total,,2027,10040.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2027,2027,2027,16,10
+SSDI,Total,,2028,10083.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2028,2028,2028,16,11
+SSDI,Total,,2029,10133.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2029,2029,2029,16,12
+SSDI,Total,,2030,10191.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Beneficiaries on December 31 (Thousands) / Total,calendar_year,2030,2030,2030,16,13
+SSDI,Men,,2019,1384.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2019,2019,2019,20,2
+SSDI,Men,,2020,1423.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2020,2020,2020,20,3
+SSDI,Men,,2021,1465.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2021,2021,2021,20,4
+SSDI,Men,,2022,1511.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2022,2022,2022,20,5
+SSDI,Men,,2023,1559.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2023,2023,2023,20,6
+SSDI,Men,,2024,1609.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2024,2024,2024,20,7
+SSDI,Men,,2025,1662.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2025,2025,2025,20,8
+SSDI,Men,,2026,1717.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2026,2026,2026,20,9
+SSDI,Men,,2027,1774.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2027,2027,2027,20,10
+SSDI,Men,,2028,1833.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2028,2028,2028,20,11
+SSDI,Men,,2029,1894.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2029,2029,2029,20,12
+SSDI,Men,,2030,1957.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Men,calendar_year,2030,2030,2030,20,13
+SSDI,Women,,2019,1128.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2019,2019,2019,21,2
+SSDI,Women,,2020,1164.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2020,2020,2020,21,3
+SSDI,Women,,2021,1202.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2021,2021,2021,21,4
+SSDI,Women,,2022,1244.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2022,2022,2022,21,5
+SSDI,Women,,2023,1287.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2023,2023,2023,21,6
+SSDI,Women,,2024,1332.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2024,2024,2024,21,7
+SSDI,Women,,2025,1379.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2025,2025,2025,21,8
+SSDI,Women,,2026,1428.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2026,2026,2026,21,9
+SSDI,Women,,2027,1478.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2027,2027,2027,21,10
+SSDI,Women,,2028,1530.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2028,2028,2028,21,11
+SSDI,Women,,2029,1584.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2029,2029,2029,21,12
+SSDI,Women,,2030,1641.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / Women,calendar_year,2030,2030,2030,21,13
+SSDI,All Disabled Workers,,2019,1258.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2019,2019,2019,23,2
+SSDI,All Disabled Workers,,2020,1294.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2020,2020,2020,23,3
+SSDI,All Disabled Workers,,2021,1334.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2021,2021,2021,23,4
+SSDI,All Disabled Workers,,2022,1377.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2022,2022,2022,23,5
+SSDI,All Disabled Workers,,2023,1423.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2023,2023,2023,23,6
+SSDI,All Disabled Workers,,2024,1470.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2024,2024,2024,23,7
+SSDI,All Disabled Workers,,2025,1520.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2025,2025,2025,23,8
+SSDI,All Disabled Workers,,2026,1572.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2026,2026,2026,23,9
+SSDI,All Disabled Workers,,2027,1625.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2027,2027,2027,23,10
+SSDI,All Disabled Workers,,2028,1680.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2028,2028,2028,23,11
+SSDI,All Disabled Workers,,2029,1738.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2029,2029,2029,23,12
+SSDI,All Disabled Workers,,2030,1798.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Average Monthly Benefit on December 31 (Dollars) / Disabled Workers / All Disabled Workers,calendar_year,2030,2030,2030,23,13
+SSDI,Spouses,,2019,362.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2019,2019,2019,24,2
+SSDI,Spouses,,2020,374.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2020,2020,2020,24,3
+SSDI,Spouses,,2021,388.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2021,2021,2021,24,4
+SSDI,Spouses,,2022,402.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2022,2022,2022,24,5
+SSDI,Spouses,,2023,418.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2023,2023,2023,24,6
+SSDI,Spouses,,2024,434.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2024,2024,2024,24,7
+SSDI,Spouses,,2025,451.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2025,2025,2025,24,8
+SSDI,Spouses,,2026,469.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2026,2026,2026,24,9
+SSDI,Spouses,,2027,487.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2027,2027,2027,24,10
+SSDI,Spouses,,2028,506.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2028,2028,2028,24,11
+SSDI,Spouses,,2029,525.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2029,2029,2029,24,12
+SSDI,Spouses,,2030,544.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Spouses,calendar_year,2030,2030,2030,24,13
+SSDI,Children,,2019,391.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2019,2019,2019,25,2
+SSDI,Children,,2020,403.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2020,2020,2020,25,3
+SSDI,Children,,2021,416.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2021,2021,2021,25,4
+SSDI,Children,,2022,430.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2022,2022,2022,25,5
+SSDI,Children,,2023,444.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2023,2023,2023,25,6
+SSDI,Children,,2024,459.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2024,2024,2024,25,7
+SSDI,Children,,2025,475.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2025,2025,2025,25,8
+SSDI,Children,,2026,491.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2026,2026,2026,25,9
+SSDI,Children,,2027,507.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2027,2027,2027,25,10
+SSDI,Children,,2028,524.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2028,2028,2028,25,11
+SSDI,Children,,2029,542.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2029,2029,2029,25,12
+SSDI,Children,,2030,561.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Average Monthly Benefit on December 31 (Dollars) / Children,calendar_year,2030,2030,2030,25,13
+SSDI,Start of Year,,2019,8537.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2019,2019,2019,28,2
+SSDI,Start of Year,,2020,8378.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2020,2020,2020,28,3
+SSDI,Start of Year,,2021,8232.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2021,2021,2021,28,4
+SSDI,Start of Year,,2022,8219.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2022,2022,2022,28,5
+SSDI,Start of Year,,2023,8238.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2023,2023,2023,28,6
+SSDI,Start of Year,,2024,8286.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2024,2024,2024,28,7
+SSDI,Start of Year,,2025,8373.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2025,2025,2025,28,8
+SSDI,Start of Year,,2026,8498.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2026,2026,2026,28,9
+SSDI,Start of Year,,2027,8624.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2027,2027,2027,28,10
+SSDI,Start of Year,,2028,8639.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2028,2028,2028,28,11
+SSDI,Start of Year,,2029,8668.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2029,2029,2029,28,12
+SSDI,Start of Year,,2030,8704.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Start of Year,calendar_year,2030,2030,2030,28,13
+SSDI,Awards,,2019,724.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2019,2019,2019,29,2
+SSDI,Awards,,2020,727.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2020,2020,2020,29,3
+SSDI,Awards,,2021,761.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2021,2021,2021,29,4
+SSDI,Awards,,2022,804.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2022,2022,2022,29,5
+SSDI,Awards,,2023,843.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2023,2023,2023,29,6
+SSDI,Awards,,2024,886.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2024,2024,2024,29,7
+SSDI,Awards,,2025,925.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2025,2025,2025,29,8
+SSDI,Awards,,2026,937.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2026,2026,2026,29,9
+SSDI,Awards,,2027,938.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2027,2027,2027,29,10
+SSDI,Awards,,2028,941.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2028,2028,2028,29,11
+SSDI,Awards,,2029,945.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2029,2029,2029,29,12
+SSDI,Awards,,2030,949.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Awards,calendar_year,2030,2030,2030,29,13
+SSDI,Exits,,2019,-883.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2019,2019,2019,30,2
+SSDI,Exits,,2020,-873.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2020,2020,2020,30,3
+SSDI,Exits,,2021,-774.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2021,2021,2021,30,4
+SSDI,Exits,,2022,-785.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2022,2022,2022,30,5
+SSDI,Exits,,2023,-795.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2023,2023,2023,30,6
+SSDI,Exits,,2024,-799.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2024,2024,2024,30,7
+SSDI,Exits,,2025,-800.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2025,2025,2025,30,8
+SSDI,Exits,,2026,-811.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2026,2026,2026,30,9
+SSDI,Exits,,2027,-923.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2027,2027,2027,30,10
+SSDI,Exits,,2028,-912.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2028,2028,2028,30,11
+SSDI,Exits,,2029,-909.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2029,2029,2029,30,12
+SSDI,Exits,,2030,-901.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Disabled Workers (Thousands) / Exits,calendar_year,2030,2030,2030,30,13
+SSDI,End of Year,,2019,8378.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2019,2019,2019,32,2
+SSDI,End of Year,,2020,8232.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2020,2020,2020,32,3
+SSDI,End of Year,,2021,8219.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2021,2021,2021,32,4
+SSDI,End of Year,,2022,8238.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2022,2022,2022,32,5
+SSDI,End of Year,,2023,8286.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2023,2023,2023,32,6
+SSDI,End of Year,,2024,8373.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2024,2024,2024,32,7
+SSDI,End of Year,,2025,8498.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2025,2025,2025,32,8
+SSDI,End of Year,,2026,8624.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2026,2026,2026,32,9
+SSDI,End of Year,,2027,8639.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2027,2027,2027,32,10
+SSDI,End of Year,,2028,8668.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2028,2028,2028,32,11
+SSDI,End of Year,,2029,8704.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2029,2029,2029,32,12
+SSDI,End of Year,,2030,8752.0,,,reported,Thousands,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Disabled Workers (Thousands) / End of Year,calendar_year,2030,2030,2030,32,13
+SSDI,Disabled Workers,2019,2019,125.2,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2019,2019,2019,37,2
+SSDI,Disabled Workers,2020,2020,125.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2020,2020,2020,37,3
+SSDI,Disabled Workers,2021,2021,128.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2021,2021,2021,37,4
+SSDI,Disabled Workers,2022,2022,132.4,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2022,2022,2022,37,5
+SSDI,Disabled Workers,2023,2023,137.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2023,2023,2023,37,6
+SSDI,Disabled Workers,2024,2024,142.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2024,2024,2024,37,7
+SSDI,Disabled Workers,2025,2025,148.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2025,2025,2025,37,8
+SSDI,Disabled Workers,2026,2026,155.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2026,2026,2026,37,9
+SSDI,Disabled Workers,2027,2027,163.8,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2027,2027,2027,37,10
+SSDI,Disabled Workers,2028,2028,167.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2028,2028,2028,37,11
+SSDI,Disabled Workers,2029,2029,174.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2029,2029,2029,37,12
+SSDI,Disabled Workers,2030,2030,180.8,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Disabled Workers,fiscal_year,2030,2030,2030,37,13
+SSDI,Spouses,2019,2019,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2019,2019,2019,38,2
+SSDI,Spouses,2020,2020,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2020,2020,2020,38,3
+SSDI,Spouses,2021,2021,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2021,2021,2021,38,4
+SSDI,Spouses,2022,2022,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2022,2022,2022,38,5
+SSDI,Spouses,2023,2023,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2023,2023,2023,38,6
+SSDI,Spouses,2024,2024,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2024,2024,2024,38,7
+SSDI,Spouses,2025,2025,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2025,2025,2025,38,8
+SSDI,Spouses,2026,2026,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2026,2026,2026,38,9
+SSDI,Spouses,2027,2027,0.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2027,2027,2027,38,10
+SSDI,Spouses,2028,2028,0.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2028,2028,2028,38,11
+SSDI,Spouses,2029,2029,0.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2029,2029,2029,38,12
+SSDI,Spouses,2030,2030,0.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Spouses,fiscal_year,2030,2030,2030,38,13
+SSDI,Children,2019,2019,6.8,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2019,2019,2019,39,2
+SSDI,Children,2020,2020,6.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2020,2020,2020,39,3
+SSDI,Children,2021,2021,6.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2021,2021,2021,39,4
+SSDI,Children,2022,2022,6.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2022,2022,2022,39,5
+SSDI,Children,2023,2023,6.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2023,2023,2023,39,6
+SSDI,Children,2024,2024,6.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2024,2024,2024,39,7
+SSDI,Children,2025,2025,7.0,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2025,2025,2025,39,8
+SSDI,Children,2026,2026,7.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2026,2026,2026,39,9
+SSDI,Children,2027,2027,7.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2027,2027,2027,39,10
+SSDI,Children,2028,2028,7.9,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2028,2028,2028,39,11
+SSDI,Children,2029,2029,8.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2029,2029,2029,39,12
+SSDI,Children,2030,2030,8.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Children,fiscal_year,2030,2030,2030,39,13
+SSDI,Subtotal,2019,2019,132.5,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2019,2019,2019,41,2
+SSDI,Subtotal,2020,2020,132.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2020,2020,2020,41,3
+SSDI,Subtotal,2021,2021,135.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2021,2021,2021,41,4
+SSDI,Subtotal,2022,2022,139.4,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2022,2022,2022,41,5
+SSDI,Subtotal,2023,2023,144.2,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2023,2023,2023,41,6
+SSDI,Subtotal,2024,2024,149.79999999999998,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2024,2024,2024,41,7
+SSDI,Subtotal,2025,2025,155.8,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2025,2025,2025,41,8
+SSDI,Subtotal,2026,2026,163.4,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2026,2026,2026,41,9
+SSDI,Subtotal,2027,2027,171.9,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2027,2027,2027,41,10
+SSDI,Subtotal,2028,2028,176.2,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2028,2028,2028,41,11
+SSDI,Subtotal,2029,2029,183.0,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2029,2029,2029,41,12
+SSDI,Subtotal,2030,2030,190.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Regular Benefit Outlays / Subtotal,fiscal_year,2030,2030,2030,41,13
+SSDI,Retroactive Benefit Outlays,2019,2019,12.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2019,2019,2019,42,2
+SSDI,Retroactive Benefit Outlays,2020,2020,11.9,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2020,2020,2020,42,3
+SSDI,Retroactive Benefit Outlays,2021,2021,12.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2021,2021,2021,42,4
+SSDI,Retroactive Benefit Outlays,2022,2022,12.9,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2022,2022,2022,42,5
+SSDI,Retroactive Benefit Outlays,2023,2023,14.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2023,2023,2023,42,6
+SSDI,Retroactive Benefit Outlays,2024,2024,15.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2024,2024,2024,42,7
+SSDI,Retroactive Benefit Outlays,2025,2025,16.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2025,2025,2025,42,8
+SSDI,Retroactive Benefit Outlays,2026,2026,17.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2026,2026,2026,42,9
+SSDI,Retroactive Benefit Outlays,2027,2027,18.4,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2027,2027,2027,42,10
+SSDI,Retroactive Benefit Outlays,2028,2028,19.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2028,2028,2028,42,11
+SSDI,Retroactive Benefit Outlays,2029,2029,19.9,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2029,2029,2029,42,12
+SSDI,Retroactive Benefit Outlays,2030,2030,20.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Benefit Outlays (Billions of dollars) / Retroactive Benefit Outlays,fiscal_year,2030,2030,2030,42,13
+SSDI,Total Benefit Outlays,2019,2019,144.9,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2019,2019,2019,44,2
+SSDI,Total Benefit Outlays,2020,2020,144.7,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2020,2020,2020,44,3
+SSDI,Total Benefit Outlays,2021,2021,147.6,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2021,2021,2021,44,4
+SSDI,Total Benefit Outlays,2022,2022,152.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2022,2022,2022,44,5
+SSDI,Total Benefit Outlays,2023,2023,158.2,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2023,2023,2023,44,6
+SSDI,Total Benefit Outlays,2024,2024,165.2,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2024,2024,2024,44,7
+SSDI,Total Benefit Outlays,2025,2025,172.4,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2025,2025,2025,44,8
+SSDI,Total Benefit Outlays,2026,2026,181.1,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2026,2026,2026,44,9
+SSDI,Total Benefit Outlays,2027,2027,190.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2027,2027,2027,44,10
+SSDI,Total Benefit Outlays,2028,2028,195.3,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2028,2028,2028,44,11
+SSDI,Total Benefit Outlays,2029,2029,202.8,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2029,2029,2029,44,12
+SSDI,Total Benefit Outlays,2030,2030,210.8,,,reported,Billions of dollars,51307-2020-03-ssdi.xlsx,SSDI,true,51307,Benefit Outlays (Billions of dollars) / Total Benefit Outlays,fiscal_year,2030,2030,2030,44,13
+SSDI,Average Wage for Indexing (Dollars),,2019,54097.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2019,2019,2019,48,2
+SSDI,Average Wage for Indexing (Dollars),,2020,55974.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2020,2020,2020,48,3
+SSDI,Average Wage for Indexing (Dollars),,2021,58265.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2021,2021,2021,48,4
+SSDI,Average Wage for Indexing (Dollars),,2022,60525.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2022,2022,2022,48,5
+SSDI,Average Wage for Indexing (Dollars),,2023,62763.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2023,2023,2023,48,6
+SSDI,Average Wage for Indexing (Dollars),,2024,65015.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2024,2024,2024,48,7
+SSDI,Average Wage for Indexing (Dollars),,2025,67277.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2025,2025,2025,48,8
+SSDI,Average Wage for Indexing (Dollars),,2026,69604.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2026,2026,2026,48,9
+SSDI,Average Wage for Indexing (Dollars),,2027,72019.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2027,2027,2027,48,10
+SSDI,Average Wage for Indexing (Dollars),,2028,74480.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2028,2028,2028,48,11
+SSDI,Average Wage for Indexing (Dollars),,2029,76915.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2029,2029,2029,48,12
+SSDI,Average Wage for Indexing (Dollars),,2030,79430.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Average Wage for Indexing (Dollars),calendar_year,2030,2030,2030,48,13
+SSDI,Taxable Maximum (Dollars),,2019,132900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2019,2019,2019,49,2
+SSDI,Taxable Maximum (Dollars),,2020,137700.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2020,2020,2020,49,3
+SSDI,Taxable Maximum (Dollars),,2021,142800.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2021,2021,2021,49,4
+SSDI,Taxable Maximum (Dollars),,2022,147900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2022,2022,2022,49,5
+SSDI,Taxable Maximum (Dollars),,2023,153900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2023,2023,2023,49,6
+SSDI,Taxable Maximum (Dollars),,2024,159900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2024,2024,2024,49,7
+SSDI,Taxable Maximum (Dollars),,2025,165900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2025,2025,2025,49,8
+SSDI,Taxable Maximum (Dollars),,2026,171900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2026,2026,2026,49,9
+SSDI,Taxable Maximum (Dollars),,2027,177900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2027,2027,2027,49,10
+SSDI,Taxable Maximum (Dollars),,2028,183900.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2028,2028,2028,49,11
+SSDI,Taxable Maximum (Dollars),,2029,190200.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2029,2029,2029,49,12
+SSDI,Taxable Maximum (Dollars),,2030,196800.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / Taxable Maximum (Dollars),calendar_year,2030,2030,2030,49,13
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2019,1911.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2019,2019,2019,51,2
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2020,1998.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2020,2020,2020,51,3
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2021,2075.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2021,2021,2021,51,4
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2022,2147.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2022,2022,2022,51,5
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2023,2233.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2023,2023,2023,51,6
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2024,2317.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2024,2024,2024,51,7
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2025,2400.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2025,2025,2025,51,8
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2026,2486.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2026,2026,2026,51,9
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2027,2570.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2027,2027,2027,51,10
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2028,2659.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2028,2028,2028,51,11
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2029,2751.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2029,2029,2029,51,12
+SSDI,"PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",,2030,2845.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / PIA for Hypothetical ""Lifelong Average"" Disabled Worker (Age 50, in dollars)",calendar_year,2030,2030,2030,51,13
+SSDI,"Maximum PIA (Age 50, in dollars)",,2019,3103.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2019,2019,2019,52,2
+SSDI,"Maximum PIA (Age 50, in dollars)",,2020,3245.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2020,2020,2020,52,3
+SSDI,"Maximum PIA (Age 50, in dollars)",,2021,3370.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2021,2021,2021,52,4
+SSDI,"Maximum PIA (Age 50, in dollars)",,2022,3487.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2022,2022,2022,52,5
+SSDI,"Maximum PIA (Age 50, in dollars)",,2023,3622.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2023,2023,2023,52,6
+SSDI,"Maximum PIA (Age 50, in dollars)",,2024,3758.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2024,2024,2024,52,7
+SSDI,"Maximum PIA (Age 50, in dollars)",,2025,3895.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2025,2025,2025,52,8
+SSDI,"Maximum PIA (Age 50, in dollars)",,2026,4035.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2026,2026,2026,52,9
+SSDI,"Maximum PIA (Age 50, in dollars)",,2027,4173.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2027,2027,2027,52,10
+SSDI,"Maximum PIA (Age 50, in dollars)",,2028,4318.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2028,2028,2028,52,11
+SSDI,"Maximum PIA (Age 50, in dollars)",,2029,4469.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2029,2029,2029,52,12
+SSDI,"Maximum PIA (Age 50, in dollars)",,2030,4623.0,,,reported,Dollars,51307-2020-03-ssdi.xlsx,SSDI,false,51307,"Key Assumptions / Maximum PIA (Age 50, in dollars)",calendar_year,2030,2030,2030,52,13
+SSDI,COLA (Percent),,2019,1.6,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2019,2019,2019,53,2
+SSDI,COLA (Percent),,2020,2.5,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2020,2020,2020,53,3
+SSDI,COLA (Percent),,2021,2.6,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2021,2021,2021,53,4
+SSDI,COLA (Percent),,2022,2.6,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2022,2022,2022,53,5
+SSDI,COLA (Percent),,2023,2.5,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2023,2023,2023,53,6
+SSDI,COLA (Percent),,2024,2.4,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2024,2024,2024,53,7
+SSDI,COLA (Percent),,2025,2.3,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2025,2025,2025,53,8
+SSDI,COLA (Percent),,2026,2.3,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2026,2026,2026,53,9
+SSDI,COLA (Percent),,2027,2.2,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2027,2027,2027,53,10
+SSDI,COLA (Percent),,2028,2.2,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2028,2028,2028,53,11
+SSDI,COLA (Percent),,2029,2.2,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2029,2029,2029,53,12
+SSDI,COLA (Percent),,2030,2.2,,,reported,Percent,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / COLA (Percent),calendar_year,2030,2030,2030,53,13
+SSDI,First Month for Which COLA Is Effective,,2019,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2019,2019,2019,54,2
+SSDI,First Month for Which COLA Is Effective,,2020,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2020,2020,2020,54,3
+SSDI,First Month for Which COLA Is Effective,,2021,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2021,2021,2021,54,4
+SSDI,First Month for Which COLA Is Effective,,2022,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2022,2022,2022,54,5
+SSDI,First Month for Which COLA Is Effective,,2023,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2023,2023,2023,54,6
+SSDI,First Month for Which COLA Is Effective,,2024,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2024,2024,2024,54,7
+SSDI,First Month for Which COLA Is Effective,,2025,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2025,2025,2025,54,8
+SSDI,First Month for Which COLA Is Effective,,2026,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2026,2026,2026,54,9
+SSDI,First Month for Which COLA Is Effective,,2027,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2027,2027,2027,54,10
+SSDI,First Month for Which COLA Is Effective,,2028,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2028,2028,2028,54,11
+SSDI,First Month for Which COLA Is Effective,,2029,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2029,2029,2029,54,12
+SSDI,First Month for Which COLA Is Effective,,2030,12.0,,,reported,Month of year,51307-2020-03-ssdi.xlsx,SSDI,false,51307,Key Assumptions / First Month for Which COLA Is Effective,calendar_year,2030,2030,2030,54,13

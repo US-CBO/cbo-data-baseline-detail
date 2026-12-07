@@ -1,0 +1,72 @@
+{
+  "dataset": "unemployment_insurance",
+  "program_id": "51316",
+  "program": "Unemployment Insurance",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "1beff3c1b859aa007a3eb2c4af48ca979760fe7254f26a4aa2f69b604eb369c8",
+  "row_count": 99,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51316-2020-03-unemployment.xlsx"
+  ],
+  "source_sheets": [
+    "Unemployment & Trade Adjustment"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Millions of people",
+    "Percent",
+    "Weeks"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [],
+  "footnote_bindings": [],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51316-2020-03-unemployment.xlsx",
+        "sheet": "Unemployment & Trade Adjustment",
+        "row": 32
+      }
+    }
+  ]
+}

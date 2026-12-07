@@ -1,0 +1,169 @@
+{
+  "dataset": "chip",
+  "program_id": "51296",
+  "program": "CHIP",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "19a41d82a610b91956b179e4a808d278a552055fce58358b4267a6da6f870583",
+  "row_count": 151,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51296-2019-05-CHIP.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars per enrollee",
+    "Millions of people"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Title XXI of the Social Security Act provides funding through September 2027. Consistent with statutory guidelines, CBO assumes in its baseline spending projections that annual funding for the program in later years will continue at $15.3 billion.",
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 38
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These figures represent the number of beneficiaries enrolled on an average monthly basis in the 50 states and the District of Columbia, but they do not include enrollment in the U.S. territories.",
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 41
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Average federal spending on benefit payments per enrollee reflects a 23 percentage-point increase in the enhanced federal medical assistance percentage, which continues through 2019. In 2020 that increase falls to 11.5 percentage points, and in 2021 there is no additional percentage-point increase, resulting in an average federal matching rate of 70 percent.",
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 45
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Funding (Billions of dollars) / Budget Authority",
+      "source_label": "Budget Authoritya",
+      "footnote_row": 38,
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 8,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment (Millions of people) / Enrollment at Baseline Funding Levels / Adults",
+      "source_label": "Enrollment at Baseline Funding Levelsb",
+      "footnote_row": 41,
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment (Millions of people) / Enrollment at Baseline Funding Levels / Children",
+      "source_label": "Enrollment at Baseline Funding Levelsb",
+      "footnote_row": 41,
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment (Millions of people) / Enrollment at Baseline Funding Levels / Total Enrollment",
+      "source_label": "Enrollment at Baseline Funding Levelsb",
+      "footnote_row": 41,
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 12,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Monthly Enrollment (Millions of people) / Average Annual Federal Spending on Benefit Payments per Enrollee (dollars)",
+      "source_label": "Benefit Payments per Enrollee (dollars)c",
+      "footnote_row": 45,
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 19,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 34
+      }
+    },
+    {
+      "text": "* = fewer than 50,000 enrollees.",
+      "origin": "workbook",
+      "source": {
+        "file": "51296-2019-05-CHIP.xlsx",
+        "sheet": "Table 1",
+        "row": 36
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "dataset": "veterans_benefits",
+  "program_id": "53725",
+  "program": "Veterans Benefits",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "0fb7f594b1f5966d50817b0bff50d9d2b64536186310d9acb58f340501893154",
+  "row_count": 242,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "53725-2020-03-veteransbenefit.xlsx"
+  ],
+  "source_sheets": [
+    "Compensation",
+    "Pension"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Thousands"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "38 U.S. Code § 5120 directs that if the first day of the month occurs on a holiday or weekend, the Department of Veterans Affairs will make benefit payments on the preceding business day. That will result in one additional paycheck in fiscal years 2022 and 2028 and one fewer paycheck in fiscal years 2024 and 2029.",
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Compensation",
+        "row": 49
+      }
+    },
+    {
+      "marker": "a",
+      "text": "38 U.S. Code § 5120 directs that if the first day of the month occurs on a holiday or weekend, the Department of Veterans Affairs will make benefit payments on the preceding business day. That will result in one additional paycheck in fiscal years 2022 and 2028 and one fewer paycheck in fiscal years 2024 and 2029.",
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Pension",
+        "row": 49
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Veterans / Adjustment for Payday Shift",
+      "source_label": "Adjustment for Payday Shifta",
+      "footnote_row": 49,
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Compensation",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Survivors / Adjustment for Payday Shift",
+      "source_label": "Adjustment for Payday Shifta",
+      "footnote_row": 49,
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Compensation",
+        "row": 32,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Veterans / Adjustment for Payday Shift",
+      "source_label": "Adjustment for Payday Shifta",
+      "footnote_row": 49,
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Pension",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Survivors / Adjustment for Payday Shift",
+      "source_label": "Adjustment for Payday Shifta",
+      "footnote_row": 49,
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Pension",
+        "row": 32,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Compensation",
+        "row": 43
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Compensation",
+        "row": 47
+      }
+    },
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Pension",
+        "row": 43
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "53725-2020-03-veteransbenefit.xlsx",
+        "sheet": "Pension",
+        "row": 47
+      }
+    }
+  ]
+}

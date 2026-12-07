@@ -1,0 +1,94 @@
+{
+  "dataset": "snap",
+  "program_id": "51312",
+  "program": "SNAP",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "0b44ac8f06975e439e32f4ec2c751ce33d1fa69991ee4846eaafac0d7ba0c315",
+  "row_count": 241,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2019,
+    "end_year": 2029
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51312-2019-05-SNAP.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Dollars per person",
+    "Millions of dollars",
+    "Millions of people",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Excludes employment and training.",
+      "source": {
+        "file": "51312-2019-05-SNAP.xlsx",
+        "sheet": "Table 1",
+        "row": 64
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Budget Authority Other Than Benefits and Nutrition Assistance for Puerto Rico and American Samoa / State Administration",
+      "source_label": "State Administrationa",
+      "footnote_row": 64,
+      "source": {
+        "file": "51312-2019-05-SNAP.xlsx",
+        "sheet": "Table 1",
+        "row": 42,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51312-2019-05-SNAP.xlsx",
+        "sheet": "Table 1",
+        "row": 62
+      }
+    }
+  ]
+}

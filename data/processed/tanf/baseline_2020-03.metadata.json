@@ -1,0 +1,77 @@
+{
+  "dataset": "tanf",
+  "program_id": "51314",
+  "program": "TANF",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "0cb8868c025de84e27a08d68593c01e80e70f1df9739bd5a3ec84913ea2c099f",
+  "row_count": 88,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51314-2020-03-tanf.xlsx"
+  ],
+  "source_sheets": [
+    "TANF"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [],
+  "footnote_bindings": [],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51314-2020-03-tanf.xlsx",
+        "sheet": "TANF",
+        "row": 17
+      }
+    },
+    {
+      "text": "Components may not sum to totals because of rounding. TANF = Temporary Assistance for Needy Families. Consistent with section 257 of the Balanced Budget and Emergency Deficit Control Act, CBO assumes that TANF outlays continue in the baseline.",
+      "origin": "workbook",
+      "source": {
+        "file": "51314-2020-03-tanf.xlsx",
+        "sheet": "TANF",
+        "row": 19
+      }
+    }
+  ]
+}

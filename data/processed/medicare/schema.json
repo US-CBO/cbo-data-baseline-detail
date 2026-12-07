@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Medicare Baseline Detail",
+  "description": "Stable row contract for all Medicare baseline-detail vintages. Release-specific provenance and source notes are stored in .metadata.json sidecars.",
+  "allOf": [
+    {
+      "$ref": "../../../schemas/baseline_detail.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "program": {
+          "const": "Medicare"
+        },
+        "program_id": {
+          "const": "51302"
+        }
+      }
+    }
+  ],
+  "x-cbo": {
+    "dataset": "medicare",
+    "program_id": "51302",
+    "source_url": "https://www.cbo.gov/data/baseline-projections-selected-programs",
+    "schema_family": "baseline_detail",
+    "schema_version": "2.0.0"
+  }
+}

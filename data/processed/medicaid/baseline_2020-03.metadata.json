@@ -1,0 +1,338 @@
+{
+  "dataset": "medicaid",
+  "program_id": "51301",
+  "program": "Medicaid",
+  "vintage": "2020-03",
+  "data_file": "baseline_2020-03.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "d73a76bb6cae6a3004b34c4608adf8f4e116607419a271f5ad490de1a1007043",
+  "row_count": 408,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2019,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2019,
+    "end_year": 2030
+  },
+  "period_types": [
+    "average_annual_growth",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51301-2020-03-medicaid.xlsx"
+  ],
+  "source_sheets": [
+    "Medicaid"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars per enrollee",
+    "Millions of people",
+    "Percent"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "On average, before fiscal year 2014, federal Medicaid payments represented approximately 57 percent of total Medicaid payments. The Affordable Care Act, which expanded Medicaid coverage starting in 2014, provides enhanced federal matching rates for people made eligible by the act, leading to an average federal share for all Medicaid that averages about 65 percent.",
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 71
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These figures represent the number of beneficiaries, with full and partial benefits, who are enrolled on an average monthly basis. The total number of people enrolled in Medicaid at any point during the fiscal year is shown in the memorandum line.",
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 74
+      }
+    },
+    {
+      "marker": "c",
+      "text": "These figures are based on the annual cost of enrollees who receive any Medicaid benefit—including those who receive only partial Medicaid benefits, such as family planning services or assistance with Medicare cost sharing and premiums.",
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 77
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Administration",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Acute care / Fee for service",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Acute care / Managed care",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Acute care / Medicare premiums",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Long-term care",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Benefits / Subtotal",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Disproportionate Share Hospitals",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Total",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Medicaid Payments (Billions of dollars) / Vaccines for Children",
+      "source_label": "Federal Medicaid Payments (Billions of dollars) a",
+      "footnote_row": 71,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 7,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Adults",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people) b",
+      "footnote_row": 74,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 48,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Aged",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people) b",
+      "footnote_row": 74,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 48,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Blind and Disabled",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people) b",
+      "footnote_row": 74,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 48,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Children",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people) b",
+      "footnote_row": 74,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 48,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Memorandum: / Total Enrolled Within a Fiscal Year",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people) b",
+      "footnote_row": 74,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 48,
+        "column": 6
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Average Monthly Enrollment by Eligibility Category (Millions of people) / Total",
+      "source_label": "Average Monthly Enrollment by Eligibility Category (Millions of people) b",
+      "footnote_row": 74,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 48,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Adults",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) c",
+      "footnote_row": 77,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 60,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Aged",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) c",
+      "footnote_row": 77,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 60,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Blind and Disabled",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) c",
+      "footnote_row": 77,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 60,
+        "column": 6
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) / Children",
+      "source_label": "Average Federal Spending on Benefit Payments per Enrollee (Dollars) c",
+      "footnote_row": 77,
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 60,
+        "column": 6
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "These budget projections reflect legislation, administrative actions, and regulatory changes through March 6, 2020. They are based on the economic forecast that CBO completed on January 7, 2020, and do not account for changes to the nation’s economic outlook and fiscal situation arising from the recent and rapidly evolving public health emergency related to the novel coronavirus.",
+      "origin": "workbook",
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 67
+      }
+    },
+    {
+      "text": "Components may not add up to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51301-2020-03-medicaid.xlsx",
+        "sheet": "Medicaid",
+        "row": 69
+      }
+    }
+  ]
+}

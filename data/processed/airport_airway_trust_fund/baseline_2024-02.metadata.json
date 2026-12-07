@@ -1,0 +1,157 @@
+{
+  "dataset": "airport_airway_trust_fund",
+  "program_id": "59126",
+  "program": "Airport and Airway Trust Fund",
+  "vintage": "2024-02",
+  "data_file": "baseline_2024-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "c11ff832467266683741662eb53417cf9080410f6f8f1751b3640928ef6d494d",
+  "row_count": 209,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2024,
+    "end_year": 2034
+  },
+  "period_coverage": {
+    "start_year": 2024,
+    "end_year": 2034
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "59126-2024-02-aatf.xlsx"
+  ],
+  "source_sheets": [
+    "AATF_02-2024"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Amounts exclude the effects of general fund appropriations for the Airport Improvement Program.",
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 48
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The change in uncommitted balances equals excise tax revenues plus interest earnings minus total spending authority.",
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 49
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The Airport and Airway Extension Act of 2023, Part II, provided $1,464 million in contract authority (a form of mandatory budget authority) for the Airport Improvement Program through March 8, 2024. In keeping with the Balanced Budget and Emergency Deficit Control Act of 1985, CBO assumes that funding provided by that law will continue at the same rate through the rest of 2024 and in each subsequent year, resulting in an annual amount of $3,350 million.",
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 50
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Cash Balances / Start-of-Year Balance",
+      "source_label": "Start-of-Year Balancea",
+      "footnote_row": 48,
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Cash Balances / Outlays",
+      "source_label": "Outlaysa",
+      "footnote_row": 48,
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Cash Balances / End-of-Year Balance",
+      "source_label": "End-of-Year Balancea",
+      "footnote_row": 48,
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Uncommitted Balances / Change in Balance",
+      "source_label": "Change in Balanceb",
+      "footnote_row": 49,
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / Grants-in-Aid for Airports (Contract authority)",
+      "source_label": "Grants-in-Aid for Airports (Contract authority)c",
+      "footnote_row": 50,
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 28,
+        "column": 2
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "FAA = Federal Aviation Administration.",
+      "origin": "workbook",
+      "source": {
+        "file": "59126-2024-02-aatf.xlsx",
+        "sheet": "AATF_02-2024",
+        "row": 46
+      }
+    }
+  ]
+}

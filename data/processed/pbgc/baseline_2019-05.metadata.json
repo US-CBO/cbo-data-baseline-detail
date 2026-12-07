@@ -1,0 +1,123 @@
+{
+  "dataset": "pbgc",
+  "program_id": "51305",
+  "program": "PBGC",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "1726275ab2de59270f2d2efb1d45bac73bdf4f45c7f5c55687637d17a376dd43",
+  "row_count": 132,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51305-2019-05-PBGC.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "CBO projects that under current law, the multiemployer revolving fund will be exhausted in 2025. CBO expects that after the fund is exhausted, PBGC will reduce financial assistance to amounts that could be supported with premium income.",
+      "source": {
+        "file": "51305-2019-05-PBGC.xlsx",
+        "sheet": "Table 1",
+        "row": 26
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The Bipartisan Budget Act of 2015 accelerated into 2025 the payment of certain premiums that would otherwise be due in 2026.",
+      "source": {
+        "file": "51305-2019-05-PBGC.xlsx",
+        "sheet": "Table 1",
+        "row": 33
+      }
+    },
+    {
+      "marker": "c",
+      "text": "\"Other receipts\" includes reimbursements from the nonbudgetary trust fund to cover a portion of benefits and administrative costs.",
+      "source": {
+        "file": "51305-2019-05-PBGC.xlsx",
+        "sheet": "Table 1",
+        "row": 35
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Multiemployer Financial Assistance",
+      "source_label": "Multiemployer Financial Assistancea",
+      "footnote_row": 26,
+      "source": {
+        "file": "51305-2019-05-PBGC.xlsx",
+        "sheet": "Table 1",
+        "row": 10,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Premiums",
+      "source_label": "Premiumsb",
+      "footnote_row": 33,
+      "source": {
+        "file": "51305-2019-05-PBGC.xlsx",
+        "sheet": "Table 1",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Other Receipts",
+      "source_label": "Other Receiptsc",
+      "footnote_row": 35,
+      "source": {
+        "file": "51305-2019-05-PBGC.xlsx",
+        "sheet": "Table 1",
+        "row": 16,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": []
+}

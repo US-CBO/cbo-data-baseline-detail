@@ -1,0 +1,331 @@
+{
+  "dataset": "airport_airway_trust_fund",
+  "program_id": "59126",
+  "program": "Airport and Airway Trust Fund",
+  "vintage": "2026-02",
+  "data_file": "baseline_2026-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "8ad7738940000d0ce44b17917197e43e6fbab2684e43777d90047aa69b23080b",
+  "row_count": 209,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_coverage": {
+    "start_year": 2026,
+    "end_year": 2036
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "59126-2026-02-aatf.xlsx"
+  ],
+  "source_sheets": [
+    "AATF_02-2026"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Amounts exclude the effects of general fund appropriations for the Airport Improvement Program.",
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 48
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The uncommitted balance is the cumulative value of amounts credited to the trust fund minus spending authority.",
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 49
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The change in uncommitted balances equals excise tax revenues plus credited interest minus total spending authority.",
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 50
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Spending authority is the sum of discretionary budget authority for the FAA’s operations; facilities and equipment; research, engineering, and development; and payments to air carriers. It also includes mandatory contract authority for the Airport Improvement Program. Outlays are based on total discretionary resources, which include discretionary obligation limitations for the Airport Improvement Program instead of contract authority.",
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 51
+      }
+    },
+    {
+      "marker": "e",
+      "text": "The FAA Reauthorization Act of 2024 provided $4 billion in annual contract authority (a form of mandatory budget authority) for the Airport Improvement Program through 2028. In keeping with the Balanced Budget and Emergency Deficit Control Act of 1985, CBO’s baseline reflects the assumption that funding provided by that law will continue at the same rate in each subsequent year.",
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 54
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Cash Balances / Start-of-Year Balance",
+      "source_label": "Start-of-Year Balancea",
+      "footnote_row": 48,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Cash Balances / Outlays",
+      "source_label": "Outlaysa",
+      "footnote_row": 48,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Cash Balances / End-of-Year Balance",
+      "source_label": "End-of-Year Balancea",
+      "footnote_row": 48,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Uncommitted Balances / Change in Balance",
+      "source_label": "Uncommitted Balancesb",
+      "footnote_row": 49,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Uncommitted Balances / End-of-Year Balance",
+      "source_label": "Uncommitted Balancesb",
+      "footnote_row": 49,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Uncommitted Balances / Start-of-Year Balance",
+      "source_label": "Uncommitted Balancesb",
+      "footnote_row": 49,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 20,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Uncommitted Balances / Change in Balance",
+      "source_label": "Change in Balancec",
+      "footnote_row": 50,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / FAA Operations Budget Authority",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / FAA Operations Budget Authority / Derived from the general fund",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / FAA Operations Budget Authority / Derived from the trust fund",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / FAA operations",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / Facilities and equipment",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / Grants-in-aid for airports (Contract authority)",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / Payments to air carriers",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / Research, engineering, and development",
+      "source_label": "Summary of Spending Authorityd",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 25,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Summary of Spending Authority / Total Spending Authority From the Trust Fund / Grants-in-aid for airports (Contract authority)",
+      "source_label": "Grants-in-aid for airports (Contract authority)e",
+      "footnote_row": 54,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 28,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Airport and Airway Trust Fund / BUDGET INFORMATION / Memorandum: / Total New Discretionary Resources (Budget authority and obligation limitations)",
+      "source_label": "obligation limitations)d",
+      "footnote_row": 51,
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 43,
+        "column": 2
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "FAA = Federal Aviation Administration.",
+      "origin": "workbook",
+      "source": {
+        "file": "59126-2026-02-aatf.xlsx",
+        "sheet": "AATF_02-2026",
+        "row": 46
+      }
+    }
+  ]
+}

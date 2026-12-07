@@ -1,0 +1,374 @@
+{
+  "dataset": "mortgages",
+  "program_id": "51297",
+  "program": "Mortgages",
+  "vintage": "2023-05",
+  "data_file": "baseline_2023-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "3a1f8d4b4c5257b1ffe0be2d5ddbc676ebe56766b11fd281a3cc11c55d566d09",
+  "row_count": 165,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2023,
+    "end_year": 2033
+  },
+  "period_coverage": {
+    "start_year": 2023,
+    "end_year": 2033
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51297-2023-05-mortgages.xlsx"
+  ],
+  "source_sheets": [
+    "Mortgages_05-2023"
+  ],
+  "units": [
+    "Millions of dollars",
+    "Percent"
+  ],
+  "contains_totals": false,
+  "aggregation_note": null,
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Includes nonfederal mortgages.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 44
+      }
+    },
+    {
+      "marker": "b",
+      "text": "For fiscal year 2023, the baseline includes an estimate of mandatory cash payments from Fannie Mae and Freddie Mac to the Treasury.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 46
+      }
+    },
+    {
+      "marker": "c",
+      "text": "For 2024 through 2033, the baseline includes projected subsidy costs of new mortgage loans and guarantees made by Fannie Mae and Freddie Mac in each year, estimated on a fair-value basis. For more information about CBO’s budgetary treatment of Fannie Mae and Freddie Mac, see Congressional Budget Office, CBO’s Budgetary Treatment of Fannie Mae and Freddie Mac (January 2010), www.cbo.gov/publication/41887.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 48
+      }
+    },
+    {
+      "marker": "d",
+      "text": "CBO uses the subsidy rates estimated by the Administration for home loans guaranteed or made by FHA and VA in fiscal year 2023 because the Administration will use those rates when it records the net present value of subsidy costs for such loans. In all years thereafter, CBO estimates the subsidy rates for those loans, which may diverge from the Administration’s projections.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 51
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Excludes Home Equity Conversion Mortgages; MMI subsidy receipts are recorded in the budget as offsetting collections to discretionary appropriations. The subsidy rate for the MMI program is calculated using FCRA methods.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 54
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Includes guaranteed loans and direct loans made by VA on homes sold by the department; excludes loans acquired from other lenders and guarantees on securities of direct loans originated by VA. Costs associated with this program are recorded in the budget as mandatory spending. The subsidy rate for the VA program is calculated using FCRA methods.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 56
+      }
+    },
+    {
+      "marker": "g",
+      "text": "GNMA securitizes more than 90 percent of FHA’s MMI loan guarantees and 98 percent of VA’s loan guarantees, resulting in additional offsetting collections. The subsidy rate for GNMA, which is calculated using FCRA methods, is estimated to be -0.34 percent in 2023, -0.32 percent in 2024, and -0.34 percent annually over the 2025-2033 period.",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 58
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Dollar Volume of Mortgage Originations",
+      "source_label": "Dollar Volume of Mortgage Originationsa",
+      "footnote_row": 44,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Fannie Mae and Freddie Mac / Cash Receipts",
+      "source_label": "Cash Receiptsb",
+      "footnote_row": 46,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 18,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Fannie Mae and Freddie Mac / Annual Subsidy Costs",
+      "source_label": "Annual Subsidy Costsc",
+      "footnote_row": 48,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 19,
+        "column": 2
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Annual Subsidy Costs",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Annual Subsidy Costs",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 54,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Dollar Volume of Annual Loans",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Dollar Volume of Annual Loans",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 54,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Share of Originations (Percent)",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Share of Originations (Percent)",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 54,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Subsidy Rate (Percent)",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Federal Housing Administration MMI Program / Subsidy Rate (Percent)",
+      "source_label": "Federal Housing Administration MMI Programd,e",
+      "footnote_row": 54,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 22,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Annual Subsidy Costs",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Annual Subsidy Costs",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 56,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Dollar Volume of Annual Loans",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Dollar Volume of Annual Loans",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 56,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Share of Originations (Percent)",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Share of Originations (Percent)",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 56,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Subsidy Rate (Percent)",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 51,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Department of Veterans Affairs Home Loan Program / Subsidy Rate (Percent)",
+      "source_label": "Department of Veterans Affairs Home Loan Programd,f",
+      "footnote_row": 56,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Federal Programs That Guarantee Mortgages / BUDGET INFORMATION / Government National Mortgage Association (GNMA) / Mortgage-Backed Securities Program / Annual Subsidy Receipts",
+      "source_label": "Mortgage-Backed Securities Programg",
+      "footnote_row": 58,
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 35,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "FCRA = Federal Credit Reform Act of 1990; FHA = Federal Housing Administration; GNMA = Government National Mortgage Association; MMI = Mutual Mortgage Insurance; VA = Department of Veterans Affairs; n.a. = not applicable.",
+      "origin": "workbook",
+      "source": {
+        "file": "51297-2023-05-mortgages.xlsx",
+        "sheet": "Mortgages_05-2023",
+        "row": 39
+      }
+    }
+  ]
+}

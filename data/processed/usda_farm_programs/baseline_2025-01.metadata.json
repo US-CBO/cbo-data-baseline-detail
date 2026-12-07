@@ -1,0 +1,1114 @@
+{
+  "dataset": "usda_farm_programs",
+  "program_id": "51317",
+  "program": "USDA Farm Programs",
+  "vintage": "2025-01",
+  "data_file": "baseline_2025-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "ae7759e81e7295e6c5d68f983d47a4e615d9806ee7442ffd4a1e594b52de1e62",
+  "row_count": 11695,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "table_title",
+    "section",
+    "subsection",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2024,
+    "end_year": 2035
+  },
+  "period_coverage": {
+    "start_year": 2023,
+    "end_year": 2035
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year",
+    "marketing_year"
+  ],
+  "source_files": [
+    "51317-2025-01-usda.xlsx"
+  ],
+  "source_sheets": [
+    "AppA_USDA Baseline_01-2025",
+    "AppB_USDA Baseline_01-2025",
+    "USDA Baseline_01-2025"
+  ],
+  "units": [
+    "Acres",
+    "Billions of pounds",
+    "Bushels per acre",
+    "Dollars per bushel",
+    "Dollars per hundredweight",
+    "Dollars per pound",
+    "Millions of 480 lb bales",
+    "Millions of acres",
+    "Millions of bushels",
+    "Millions of dollars",
+    "Millions of head",
+    "Millions of hundredweight",
+    "Millions of pounds",
+    "Percent",
+    "Percent of base acres",
+    "Pounds per acre",
+    "Pounds per cow",
+    "Ratio",
+    "Thousands of 480 lb bales",
+    "Thousands of acres",
+    "Thousands of hundredweight"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "These amounts are shown in Commodity Credit Corporation Account Plus Other Accounts Comparable to the USDA Baseline (Details) table on page 4.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 72
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These amounts are shown in Commodity Credit Corporation Account Plus Other Accounts Comparable to the USDA Baseline (Summary) table on page 3.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 74
+      }
+    },
+    {
+      "marker": "c",
+      "text": "CCC Net Realized Losses constitute the net amount of CCC funds spent in a given fiscal year. The amount includes outlays from the CCC account as well as transfers of CCC funds to other USDA accounts. CCC net realized losses usually are reimbursed by appropriations shortly after the close of the fiscal year.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 76
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Current law authorizes an annual appropriation for reimbursement of CCC’s net realized losses. The law requires the authorized reimbursement to occur after USDA closes the books on CCC for each fiscal year. The reimbursement typically occurs at the end of December—the end of the first quarter of the next fiscal year. Because CCC payments and transfers made in the first quarter occur before the liquidating appropriation, they are subject to the same $30 billion borrowing cap that covers amounts spent in the prior year.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 79
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Amounts in this row show the maximum that USDA can spend using CCC section 5 authority.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 83
+      }
+    },
+    {
+      "marker": "f",
+      "text": "This is the amount projected to be transferred for CCC section 5 programs. The outlays of those transfers are subject to sequestration of 5.7 percent and take several years to be spent completely.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 85
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Current law requires ARC, PLC, and CRP payments to be made beginning on October 1 each year. USDA has a good sense of payment magnitude in the preceding months and can take those payments into account when determining how much budget authority could be made available for section 5 use at the end of a fiscal year. (USDA often transfers section 5 amounts out of CCC in mid‑September.) Historically, the first quarter’s total spending has constituted roughly three-fourths of all CCC spending in a year.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 88
+      }
+    },
+    {
+      "marker": "h",
+      "text": "CCC borrowing authority is used to issue marketing loans that are repaid (or forfeited) within nine months. Marketing loans require the physical commodity as collateral and are used most heavily in the autumn, when most commodity crops are being harvested and stored. As a result, significantly more loans are issued than repaid in the first quarter of a fiscal year, resulting in a large net use of CCC borrowing authority during that period.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 92
+      }
+    },
+    {
+      "marker": "a",
+      "text": "This is the account for Commodity Credit Corporation price support programs in budget function 350 (agriculture). It includes those activities listed on the following page. It does not include conservation programs. CRP and several conservation programs were added to CCC in 1996, but remain under budget function 300 (natural resources and environment).",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 119
+      }
+    },
+    {
+      "marker": "b",
+      "text": "These amounts reflect projected direct spending for conservation programs shown by OMB under the CCC account total.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 122
+      }
+    },
+    {
+      "marker": "c",
+      "text": "This total is consistent with categories included in USDA’s CCC total for budget functions 350 and 300; includes some minor loan program accounts.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 123
+      }
+    },
+    {
+      "marker": "d",
+      "text": "These amounts reflect projected direct spending for conservation programs shown by OMB under the NRCS account.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 124
+      }
+    },
+    {
+      "marker": "e",
+      "text": "This total is the sum of CCC plus NRCS conservation direct spending.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 125
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Export Outlays",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 189
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Other Noncommodity Outlays",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 203
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Interest Outlays",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 212
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Estimates of fiscal year 2024 program outlays reflect sequestration.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 219
+      }
+    },
+    {
+      "marker": "e",
+      "text": "Outlay estimates are based on market conditions as of November 8, 2024, and exclude CCC conservation programs.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 220
+      }
+    },
+    {
+      "marker": "f",
+      "text": "Outlays from transfer authority provided by the Animal Health Protection Act and Plant Protection Act are recorded in the recipient account for the Animal and Plant Health Inspection Service.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 221
+      }
+    },
+    {
+      "marker": "g",
+      "text": "Denotes use by USDA of spending authority provided in section 5 of the CCC Charter Act. Appendix B shows how projected use of this authority is estimated. Outlays of known transfers are recorded in the recipient accounts and are subject to sequestration of 5.7 percent. Outlays of projected transfers are recorded in the CCC account and are subject to sequestration of 5.7 percent.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 223
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Total payments by commodity do not include Individual Agriculture Risk Coverage payments. Those payments are based on all covered crops grown on the farm and, hence, cannot be readily assigned to individual crops.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 392
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Administrative fees are received in a different account and thus not counted among total receipts for CCC.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1038
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Includes net adjustments from provisions in the 2018 farm bill.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1115
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Additional spending for existing conservation programs was authorized in reconciliation legislation (Public Law 117-169) enacted in August 2022. That information is shown in Appendix A: Additional Funding Provided by Public Law 117-169 for USDA Conservation Programs in Budget Function 300.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1203
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Includes spending on the Emergency Forestry Conservation Reserve Program, programs repealed by the 2014 farm bill, Grassroots Source Water Protection, Feral Swine Eradication, Conservation User Fees, and transfer of amounts to the Farm Production and Conservation Business Center.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1205
+      }
+    },
+    {
+      "marker": "c",
+      "text": "The Budget Control Act of 2011 requires the annual sequestration of nonexempt mandatory spending programs. OMB determines which accounts are subject to reductions under that law. OMB has determined that USDA conservation programs in budget function 300 are subject to sequestration; budget authority is reduced by 5.7 percent to reflect that determination.",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1207
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Under the $30 Billion Borrowing Limit / CCC Price Support and Related Programs / Outlays Before Administrative Transfers",
+      "source_label": "Outlays Before Administrative Transfersa",
+      "footnote_row": 72,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Under the $30 Billion Borrowing Limit / CCC Conservation Programs",
+      "source_label": "CCC Conservation Programsb",
+      "footnote_row": 74,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 17,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Under the $30 Billion Borrowing Limit / Transfers From CCC To NRCS Conservation Programs",
+      "source_label": "Transfers From CCC To NRCS Conservation Programsb",
+      "footnote_row": 74,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Under the $30 Billion Borrowing Limit / CCC Net Realized Losses (Before section 5 use)",
+      "source_label": "CCC Net Realized Losses (Before section 5 use)c",
+      "footnote_row": 76,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 29,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Under the $30 Billion Borrowing Limit / Subtract Amounts Needed in Reserve for Q1 Spending in the Upcoming Fiscal Year (Breakout below)",
+      "source_label": "Upcoming Fiscal Yeard (Breakout below)",
+      "footnote_row": 79,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 37,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "Under the $30 Billion Borrowing Limit / Apply $1 Billion Cushion for Unforeseen Spending",
+      "source_label": "Apply $1 Billion Cushion for Unforeseen Spendinge",
+      "footnote_row": 83,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 41,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "Under the $30 Billion Borrowing Limit / Estimated CCC Section 5 Use",
+      "source_label": "Estimated CCC Section 5 Usef",
+      "footnote_row": 85,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 43,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Under the $30 Billion Borrowing Limit / PLC + ARC Payments",
+      "source_label": "PLC + ARC Paymentsg",
+      "footnote_row": 88,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 59,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Under the $30 Billion Borrowing Limit / CRP Payments",
+      "source_label": "CRP Paymentsg",
+      "footnote_row": 88,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 60,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Under the $30 Billion Borrowing Limit / Transfers Required by Farm Bill",
+      "source_label": "Transfers Required by Farm Billg",
+      "footnote_row": 88,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 61,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "Under the $30 Billion Borrowing Limit / Other Programs or Transfers",
+      "source_label": "Other Programs or Transfersg",
+      "footnote_row": 88,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 62,
+        "column": 1
+      }
+    },
+    {
+      "marker": "h",
+      "category_path": "Under the $30 Billion Borrowing Limit / Net Outstanding Marketing Loans Through Q1",
+      "source_label": "Net Outstanding Marketing Loans Through Q1h",
+      "footnote_row": 92,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 63,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / Commodity Credit Corporation Price Support and Related Programs",
+      "source_label": "Support and Related Programsa",
+      "footnote_row": 119,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 108,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / CCC Conservation Programs",
+      "source_label": "CCC Conservation Programsb",
+      "footnote_row": 122,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 110,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / CCC Total",
+      "source_label": "CCC Totalc",
+      "footnote_row": 123,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 112,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / NRCS Conservation Programs",
+      "source_label": "NRCS Conservation Programsd",
+      "footnote_row": 124,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 114,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Summary) / Conservation Program Total",
+      "source_label": "Conservation Program Totale",
+      "footnote_row": 125,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 116,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 156-162 / Export",
+      "source_label": "Exporta",
+      "footnote_row": 189,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 157,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 156-162 / Other Noncommodity",
+      "source_label": "Other Noncommodityb",
+      "footnote_row": 203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 158,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 156-162 / Net Interest",
+      "source_label": "Net Interestc",
+      "footnote_row": 212,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 159,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Source rows 156-162 / Sequestered Amounts for Programs Above",
+      "source_label": "Sequestered Amounts for Programs Aboved",
+      "footnote_row": 219,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 160,
+        "column": 1
+      }
+    },
+    {
+      "marker": "e",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Total Outlays before Administrative Transfers",
+      "source_label": "Total Outlays before Administrative Transferse",
+      "footnote_row": 220,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 164,
+        "column": 1
+      }
+    },
+    {
+      "marker": "f",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Animal and Plant Health Protection Transfers",
+      "source_label": "Animal and Plant Health Protection Transfersf",
+      "footnote_row": 221,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 166,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Section 5 Transfers",
+      "source_label": "Section 5 Transfersg",
+      "footnote_row": 223,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 167,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Section 5 Transfers / Known transfers to date",
+      "source_label": "Section 5 Transfersg",
+      "footnote_row": 223,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 167,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Section 5 Transfers / Projected transfers",
+      "source_label": "Section 5 Transfersg",
+      "footnote_row": 223,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 167,
+        "column": 1
+      }
+    },
+    {
+      "marker": "g",
+      "category_path": "ACCOUNTS COMPARABLE TO THE USDA BASELINE (Details) / Program / Outlays of Projected Section 5 Transfers",
+      "source_label": "Outlays of Projected Section 5 Transfersg",
+      "footnote_row": 223,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 170,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Barley",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Corn",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Dry Peas",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Honey",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Large Chickpeas",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Lentils",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Mohair",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Oats",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Other Oilseeds",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Peanuts",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Rice",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Small Chickpeas",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Sorghum",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Soybeans",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Total Feed Grains",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Total Payments Listed",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Upland Cotton",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Wheat",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program and Crop / Total Payments / Wool",
+      "source_label": "Total Paymentsa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 338,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "PROGRAM PAYMENT SUMMARY / Program / Other Payments (Not included above) / Agriculture Risk Coverage—IC",
+      "source_label": "Agriculture Risk Coverage—ICa",
+      "footnote_row": 392,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 379,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "DAIRY PROGRAM / Receipts / Annual Administrative Fee",
+      "source_label": "Annual Administrative Feea",
+      "footnote_row": 1038,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1025,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "FEDERAL CROP INSURANCE CORPORATION / Other",
+      "source_label": "Othera",
+      "footnote_row": 1115,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1098,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2014 / Budget Authority",
+      "source_label": "Conservation Stewardship Program—2014a",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1165,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2014 / Outlays",
+      "source_label": "Conservation Stewardship Program—2014a",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1165,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2018 / Budget Authority",
+      "source_label": "Conservation Stewardship Program—2018a",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1168,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Conservation Stewardship Program—2018 / Outlays",
+      "source_label": "Conservation Stewardship Program—2018a",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1168,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Environmental Quality Incentives Program / Budget Authority",
+      "source_label": "Environmental Quality Incentives Programa",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1171,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Environmental Quality Incentives Program / Outlays",
+      "source_label": "Environmental Quality Incentives Programa",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1171,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Agricultural Conservation Easement Program / Budget Authority",
+      "source_label": "Agricultural Conservation Easement Programa",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1174,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Agricultural Conservation Easement Program / Outlays",
+      "source_label": "Agricultural Conservation Easement Programa",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1174,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Regional Conservation Partnership Program / Budget Authority",
+      "source_label": "Regional Conservation Partnership Programa",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1177,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Regional Conservation Partnership Program / Outlays",
+      "source_label": "Regional Conservation Partnership Programa",
+      "footnote_row": 1203,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1177,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Other Programs / Budget Authority",
+      "source_label": "Other Programsb",
+      "footnote_row": 1205,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1192,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Other Programs / Outlays",
+      "source_label": "Other Programsb",
+      "footnote_row": 1205,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1192,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Announced Sequestration / Budget Authority",
+      "source_label": "Announced Sequestrationc",
+      "footnote_row": 1207,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1195,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "CCC CONSERVATION PROGRAMS (Details) / Announced Sequestration / Outlays",
+      "source_label": "Announced Sequestrationc",
+      "footnote_row": 1207,
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 1195,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Source: Congressional Budget Office. Components may not sum to totals because of rounding; USDA = Department of Agriculture. P.L. 117-69 (an act to provide for reconciliation pursuant to title II of S. Con. Res. 14) authorized additional spending for existing conservation programs. The Budget Control Act of 2011 (P.L. 112-25) requires the annual sequestration of nonexempt mandatory spending programs. The Office of Management and Budget (OMB) determines which accounts are subject to reductions under that law. OMB has determined that, with the exception of Technical Assistance, all USDA conservation programs in budget function 300 are subject to sequestration. Budget authority for those programs is reduced by 5.7 percent across the board to reflect that determination.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppA_USDA Baseline_01-2025",
+        "row": 81
+      }
+    },
+    {
+      "text": "ARC = Agriculture Risk Coverage; CCC = Commodity Credit Corporation; CRP = Conservation Reserve Program; NRCS = Natural Resource Conservation Service; PLC = Price Loss Coverage; Q1 = first quarter of the fiscal year; USDA = Department of Agriculture.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 67
+      }
+    },
+    {
+      "text": "Section 5 of the Commodity Credit Corporation Charter Act gives the Secretary of Agriculture authority to support agricultural prices and take other steps to affect the consumption or supply of agricultural commodities.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "AppB_USDA Baseline_01-2025",
+        "row": 69
+      }
+    },
+    {
+      "text": "Source: Congressional Budget Office.",
+      "origin": "workbook",
+      "source": {
+        "file": "51317-2025-01-usda.xlsx",
+        "sheet": "USDA Baseline_01-2025",
+        "row": 2129
+      }
+    }
+  ]
+}

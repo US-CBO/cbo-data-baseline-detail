@@ -1,0 +1,157 @@
+{
+  "dataset": "social_security",
+  "program_id": "51308",
+  "program": "Social Security",
+  "vintage": "2019-05",
+  "data_file": "baseline_2019-05.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "f83ccb674cd71db49ed1e015b0a504a7c9795298099ac9507da695b41f00c2d8",
+  "row_count": 420,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_coverage": {
+    "start_year": 2018,
+    "end_year": 2029
+  },
+  "period_types": [
+    "calendar_year",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51308-2019-05-Social-Security.xlsx"
+  ],
+  "source_sheets": [
+    "Table 1"
+  ],
+  "units": [
+    "Billions of dollars",
+    "Dollars",
+    "Month of year",
+    "Percent",
+    "Thousands",
+    "Years of age"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Example PIAs are for workers turning 62 in the given calendar year.",
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 93
+      }
+    },
+    {
+      "marker": "b",
+      "text": "COLAs are effective with benefits payable for December, which are received by beneficiaries in January of the next calendar year.",
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 95
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Key Assumptions / PIA for Hypothetical Retired Worker With Average Earnings (Equal to AWI) (Dollars)",
+      "source_label": "Average Earnings (Equal to AWI) (Dollars)a",
+      "footnote_row": 93,
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 69,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Key Assumptions / PIA for Hypothetical Retired Worker With Maximum Earnings (Dollars)",
+      "source_label": "With Maximum Earnings (Dollars)a",
+      "footnote_row": 93,
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 72,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Key Assumptions / COLA (Percent)",
+      "source_label": "COLA (Percent)b",
+      "footnote_row": 95,
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 79,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding; * = between zero and $50 million.",
+      "origin": "workbook",
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 83
+      }
+    },
+    {
+      "text": "AWI = average wage for indexing; COLA = cost-of-living adjustment; FRA = full retirement age (when a retired worker can collect 100 percent of the PIA); PIA = primary insurance amount.",
+      "origin": "workbook",
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 85
+      }
+    },
+    {
+      "text": "Outlays reflect benefit costs only and omit other mandatory spending--chiefly the payment to the railroad retirement fund--and discretionary (administrative) costs.",
+      "origin": "workbook",
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 87
+      }
+    },
+    {
+      "text": "Dually entitled retired workers qualify for a primary benefit based on their own earnings but qualify for a higher secondary benefit based on their spouse's or deceased spouse's earnings. They receive a benefit equal to the higher secondary benefit, but Social Security technically pays the primary benefit plus a reduced secondary benefit. In this analysis, they are classified as retired workers, but their benefit payments are prorated between the retired-worker and spouse or survivor categories.",
+      "origin": "workbook",
+      "source": {
+        "file": "51308-2019-05-Social-Security.xlsx",
+        "sheet": "Table 1",
+        "row": 89
+      }
+    }
+  ]
+}

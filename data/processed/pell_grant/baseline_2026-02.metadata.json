@@ -1,0 +1,710 @@
+{
+  "dataset": "pell_grant",
+  "program_id": "51304",
+  "program": "Pell Grant",
+  "vintage": "2026-02",
+  "data_file": "baseline_2026-02.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "52d23d391ddc077c793fe221a2a6478264fc134638876eaa8c99b714ea06fef3",
+  "row_count": 525,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2016,
+    "end_year": 2036
+  },
+  "period_coverage": {
+    "start_year": 2016,
+    "end_year": 2036
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51304-2026-02-pellgrant.xlsx"
+  ],
+  "source_sheets": [
+    "T1_Pell_02-2026",
+    "T2_Pell_01-2026",
+    "T3_Pell_02-2026",
+    "T4_Pell_02-2026"
+  ],
+  "units": [
+    "Dollars",
+    "Millions of dollars",
+    "Thousands of people"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "Includes rescissions. For example, in fiscal year 2023 the Congress appropriated $22.5 billion and rescinded $360 million.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 42
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Most of the additional budget authority provided to support the discretionary program is classified as mandatory. Beginning in 2011, the total amount of additional funding can be found in section 401(b)7(A)(iv) of the Higher Education Act of 1965. That budget authority is used to augment the funding provided in annual appropriations for the discretionary Pell grant program.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 43
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Funds transferred by the Department of Education from the Pell surplus to cover administrative costs.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 46
+      }
+    },
+    {
+      "marker": "d",
+      "text": "The cumulative surplus or shortfall represents the difference between the total funds provided to support the discretionary portion of Pell grants and the program’s costs. The cumulative surplus or shortfall in budget authority is calculated under the Pell scoring rule as specified in section 406 of the 2006 budget resolution (H. Con. Res. 95).",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 47
+      }
+    },
+    {
+      "marker": "a",
+      "text": "The most recent maximum award of $6,335 for the discretionary portion of the Pell grant program was set in the Continuing Appropriations Act, 2026, which provides appropriations through September 30, 2026.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 20
+      }
+    },
+    {
+      "marker": "b",
+      "text": "The cumulative surplus or shortfall represents the difference between the total funds provided to support the discretionary portion of Pell grants and the program’s costs. The cumulative surplus or shortfall in budget authority is calculated under the Pell scoring rule as specified in section 406 of the 2006 budget resolution (H. Con. Res. 95).",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 22
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Mandatory budget authority available to supplement funding for the discretionary portion of the Pell grant program, as provided in section 401(b)7(A)(iv) of the Higher Education Act of 1965.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 24
+      }
+    },
+    {
+      "marker": "d",
+      "text": "Estimated budget authority needed to support a maximum award of $6,335 under the Pell scoring rule, as specified in section 406 of the 2006 budget resolution (H. Con. Res. 95).",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 26
+      }
+    },
+    {
+      "marker": "a",
+      "text": "The most recent maximum award of $6,335 for the discretionary portion of the Pell grant program was set in the Continuing Appropriations Act, 2026, which provides appropriations through September 30, 2026.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T3_Pell_02-2026",
+        "row": 40
+      }
+    },
+    {
+      "marker": "a",
+      "text": "Mandatory budget authority available to supplement funding for the discretionary portion of the Pell grant program, as provided in section 401(b)7(A)(iv) of the Higher Education Act of 1965.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 40
+      }
+    },
+    {
+      "marker": "b",
+      "text": "Estimated budget authority needed to support a maximum award of $6,335 under the Pell scoring rule, as specified in section 406 of the 2006 budget resolution (H. Con. Res. 95).",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 42
+      }
+    },
+    {
+      "marker": "c",
+      "text": "Budget authority for 2026 is provided in the Continuing Appropriations Act, 2026, which provides continuing appropriations through September 30, 2026.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 43
+      }
+    },
+    {
+      "marker": "d",
+      "text": "The source workbook includes superscript marker 'd' but does not provide a corresponding footnote definition on this worksheet.",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": null
+      },
+      "definition_missing": true
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Budget authority in millions of dollars, by fiscal year / Regular Discretionary Appropriation",
+      "source_label": "Regular Discretionary Appropriationa",
+      "footnote_row": 42,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2012",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2017",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2019",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2021",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2022",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Consolidated Appropriations Act, 2023",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Continuing Resolution, 2024",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Cumulative Surplus or Shortfall (-)",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Department of Education Administrative Transfer",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / DoD and Full-Year Continuing Appropiations Act of 2011",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Estimated Cumulative Shortfall, Fiscal Year 2026",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Estimated Program Costs",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / FUTURE Act, 2019",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Further Consolidated Appropriations Act, 2020",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Labor, HHS, Education Appropriations Act, 2019",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Previous Year Cumulative Surplus or Shortfall (-)",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Reconciliiation Act, 2025",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Total Available Budget Authority",
+      "source_label": "Amount and Source of Funding Increase or Reduction (-)b",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 16,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Department of Education Administrative Transfer",
+      "source_label": "Department of Education Administrative Transferc",
+      "footnote_row": 46,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 28,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Previous Year Cumulative Surplus or Shortfall (-)",
+      "source_label": "Previous Year Cumulative Surplus or Shortfall (-)d",
+      "footnote_row": 47,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 32,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Historical Funding and Program Costs for the Discretionary Portion of the Program / BUDGET INFORMATION / Amount and Source of Funding Increase or Reduction (-) / Cumulative Surplus or Shortfall (-)",
+      "source_label": "Cumulative Surplus or Shortfall (-)d",
+      "footnote_row": 47,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 36,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Pell Grant Program: Projected Program Costs / Budget Authority Needed to Support a Maximum Award of $6,335 / and Available Funding / Estimated Program Cost for $6,335 Maximum",
+      "source_label": "Estimated Program Cost for $6,335 Maximuma",
+      "footnote_row": 20,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 13,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Projected Program Costs / Budget Authority Needed to Support a Maximum Award of $6,335 / and Available Funding / Estimated Cumulative Shortfall, 2026",
+      "source_label": "Estimated Cumulative Shortfall, 2026b",
+      "footnote_row": 22,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 14,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Program Costs / Budget Authority Needed to Support a Maximum Award of $6,335 / and Available Funding / Mandatory-for-Discretionary Budget Authority",
+      "source_label": "Mandatory-for-Discretionary Budget Authorityc",
+      "footnote_row": 24,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Program Costs / Budget Authority Needed to Support a Maximum Award of $6,335 / and Available Funding / Total Additional Budget Authority Needed",
+      "source_label": "Total Additional Budget Authority Neededd",
+      "footnote_row": 26,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T2_Pell_01-2026",
+        "row": 17,
+        "column": 2
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Pell Grant Program: Discretionary and Mandatory Program Costs and Outlays / PROGRAM COSTS / Discretionary Pell Grant Program / Assumed Discretionary Maximum Award (Dollars)",
+      "source_label": "Assumed Discretionary Maximum Award (Dollars)a",
+      "footnote_row": 40,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T3_Pell_02-2026",
+        "row": 15,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Needed to Support a Maxiumum Award of $6,335 / Subtract Available Mandatory Authority",
+      "source_label": "Subtract Available Mandatory Authoritya",
+      "footnote_row": 40,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 18,
+        "column": 1
+      }
+    },
+    {
+      "marker": "b",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Needed to Support a Maxiumum Award of $6,335 / Total Additional Budget Authority Needed",
+      "source_label": "Total Additional Budget Authority Neededb",
+      "footnote_row": 42,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 19,
+        "column": 2
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Add Available Mandatory Budget Authority",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authorityc",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Current Year Cumulative Shortfall",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authorityc",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Net Shortfall for the Fiscal Year",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authorityc",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Prior Year Cumulative Shortfall",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authorityc",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Projected Discretionary Budget Authority",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authorityc",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "c",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Subtract Estimated Program Costs",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authorityc",
+      "footnote_row": 43,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 21,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority / Add Available Mandatory Budget Authority",
+      "source_label": "Add Available Mandatory Budget Authoritya",
+      "footnote_row": 40,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 23,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Add Available Mandatory Budget Authority",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authority Inflatedd",
+      "footnote_row": null,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Current Year Cumulative Shortfall",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authority Inflatedd",
+      "footnote_row": null,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Net Shortfall for the Fiscal Year",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authority Inflatedd",
+      "footnote_row": null,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Prior Year Cumulative Shortfall",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authority Inflatedd",
+      "footnote_row": null,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Projected Discretionary Budget Authority",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authority Inflatedd",
+      "footnote_row": null,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "d",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Subtract Estimated Program Costs",
+      "source_label": "Cumulative Shortfall With 2026 Budget Authority Inflatedd",
+      "footnote_row": null,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 30,
+        "column": 1
+      }
+    },
+    {
+      "marker": "a",
+      "category_path": "Federal Pell Grant Program: Projected Cumulative Shortfall / BUDGET INFORMATION / Estimated Difference Between Available Funding and Budget Authority / Cumulative Shortfall With 2026 Budget Authority Inflated / Add Available Mandatory Budget Authority",
+      "source_label": "Add Available Mandatory Budget Authoritya",
+      "footnote_row": 40,
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T4_Pell_02-2026",
+        "row": 32,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "DoD = Department of Defense; HHS = Health and Human Services.",
+      "origin": "workbook",
+      "source": {
+        "file": "51304-2026-02-pellgrant.xlsx",
+        "sheet": "T1_Pell_02-2026",
+        "row": 41
+      }
+    }
+  ]
+}

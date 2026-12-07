@@ -1,0 +1,101 @@
+{
+  "dataset": "tanf",
+  "program_id": "51314",
+  "program": "TANF",
+  "vintage": "2025-01",
+  "data_file": "baseline_2025-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "457fd60cf622a6171c9a09784211af372c48c8dbb6ea043483e8f2c309c76fa1",
+  "row_count": 104,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2025,
+    "end_year": 2035
+  },
+  "period_coverage": {
+    "start_year": 2025,
+    "end_year": 2035
+  },
+  "period_types": [
+    "cumulative_fiscal_years",
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51314-2025-01-tanf.xlsx"
+  ],
+  "source_sheets": [
+    "TANF_01-2025"
+  ],
+  "units": [
+    "Millions of dollars"
+  ],
+  "contains_totals": false,
+  "aggregation_note": null,
+  "footnotes": [
+    {
+      "marker": "a",
+      "text": "The Further Consolidated Appropriations Act, 2024, extended sequestration for mandatory spending through fiscal year 2032. The percentage reduction for that year is smaller than the reduction in place through 2031.",
+      "source": {
+        "file": "51314-2025-01-tanf.xlsx",
+        "sheet": "TANF_01-2025",
+        "row": 31
+      }
+    }
+  ],
+  "footnote_bindings": [
+    {
+      "marker": "a",
+      "category_path": "Temporary Assistance for Needy Families / BUDGET INFORMATION / Budget Authority for TANF Components / Sequestration",
+      "source_label": "Sequestrationa",
+      "footnote_row": 31,
+      "source": {
+        "file": "51314-2025-01-tanf.xlsx",
+        "sheet": "TANF_01-2025",
+        "row": 23,
+        "column": 1
+      }
+    }
+  ],
+  "table_notes": [
+    {
+      "text": "TANF = Temporary Assistance for Needy Families; * = between -$500,000 and zero.",
+      "origin": "workbook",
+      "source": {
+        "file": "51314-2025-01-tanf.xlsx",
+        "sheet": "TANF_01-2025",
+        "row": 26
+      }
+    },
+    {
+      "text": "Consistent with section 257 of the Balanced Budget and Emergency Deficit Control Act of 1985, CBO assumes that the program will continue to operate as it would immediately before its expiration on March 14, 2025.",
+      "origin": "workbook",
+      "source": {
+        "file": "51314-2025-01-tanf.xlsx",
+        "sheet": "TANF_01-2025",
+        "row": 28
+      }
+    }
+  ]
+}

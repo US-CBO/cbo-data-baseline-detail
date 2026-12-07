@@ -1,0 +1,69 @@
+{
+  "dataset": "foster_care",
+  "program_id": "51299",
+  "program": "Foster Care",
+  "vintage": "2020-01",
+  "data_file": "baseline_2020-01.csv",
+  "schema": "schema.json",
+  "schema_version": "2.0.0",
+  "sha256": "f42f0c640793b70bb5ed82c477317af51ed46776050483399d32927f4c5eb540",
+  "row_count": 275,
+  "columns": [
+    "program",
+    "category",
+    "fiscal_year",
+    "year",
+    "value",
+    "value_marker",
+    "value_note",
+    "value_status",
+    "unit",
+    "source_file",
+    "source_sheet",
+    "is_total",
+    "program_id",
+    "category_path",
+    "period_type",
+    "period_start_year",
+    "period_end_year",
+    "period_label",
+    "source_row",
+    "source_column"
+  ],
+  "fiscal_year_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_coverage": {
+    "start_year": 2020,
+    "end_year": 2030
+  },
+  "period_types": [
+    "fiscal_year"
+  ],
+  "source_files": [
+    "51299-2020-01-fostercare.xlsx"
+  ],
+  "source_sheets": [
+    "Foster Care"
+  ],
+  "units": [
+    "Millions of dollars",
+    "Thousands of cases"
+  ],
+  "contains_totals": true,
+  "aggregation_note": "Exclude rows where is_total is true before summing across categories to avoid double-counting.",
+  "footnotes": [],
+  "footnote_bindings": [],
+  "table_notes": [
+    {
+      "text": "Components may not sum to totals because of rounding.",
+      "origin": "workbook",
+      "source": {
+        "file": "51299-2020-01-fostercare.xlsx",
+        "sheet": "Foster Care",
+        "row": 31
+      }
+    }
+  ]
+}
